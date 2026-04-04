@@ -1,0 +1,251 @@
+<template>
+    <div class="main-content">
+      <breadcumb :page="$t('GoodsExpiryDate')" :folder="$t('Reports')"/>
+      <div v-if="isLoading" class="loading_page spinner spinner-primary mr-3"></div>
+
+
+        <vue-good-table
+          v-if="!isLoading"
+          mode="remote"
+          :columns="columns"
+          :totalRows="totalRows"
+          :rows="products"
+          @on-page-change="onPageChange"
+          @on-per-page-change="onPerPageChange"
+          @on-search="onSearch_products"
+            :search-options="{
+              placeholder: $t('Search_this_table'),
+              enabled: true,
+          }"
+          :pagination-options="{
+          enabled: true,
+          mode: 'records',
+          nextLabel: 'next',
+          prevLabel: 'prev',
+        }"
+          styleClass="mt-5 table-hover tableOne vgt-table"
+        >
+        <template v-slot:table-actions>
+        <div class="mt-2 mb-3">
+          <b-button @click="export_PDF()" size="sm" variant="outline-success ripple m-1">
+            <i class="i-File-Copy"></i> PDF
+          </b-button>
+
+           <vue-excel-xlsx
+                class="btn btn-sm btn-outline-danger ripple m-1"
+                :data="products"
+                :columns="columns"
+                :file-name="'product_report'"
+                :file-type="'xlsx'"
+                :sheet-name="'product_report'"
+                >
+                <i class="i-File-Excel"></i> EXCEL
+            </vue-excel-xlsx>
+
+        </div>
+        </template>
+          <template v-slot:table-row="props">
+            <div v-if="props.column.field == 'totals'">
+              <span> {{props.row.totals}}</span>
+            </div>
+          </template>
+        </vue-good-table>
+        <!-- </b-card> -->
+      </div>
+  </template>
+
+  <script>
+  import NProgress from "nprogress";
+  import { mapGetters } from "vuex";
+  import DateRangePicker from 'vue2-daterange-picker'
+  //you need to import the CSS manually
+  import 'vue2-daterange-picker/dist/vue2-daterange-picker.css'
+  import moment from 'moment'
+  import jsPDF from "jspdf";
+  import "jspdf-autotable";
+
+  export default {
+    metaInfo: {
+      title: "Top Selling Products"
+    },
+    components: { DateRangePicker },
+    data() {
+      return {
+        isLoading: true,
+        serverParams: {
+          sort: {
+            field: "id",
+            type: "desc"
+          },
+          page: 1,
+          perPage: 10
+        },
+        limit: "10",
+        totalRows: "",
+        products: [],
+        search_products:"",
+        today_mode: true,
+        startDate: "",
+        endDate: "",
+        dateRange: {
+         startDate: "",
+         endDate: ""
+        },
+        locale:{
+            //separator between the two ranges apply
+            Label: "Apply",
+            cancelLabel: "Cancel",
+            weekLabel: "W",
+            customRangeLabel: "Custom Range",
+            daysOfWeek: moment.weekdaysMin(),
+            //array of days - see moment documenations for details
+            monthNames: moment.monthsShort(), //array of month names - see moment documenations for details
+            firstDay: 1 //ISO first day of week - see moment documenations for details
+          },
+      };
+    },
+
+    computed: {
+      ...mapGetters(["currentUser"]),
+      columns() {
+        return [
+          {
+            label: this.$t("ProductCode"),
+            field: "code",
+            tdClass: "text-left",
+            thClass: "text-left",
+            sortable: false
+          },
+          {
+            label: this.$t("ProductName"),
+            field: "name",
+            tdClass: "text-left",
+            thClass: "text-left",
+            sortable: false
+          },
+          {
+            label: this.$t("RemainingQuantity"),
+            field: "quantity",
+            tdClass: "text-left",
+            thClass: "text-left",
+            sortable: false
+          },
+
+
+        //   {
+        //     label: this.$t("RemainingDays"),
+        //     field: "quantity",
+        //     tdClass: "text-left",
+        //     thClass: "text-left",
+        //     sortable: false
+        //   },
+
+          {
+            label: this.$t("ExpiryDate"),
+            field: "expiryDate",
+            tdClass: "text-left",
+            thClass: "text-left",
+            sortable: false
+          }
+        ];
+      }
+    },
+
+    methods: {
+
+
+      onSearch_products(value) {
+        this.search_products = value.searchTerm;
+        this.Get_the_expiry_products_list(1);
+      },
+
+
+
+      //---- update Params Table
+      updateParams(newProps) {
+        this.serverParams = Object.assign({}, this.serverParams, newProps);
+      },
+
+      //---- Event Page Change
+      onPageChange({ currentPage }) {
+        if (this.serverParams.page !== currentPage) {
+          this.updateParams({ page: currentPage });
+          this.Get_the_expiry_products_list(currentPage);
+        }
+      },
+
+      //---- Event Per Page Change
+      onPerPageChange({ currentPerPage }) {
+        if (this.limit !== currentPerPage) {
+          this.limit = currentPerPage;
+          this.updateParams({ page: 1, perPage: currentPerPage });
+          this.Get_the_expiry_products_list(1);
+        }
+      },
+
+       //----------------------------- Submit Date Picker -------------------\\
+      Submit_filter_dateRange() {
+        var self = this;
+        self.startDate =  self.dateRange.startDate.toJSON().slice(0, 10);
+        self.endDate = self.dateRange.endDate.toJSON().slice(0, 10);
+        self.Get_the_expiry_products_list(1);
+      },
+
+
+      get_data_loaded() {
+        var self = this;
+        if (self.today_mode) {
+          let today = new Date()
+
+          self.startDate = today.getFullYear();
+          self.endDate = new Date().toJSON().slice(0, 10);
+
+          self.dateRange.startDate = today.getFullYear();
+          self.dateRange.endDate = new Date().toJSON().slice(0, 10);
+
+        }
+      },
+
+      //----------------------------- Get_the_expiry_products_list------------------\\
+      Get_the_expiry_products_list(page) {
+        // Start the progress bar.
+        NProgress.start();
+        NProgress.set(0.1);
+        this.get_data_loaded();
+
+        axios
+          .get(
+            "report/expire_products?page=" +
+              page +
+              "&limit=" +
+              this.limit +
+
+              "&search=" +
+              this.search_products
+          )
+          .then(response => {
+            console.log(response.data);
+            this.products = response.data.data;
+            NProgress.done();
+            this.isLoading = false;
+            this.today_mode = false;
+          })
+          .catch(response => {
+            // Complete the animation of theprogress bar.
+            NProgress.done();
+            setTimeout(() => {
+              this.isLoading = false;
+              this.today_mode = false;
+            }, 500);
+          });
+      }
+    }, //end Methods
+
+    //----------------------------- Created function------------------- \\
+
+    created: function() {
+      this.Get_the_expiry_products_list(1);
+    }
+  };
+  </script>
+

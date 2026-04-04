@@ -1,0 +1,131 @@
+.main-content.index-page-smooth {
+  background: #f4f5f8;
+  color: #393a3d;
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+  /* Keep breadcrumb row visible and compact */
+  .breadcrumb {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .separator-breadcrumb {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 0 !important;
+  }
+
+  .vgt-wrap {
+    margin-top: 0.1rem;
+  }
+
+  .mt-2.mb-3 {
+    margin-top: 0.15rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .btn,
+  .badge,
+  .vgt-input,
+  .v-select .vs__dropdown-toggle,
+  .custom-select,
+  .form-control {
+    border-radius: 4px;
+  }
+
+  .btn {
+    font-weight: 600;
+    letter-spacing: 0;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    padding: 0.45rem 0.7rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .btn-primary,
+  .btn-info,
+  .btn-success {
+    background: #2ca01c;
+    border-color: #2ca01c;
+    color: #fff;
+  }
+
+  .btn-primary:hover,
+  .btn-info:hover,
+  .btn-success:hover {
+    background: #108000;
+    border-color: #108000;
+  }
+
+  .btn-outline-info,
+  .btn-outline-success,
+  .btn-outline-danger {
+    background: #fff;
+    border-color: #0077c5;
+    color: #0077c5;
+  }
+
+  .btn-outline-info:hover,
+  .btn-outline-success:hover,
+  .btn-outline-danger:hover {
+    background: #f1f8fd;
+    border-color: #0077c5;
+    color: #005f9e;
+  }
+
+  .btn-danger {
+    background: #e33b2e;
+    border-color: #e33b2e;
+  }
+
+  .btn-danger:hover {
+    background: #c93429;
+    border-color: #c93429;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+
+  .badge {
+    border-radius: 4px;
+    letter-spacing: 0.2px;
+  }
+
+  .v-select .vs__dropdown-toggle,
+  .form-control,
+  .custom-select {
+    border-color: #c7ccd1;
+  }
+
+  .v-select .vs__dropdown-toggle:focus-within,
+  .form-control:focus,
+  .custom-select:focus {
+    border-color: #2ca01c;
+    box-shadow: 0 0 0 0.14rem rgba(44, 160, 28, 0.15);
+  }
+
+  .vgt-wrap__footer .footer__navigation__page-btn {
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .main-content.index-page-smooth {
+    padding-right: 0.85rem;
+    padding-left: 0.85rem;
+
+    .vgt-global-search .vgt-input {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .btn {
+      font-size: 0.76rem;
+      padding: 0.42rem 0.6rem;
+    }
+  }
+}

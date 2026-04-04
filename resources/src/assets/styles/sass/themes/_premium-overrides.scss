@@ -1,0 +1,2385 @@
+@font-face {
+  font-family: "Bahij Nazanin";
+  src: url("../../../fonts/font/bahij-nazanin.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bahij Nazanin";
+  src: url("../../../fonts/font/bahij-nazanin-bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  --app-font-sans: "Segoe UI Variable", "Segoe UI", "Nunito", sans-serif;
+  --app-font-rtl: "Bahij Nazanin", "Segoe UI", sans-serif;
+  --app-bg: #f5f7fc;
+  --app-bg-soft: #edf3ff;
+  --app-surface: #ffffff;
+  --app-surface-soft: rgba(255, 255, 255, 0.84);
+  --app-surface-muted: #f8faff;
+  --app-surface-tint: #f3f4ff;
+  --app-border: rgba(148, 163, 184, 0.2);
+  --app-border-strong: rgba(99, 102, 241, 0.22);
+  --app-text: #172033;
+  --app-text-soft: #54627a;
+  --app-text-muted: #7f8aa3;
+  --app-primary: #2563eb;
+  --app-primary-strong: #1d4ed8;
+  --app-secondary: #ec4899;
+  --app-secondary-strong: #db2777;
+  --app-indigo: #4f46e5;
+  --app-violet: #8b5cf6;
+  --app-blue: #2563eb;
+  --app-cyan: #06b6d4;
+  --app-teal: #14b8a6;
+  --app-emerald: #10b981;
+  --app-green: #22c55e;
+  --app-orange: #f97316;
+  --app-amber: #f59e0b;
+  --app-yellow: #eab308;
+  --app-pink: #ec4899;
+  --app-red: #ef4444;
+  --app-purple: #a855f7;
+  --app-slate: #334155;
+  --app-gray: #94a3b8;
+  --app-black: #020617;
+  --app-white: #ffffff;
+  --app-gradient: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    #06b6d4 32%,
+    #14b8a6 64%,
+    #22c55e 100%
+  );
+  --app-gradient-rainbow: linear-gradient(
+    90deg,
+    #2563eb 0%,
+    #06b6d4 18%,
+    #14b8a6 36%,
+    #10b981 54%,
+    #22c55e 66%,
+    #f59e0b 80%,
+    #f97316 90%,
+    #ec4899 100%
+  );
+  --app-button-gradient: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    #06b6d4 38%,
+    #14b8a6 72%,
+    #22c55e 100%
+  );
+  --app-button-gradient-hover: linear-gradient(
+    135deg,
+    #1d4ed8 0%,
+    #0891b2 38%,
+    #0f766e 72%,
+    #16a34a 100%
+  );
+  --app-gradient-soft: linear-gradient(
+    135deg,
+    rgba(37, 99, 235, 0.14) 0%,
+    rgba(6, 182, 212, 0.14) 26%,
+    rgba(20, 184, 166, 0.12) 52%,
+    rgba(245, 158, 11, 0.12) 76%,
+    rgba(236, 72, 153, 0.1) 100%
+  );
+  --app-shadow-xs: 0 10px 24px -20px rgba(15, 23, 42, 0.35);
+  --app-shadow-sm: 0 20px 46px -28px rgba(37, 99, 235, 0.24),
+    0 18px 30px -24px rgba(6, 182, 212, 0.16),
+    0 18px 30px -24px rgba(15, 23, 42, 0.18);
+  --app-shadow-md: 0 28px 65px -34px rgba(37, 99, 235, 0.26),
+    0 22px 36px -28px rgba(6, 182, 212, 0.16),
+    0 22px 38px -28px rgba(15, 23, 42, 0.18);
+  --app-radius-sm: 12px;
+  --app-radius-md: 18px;
+  --app-radius-lg: 22px;
+  --app-radius-xl: 28px;
+  --app-transition: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  --sidebar-bg: linear-gradient(
+    180deg,
+    #030712 0%,
+    #0b1120 22%,
+    #111827 52%,
+    #0f172a 74%,
+    #020617 100%
+  );
+  --sidebar-surface: rgba(255, 255, 255, 0.05);
+  --sidebar-surface-strong: rgba(255, 255, 255, 0.1);
+  --sidebar-border: rgba(148, 163, 184, 0.16);
+  --sidebar-text: rgba(248, 250, 252, 0.9);
+  --sidebar-text-muted: rgba(203, 213, 225, 0.62);
+  --sidebar-accent: #e2e8f0;
+  --header-surface: rgba(255, 255, 255, 0.86);
+  --header-border: rgba(148, 163, 184, 0.16);
+  --header-icon-bg: rgba(37, 99, 235, 0.08);
+  --header-icon-hover: rgba(6, 182, 212, 0.14);
+  --header-icon-color: #2563eb;
+  --ui-table-bg: #fbfdff;
+  --ui-table-border: rgba(148, 163, 184, 0.24);
+  --ui-table-row-border: rgba(226, 232, 240, 0.96);
+  --ui-table-head-bg: #eef5ff;
+  --ui-table-head-color: #2c3650;
+  --ui-table-text: #1f2a44;
+  --ui-table-muted: #71809a;
+  --ui-table-hover: #eef7ff;
+  --ui-table-stripe: #f7fbff;
+  --ui-table-shadow: 0 18px 38px -30px rgba(37, 99, 235, 0.2),
+    0 16px 28px -28px rgba(15, 23, 42, 0.14);
+  --ui-table-radius: 20px;
+  --ui-table-focus: #2563eb;
+  --ui-table-link: #2563eb;
+  --ui-table-accent: #2563eb;
+  --ui-table-accent-soft: rgba(37, 99, 235, 0.12);
+  font-family: var(--app-font-sans);
+  color: var(--app-text);
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 28%),
+    radial-gradient(circle at top center, rgba(37, 99, 235, 0.1), transparent 18%),
+    radial-gradient(circle at top right, rgba(236, 72, 153, 0.1), transparent 22%),
+    radial-gradient(circle at 78% 18%, rgba(6, 182, 212, 0.09), transparent 16%),
+    radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.1), transparent 18%),
+    radial-gradient(circle at 20% 88%, rgba(34, 197, 94, 0.08), transparent 16%),
+    radial-gradient(circle at bottom right, rgba(245, 158, 11, 0.09), transparent 18%),
+    radial-gradient(circle at 68% 82%, rgba(249, 115, 22, 0.08), transparent 16%),
+    radial-gradient(circle at 82% 48%, rgba(236, 72, 153, 0.08), transparent 14%),
+    radial-gradient(circle at 56% 12%, rgba(234, 179, 8, 0.06), transparent 14%),
+    linear-gradient(180deg, #f8fbff 0%, #f5f7fc 100%);
+}
+
+html[dir="rtl"] body,
+html[dir="rtl"] button,
+html[dir="rtl"] input,
+html[dir="rtl"] select,
+html[dir="rtl"] textarea {
+  font-family: var(--app-font-rtl);
+}
+
+body.dark-theme {
+  --app-bg: #0b1220;
+  --app-bg-soft: #131d33;
+  --app-surface: #101a2e;
+  --app-surface-soft: rgba(16, 26, 46, 0.86);
+  --app-surface-muted: #131f38;
+  --app-surface-tint: rgba(37, 99, 235, 0.14);
+  --app-border: rgba(148, 163, 184, 0.2);
+  --app-border-strong: rgba(129, 140, 248, 0.34);
+  --app-text: #edf2ff;
+  --app-text-soft: #c4cee0;
+  --app-text-muted: #93a0bb;
+  --header-surface: rgba(11, 18, 32, 0.8);
+  --header-border: rgba(129, 140, 248, 0.18);
+  --header-icon-bg: rgba(56, 189, 248, 0.12);
+  --header-icon-hover: rgba(20, 184, 166, 0.22);
+  --header-icon-color: #67e8f9;
+  --sidebar-bg: linear-gradient(
+    180deg,
+    #010409 0%,
+    #090f1f 28%,
+    #0f172a 58%,
+    #020617 100%
+  );
+  --sidebar-surface: rgba(255, 255, 255, 0.04);
+  --sidebar-surface-strong: rgba(255, 255, 255, 0.08);
+  --sidebar-border: rgba(148, 163, 184, 0.14);
+  --sidebar-text: rgba(241, 245, 249, 0.94);
+  --sidebar-text-muted: rgba(191, 202, 219, 0.66);
+  --ui-table-bg: #101a2e;
+  --ui-table-border: rgba(129, 140, 248, 0.18);
+  --ui-table-row-border: rgba(51, 65, 85, 0.8);
+  --ui-table-head-bg: #162338;
+  --ui-table-head-color: #dde6fb;
+  --ui-table-text: #dce6f8;
+  --ui-table-muted: #9fb0cb;
+  --ui-table-hover: rgba(37, 99, 235, 0.14);
+  --ui-table-stripe: rgba(255, 255, 255, 0.02);
+  --ui-table-shadow: 0 18px 34px -26px rgba(2, 6, 23, 0.72);
+  --ui-table-focus: #38bdf8;
+  --ui-table-link: #67e8f9;
+  color-scheme: dark;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.18), transparent 30%),
+    radial-gradient(circle at top center, rgba(14, 165, 233, 0.14), transparent 20%),
+    radial-gradient(circle at top right, rgba(20, 184, 166, 0.16), transparent 24%),
+    radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.12), transparent 18%),
+    radial-gradient(circle at bottom right, rgba(249, 115, 22, 0.1), transparent 16%),
+    radial-gradient(circle at 78% 72%, rgba(236, 72, 153, 0.08), transparent 16%),
+    linear-gradient(180deg, #0b1220 0%, #111827 100%);
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  transition:
+    background-color var(--app-transition),
+    border-color var(--app-transition),
+    box-shadow var(--app-transition),
+    color var(--app-transition);
+}
+
+body,
+.app-admin-wrap,
+.main-content,
+.auth-layout-wrap,
+.app-footer {
+  color: var(--app-text);
+}
+
+body .text-muted {
+  color: var(--app-text-muted) !important;
+}
+
+body .text-primary,
+body a,
+body .page-link,
+body .dropdown-item:active,
+body .dropdown-item.active {
+  color: var(--app-primary);
+}
+
+body a:hover {
+  color: var(--app-primary-strong);
+}
+
+body .text-success {
+  color: var(--app-green) !important;
+}
+
+body .text-info {
+  color: var(--app-blue) !important;
+}
+
+body .text-warning {
+  color: var(--app-orange) !important;
+}
+
+body .text-danger {
+  color: var(--app-red) !important;
+}
+
+::selection {
+  color: #ffffff;
+  background: rgba(37, 99, 235, 0.72);
+}
+
+.card,
+.table-responsive,
+.dropdown-menu,
+.modal-content,
+.vgt-wrap,
+.swal2-popup,
+.toast {
+  backdrop-filter: blur(18px);
+}
+
+.card,
+.modal-content,
+.dropdown-menu,
+.table-responsive,
+.toast,
+.swal2-popup,
+.popover {
+  border: 1px solid var(--app-border) !important;
+  border-radius: var(--app-radius-md) !important;
+  background: var(--app-surface) !important;
+  box-shadow: var(--app-shadow-sm) !important;
+}
+
+.card {
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+}
+
+.main-content .card,
+.auth-layout-wrap .card,
+.modal-content,
+.table-responsive,
+.vgt-wrap,
+.toast,
+.swal2-popup {
+  --card-accent: var(--app-blue);
+  --card-accent-strong: var(--app-cyan);
+  --card-accent-soft: rgba(37, 99, 235, 0.12);
+  --card-accent-soft-2: rgba(6, 182, 212, 0.1);
+}
+
+.main-content .card,
+.modal-content,
+.table-responsive,
+.vgt-wrap,
+.toast,
+.swal2-popup {
+  background:
+    radial-gradient(circle at top right, var(--card-accent-soft), transparent 26%),
+    radial-gradient(circle at bottom left, var(--card-accent-soft-2), transparent 34%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.99) 0%, rgba(255, 255, 255, 0.94) 100%) !important;
+}
+
+.card::before {
+  display: none !important;
+}
+
+.table-responsive,
+.vgt-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.table-responsive::before,
+.vgt-wrap::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--card-accent) 0%, var(--card-accent-strong) 100%);
+  opacity: 0.95;
+  z-index: 1;
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 1) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 1) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 1) .vgt-wrap {
+  --card-accent: var(--app-blue);
+  --card-accent-strong: var(--app-cyan);
+  --card-accent-soft: rgba(37, 99, 235, 0.14);
+  --card-accent-soft-2: rgba(6, 182, 212, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 2) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 2) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 2) .vgt-wrap {
+  --card-accent: var(--app-cyan);
+  --card-accent-strong: var(--app-teal);
+  --card-accent-soft: rgba(6, 182, 212, 0.14);
+  --card-accent-soft-2: rgba(20, 184, 166, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 3) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 3) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 3) .vgt-wrap {
+  --card-accent: var(--app-teal);
+  --card-accent-strong: var(--app-emerald);
+  --card-accent-soft: rgba(20, 184, 166, 0.14);
+  --card-accent-soft-2: rgba(16, 185, 129, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 4) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 4) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 4) .vgt-wrap {
+  --card-accent: var(--app-emerald);
+  --card-accent-strong: var(--app-green);
+  --card-accent-soft: rgba(16, 185, 129, 0.14);
+  --card-accent-soft-2: rgba(34, 197, 94, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 5) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 5) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 5) .vgt-wrap {
+  --card-accent: var(--app-blue);
+  --card-accent-strong: var(--app-cyan);
+  --card-accent-soft: rgba(37, 99, 235, 0.14);
+  --card-accent-soft-2: rgba(6, 182, 212, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 6) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 6) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 6) .vgt-wrap {
+  --card-accent: var(--app-teal);
+  --card-accent-strong: var(--app-pink);
+  --card-accent-soft: rgba(20, 184, 166, 0.14);
+  --card-accent-soft-2: rgba(236, 72, 153, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 7) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 7) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 7) .vgt-wrap {
+  --card-accent: var(--app-pink);
+  --card-accent-strong: var(--app-red);
+  --card-accent-soft: rgba(236, 72, 153, 0.14);
+  --card-accent-soft-2: rgba(239, 68, 68, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 8) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 8) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 8) .vgt-wrap {
+  --card-accent: var(--app-red);
+  --card-accent-strong: var(--app-orange);
+  --card-accent-soft: rgba(239, 68, 68, 0.14);
+  --card-accent-soft-2: rgba(249, 115, 22, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 9) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 9) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 9) .vgt-wrap {
+  --card-accent: var(--app-orange);
+  --card-accent-strong: var(--app-amber);
+  --card-accent-soft: rgba(249, 115, 22, 0.14);
+  --card-accent-soft-2: rgba(245, 158, 11, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 10) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 10) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 10) .vgt-wrap {
+  --card-accent: var(--app-amber);
+  --card-accent-strong: var(--app-yellow);
+  --card-accent-soft: rgba(245, 158, 11, 0.14);
+  --card-accent-soft-2: rgba(234, 179, 8, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 11) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 11) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 11) .vgt-wrap {
+  --card-accent: var(--app-yellow);
+  --card-accent-strong: var(--app-green);
+  --card-accent-soft: rgba(234, 179, 8, 0.14);
+  --card-accent-soft-2: rgba(34, 197, 94, 0.1);
+}
+
+.main-content .row > [class*="col"]:nth-child(12n + 12) .card,
+.main-content .row > [class*="col"]:nth-child(12n + 12) .table-responsive,
+.main-content .row > [class*="col"]:nth-child(12n + 12) .vgt-wrap {
+  --card-accent: var(--app-slate);
+  --card-accent-strong: var(--app-indigo);
+  --card-accent-soft: rgba(51, 65, 85, 0.12);
+  --card-accent-soft-2: rgba(37, 99, 235, 0.1);
+}
+
+.card:hover,
+.table-responsive:hover,
+.vgt-wrap:hover {
+  box-shadow: var(--app-shadow-md) !important;
+}
+
+.card-header,
+.card-footer,
+.modal-header,
+.modal-footer {
+  border-color: var(--app-border) !important;
+  background: transparent !important;
+}
+
+.card-title,
+.modal-title,
+.swal2-title {
+  color: var(--app-text) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em;
+}
+
+.btn {
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+  border-width: 1px !important;
+  box-shadow: none;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-success,
+.btn-info,
+.btn-warning,
+.btn-danger,
+.btn-light,
+.btn-dark,
+.btn-outline-primary,
+.btn-outline-secondary,
+.btn-outline-success,
+.btn-outline-info,
+.btn-outline-warning,
+.btn-outline-danger,
+.btn-outline-light,
+.btn-outline-dark,
+.btn:not(.btn-link):not(.dropdown-toggle) {
+  background: var(--app-button-gradient) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 16px 26px -18px rgba(37, 99, 235, 0.34),
+    0 14px 22px -18px rgba(6, 182, 212, 0.34) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active,
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:not(:disabled):not(.disabled):active,
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:not(:disabled):not(.disabled):active,
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:not(:disabled):not(.disabled):active,
+.btn-warning:hover,
+.btn-warning:focus,
+.btn-warning:not(:disabled):not(.disabled):active,
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-danger:not(:disabled):not(.disabled):active,
+.btn-light:hover,
+.btn-light:focus,
+.btn-light:not(:disabled):not(.disabled):active,
+.btn-dark:hover,
+.btn-dark:focus,
+.btn-dark:not(:disabled):not(.disabled):active,
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:not(:disabled):not(.disabled):active,
+.btn-outline-secondary:hover,
+.btn-outline-secondary:focus,
+.btn-outline-secondary:not(:disabled):not(.disabled):active,
+.btn-outline-success:hover,
+.btn-outline-success:focus,
+.btn-outline-success:not(:disabled):not(.disabled):active,
+.btn-outline-info:hover,
+.btn-outline-info:focus,
+.btn-outline-info:not(:disabled):not(.disabled):active,
+.btn-outline-warning:hover,
+.btn-outline-warning:focus,
+.btn-outline-warning:not(:disabled):not(.disabled):active,
+.btn-outline-danger:hover,
+.btn-outline-danger:focus,
+.btn-outline-danger:not(:disabled):not(.disabled):active,
+.btn-outline-light:hover,
+.btn-outline-light:focus,
+.btn-outline-light:not(:disabled):not(.disabled):active,
+.btn-outline-dark:hover,
+.btn-outline-dark:focus,
+.btn-outline-dark:not(:disabled):not(.disabled):active,
+.btn:not(.btn-link):not(.dropdown-toggle):hover,
+.btn:not(.btn-link):not(.dropdown-toggle):focus,
+.btn:not(.btn-link):not(.dropdown-toggle):not(:disabled):not(.disabled):active {
+  background: var(--app-button-gradient-hover) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 20px 34px -22px rgba(37, 99, 235, 0.38),
+    0 18px 28px -24px rgba(6, 182, 212, 0.38) !important;
+}
+
+.btn:not(.btn-link):not(.dropdown-toggle).disabled,
+.btn:not(.btn-link):not(.dropdown-toggle):disabled {
+  opacity: 0.68;
+  box-shadow: none !important;
+}
+
+.btn:focus,
+.btn.focus,
+.form-control:focus,
+.custom-select:focus,
+.input-group-text:focus,
+.v-select.vs--open .vs__dropdown-toggle,
+.v-select .vs__dropdown-toggle:focus-within,
+.page-link:focus,
+.dropdown-item:focus {
+  outline: none !important;
+  border-color: rgba(37, 99, 235, 0.36) !important;
+  box-shadow:
+    0 0 0 0.22rem rgba(37, 99, 235, 0.12),
+    0 0 0 0.36rem rgba(6, 182, 212, 0.06) !important;
+}
+
+.btn-primary,
+.page-item.active .page-link,
+.nav-pills .nav-link.active,
+.custom-control-input:checked ~ .custom-control-label::before {
+  background: var(--app-button-gradient) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 16px 28px -18px rgba(37, 99, 235, 0.38),
+    0 12px 20px -16px rgba(6, 182, 212, 0.32) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled):active,
+.page-item.active .page-link:hover {
+  background: var(--app-button-gradient-hover) !important;
+}
+
+.badge-primary,
+.badge-outline-primary {
+  background: rgba(37, 99, 235, 0.14) !important;
+  border: 1px solid rgba(37, 99, 235, 0.2) !important;
+  color: #1d4ed8 !important;
+}
+
+.badge-secondary {
+  background: rgba(236, 72, 153, 0.12) !important;
+  border: 1px solid rgba(236, 72, 153, 0.18) !important;
+  color: #be185d !important;
+}
+
+.badge-success,
+.badge-outline-success {
+  background: rgba(16, 185, 129, 0.14) !important;
+  border: 1px solid rgba(16, 185, 129, 0.2) !important;
+  color: #047857 !important;
+}
+
+.badge-info,
+.badge-outline-info {
+  background: rgba(14, 165, 233, 0.14) !important;
+  border: 1px solid rgba(14, 165, 233, 0.2) !important;
+  color: #0369a1 !important;
+}
+
+.badge-warning,
+.badge-outline-warning {
+  background: rgba(245, 158, 11, 0.16) !important;
+  border: 1px solid rgba(245, 158, 11, 0.22) !important;
+  color: #b45309 !important;
+}
+
+.badge-danger,
+.badge-outline-danger {
+  background: rgba(239, 68, 68, 0.14) !important;
+  border: 1px solid rgba(239, 68, 68, 0.2) !important;
+  color: #b91c1c !important;
+}
+
+.badge-dark,
+.badge-outline-dark {
+  background: rgba(2, 6, 23, 0.08) !important;
+  border: 1px solid rgba(51, 65, 85, 0.18) !important;
+  color: var(--app-slate) !important;
+}
+
+.badge-light,
+.badge-outline-light {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 1px solid rgba(148, 163, 184, 0.24) !important;
+  color: var(--app-slate) !important;
+}
+
+.btn-link,
+.main-header .btn-link {
+  color: var(--header-icon-color) !important;
+}
+
+.btn:hover,
+.page-link:hover,
+.nav-link:hover,
+.card-icon-bg:hover {
+  transform: translateY(-1px);
+}
+
+.badge {
+  border-radius: 999px !important;
+  padding: 0.42em 0.8em !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+}
+
+.form-group label,
+.custom-control-label,
+.input-group-text,
+.form-text {
+  color: var(--app-text-soft) !important;
+}
+
+.form-control,
+.custom-select,
+.input-group-text,
+.v-select .vs__dropdown-toggle,
+.multiselect__tags,
+.multiselect__single,
+.multiselect__content-wrapper,
+.vgt-input {
+  min-height: 46px;
+  border-radius: var(--app-radius-sm) !important;
+  border: 1px solid var(--app-border) !important;
+  background: rgba(255, 255, 255, 0.86) !important;
+  color: var(--app-text) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.form-control::placeholder,
+.v-select .vs__search::placeholder,
+.vgt-input::placeholder {
+  color: var(--app-text-muted) !important;
+}
+
+.input-group-text {
+  background: var(--app-surface-muted) !important;
+}
+
+.v-select .vs__dropdown-toggle {
+  padding: 0.2rem 0.55rem;
+}
+
+.v-select .vs__selected,
+.v-select .vs__search,
+.multiselect__input,
+.multiselect__single {
+  color: var(--app-text) !important;
+}
+
+.v-select .vs__dropdown-menu,
+.multiselect__content-wrapper {
+  border-radius: var(--app-radius-md) !important;
+  border: 1px solid var(--app-border) !important;
+  background: var(--app-surface) !important;
+  box-shadow: var(--app-shadow-sm) !important;
+}
+
+.v-select .vs__dropdown-option,
+.multiselect__option {
+  color: var(--app-text-soft) !important;
+}
+
+.v-select .vs__dropdown-option--highlight,
+.v-select .vs__dropdown-option--selected,
+.multiselect__option--highlight,
+.multiselect__option--selected {
+  background: rgba(37, 99, 235, 0.1) !important;
+  color: #1d4ed8 !important;
+}
+
+.dropdown-menu {
+  padding: 0.55rem;
+}
+
+.dropdown-item {
+  border-radius: 12px;
+  color: var(--app-text-soft) !important;
+  font-weight: 600;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background: rgba(37, 99, 235, 0.08) !important;
+  color: #1d4ed8 !important;
+}
+
+.dropdown-menu .dropdown-item:nth-child(6n + 1):hover,
+.dropdown-menu .dropdown-item:nth-child(6n + 1):focus {
+  background: rgba(37, 99, 235, 0.1) !important;
+  color: #1d4ed8 !important;
+}
+
+.dropdown-menu .dropdown-item:nth-child(6n + 2):hover,
+.dropdown-menu .dropdown-item:nth-child(6n + 2):focus {
+  background: rgba(6, 182, 212, 0.1) !important;
+  color: #0f766e !important;
+}
+
+.dropdown-menu .dropdown-item:nth-child(6n + 3):hover,
+.dropdown-menu .dropdown-item:nth-child(6n + 3):focus {
+  background: rgba(16, 185, 129, 0.1) !important;
+  color: #047857 !important;
+}
+
+.dropdown-menu .dropdown-item:nth-child(6n + 4):hover,
+.dropdown-menu .dropdown-item:nth-child(6n + 4):focus {
+  background: rgba(249, 115, 22, 0.1) !important;
+  color: #c2410c !important;
+}
+
+.dropdown-menu .dropdown-item:nth-child(6n + 5):hover,
+.dropdown-menu .dropdown-item:nth-child(6n + 5):focus {
+  background: rgba(236, 72, 153, 0.1) !important;
+  color: #be185d !important;
+}
+
+.dropdown-menu .dropdown-item:nth-child(6n + 6):hover,
+.dropdown-menu .dropdown-item:nth-child(6n + 6):focus {
+  background: rgba(20, 184, 166, 0.1) !important;
+  color: #0f766e !important;
+}
+
+.main-header,
+.notification-dropdown,
+.main-header .dropdown-menu-right,
+.main-header .dropdown-menu-left {
+  background: var(--header-surface) !important;
+  border-color: var(--header-border) !important;
+}
+
+.main-header {
+  backdrop-filter: blur(20px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap !important;
+  gap: 0.8rem;
+  padding-inline: clamp(0.9rem, 1.6vw, 1.4rem);
+  min-width: 0;
+}
+
+.main-header > * {
+  min-width: 0;
+}
+
+.main-header .header-spacer {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.main-header .header-part-right {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 1 auto;
+  flex-wrap: nowrap !important;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.main-header .header-part-right > * {
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.main-header .header-dropdown,
+.main-header .header-menu-dropdown,
+.main-header .header-user-dropdown,
+.main-header .badge-top-container,
+.main-header .user {
+  margin: 0 !important;
+}
+
+.main-header .header-pos-link {
+  min-height: 40px;
+  padding-inline: 0.95rem !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.main-header .header-pos-link .ul-btn__text {
+  margin-left: 0 !important;
+}
+
+.main-header .header-dropdown .dropdown-toggle,
+.main-header .badge-top-container .dropdown-toggle,
+.main-header .header-user-dropdown .dropdown-toggle {
+  padding: 0 !important;
+}
+
+.main-header .header-user-dropdown,
+.main-header .user {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto !important;
+}
+
+.main-header .header-icon,
+.main-header .btn-link,
+.main-header .dropdown-toggle {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  background: var(--header-icon-bg) !important;
+  color: var(--header-icon-color) !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.main-header .header-part-right .dropdown:nth-of-type(1) .header-icon {
+  background: rgba(14, 165, 233, 0.12) !important;
+  color: var(--app-blue) !important;
+}
+
+.main-header .header-part-right .dropdown:nth-of-type(2) .header-icon {
+  background: rgba(245, 158, 11, 0.14) !important;
+  color: var(--app-orange) !important;
+}
+
+.main-header .header-icon:hover,
+.main-header .btn-link:hover,
+.main-header .dropdown-toggle:hover {
+  background: var(--header-icon-hover) !important;
+  color: var(--app-cyan) !important;
+}
+
+.main-header .user img,
+.main-header #userDropdown {
+  width: 40px;
+  height: 40px;
+  display: block;
+  object-fit: cover;
+  border: 2px solid rgba(37, 99, 235, 0.18);
+  box-shadow:
+    0 12px 22px -16px rgba(37, 99, 235, 0.28),
+    0 10px 18px -16px rgba(6, 182, 212, 0.26);
+}
+
+.main-header .notification-dropdown,
+.main-header .dropdown-menu-right,
+.main-header .dropdown-menu-left {
+  max-width: min(92vw, 360px);
+}
+
+.main-header .notification-dropdown .dropdown-item {
+  height: auto;
+  min-height: 74px;
+  margin-bottom: 0.35rem;
+  border: 1px solid transparent;
+  background: transparent !important;
+}
+
+.main-header .notification-dropdown .dropdown-item:last-child {
+  margin-bottom: 0;
+}
+
+.main-header .notification-dropdown .dropdown-item:hover {
+  border-color: var(--app-border);
+  background: linear-gradient(
+    135deg,
+    rgba(37, 99, 235, 0.08) 0%,
+    rgba(6, 182, 212, 0.08) 52%,
+    rgba(20, 184, 166, 0.06) 100%
+  ) !important;
+}
+
+.main-header .notification-dropdown .notification-icon {
+  width: 50px;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    rgba(37, 99, 235, 0.16) 0%,
+    rgba(6, 182, 212, 0.14) 52%,
+    rgba(20, 184, 166, 0.12) 100%
+  ) !important;
+}
+
+.badge-top-container .badge {
+  min-width: 20px;
+  min-height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  top: -4px;
+  right: -4px;
+  box-shadow:
+    0 10px 16px -12px rgba(37, 99, 235, 0.34),
+    0 8px 14px -12px rgba(236, 72, 153, 0.24);
+}
+
+@media (max-width: 991.98px) {
+  .main-header {
+    gap: 0.55rem;
+    padding-inline: 0.85rem;
+  }
+
+  .main-header .header-part-right {
+    gap: 0.35rem;
+  }
+
+  .main-header .header-icon,
+  .main-header .btn-link,
+  .main-header .dropdown-toggle,
+  .main-header .user img,
+  .main-header #userDropdown {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+
+  .main-header .header-pos-link {
+    min-height: 38px;
+    padding-inline: 0.85rem !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .main-header {
+    gap: 0.45rem;
+    padding-inline: 0.75rem;
+  }
+
+  .main-header .header-part-right {
+    gap: 0.3rem;
+  }
+
+  .main-header .header-icon,
+  .main-header .btn-link,
+  .main-header .dropdown-toggle,
+  .main-header .user img,
+  .main-header #userDropdown {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+  }
+
+  .main-header .header-pos-link {
+    min-height: 36px;
+    padding-inline: 0.75rem !important;
+    font-size: 0.8rem !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .main-header .notification-dropdown,
+  .main-header .dropdown-menu-right,
+  .main-header .dropdown-menu-left {
+    max-width: calc(100vw - 1rem);
+  }
+
+  .main-header .header-pos-link {
+    padding-inline: 0.72rem !important;
+  }
+
+  .main-header .header-pos-link .ul-btn__text {
+    font-size: 0.76rem;
+  }
+}
+
+.card-icon-bg,
+.card-icon-bg-primary,
+.card-icon-bg-secondary {
+  border: 1px solid var(--card-accent-soft) !important;
+  background:
+    radial-gradient(circle at top right, var(--card-accent-soft), transparent 26%),
+    radial-gradient(circle at bottom left, var(--card-accent-soft-2), transparent 28%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 255, 0.95) 100%) !important;
+}
+
+.card-icon-bg [class^="i-"],
+.card-icon-bg-primary [class^="i-"],
+.card-icon-bg-secondary [class^="i-"] {
+  color: var(--card-accent) !important;
+}
+
+.card-icon-bg .text-primary,
+.card-icon-bg-primary .text-primary,
+.card-icon-bg-secondary .text-primary {
+  color: var(--card-accent) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .group-header.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .submenu-item.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .nested-header.active {
+  background: rgba(14, 165, 233, 0.18) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .group-header.active::before,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .submenu-item.active .active-dot {
+  background: #38bdf8 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .submenu-item.active .submenu-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .group-header.active .group-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .nested-header.active {
+  color: #7dd3fc !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 1) .submenu-list {
+  border-inline-start-color: rgba(56, 189, 248, 0.22) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .group-header.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .submenu-item.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .nested-header.active {
+  background: rgba(16, 185, 129, 0.18) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .group-header.active::before,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .submenu-item.active .active-dot {
+  background: #34d399 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .submenu-item.active .submenu-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .group-header.active .group-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .nested-header.active {
+  color: #6ee7b7 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 2) .submenu-list {
+  border-inline-start-color: rgba(52, 211, 153, 0.22) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .group-header.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .submenu-item.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .nested-header.active {
+  background: rgba(20, 184, 166, 0.18) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .group-header.active::before,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .submenu-item.active .active-dot {
+  background: #2dd4bf !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .submenu-item.active .submenu-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .group-header.active .group-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .nested-header.active {
+  color: #99f6e4 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 3) .submenu-list {
+  border-inline-start-color: rgba(45, 212, 191, 0.22) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .group-header.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .submenu-item.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .nested-header.active {
+  background: rgba(245, 158, 11, 0.18) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .group-header.active::before,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .submenu-item.active .active-dot {
+  background: #fbbf24 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .submenu-item.active .submenu-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .group-header.active .group-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .nested-header.active {
+  color: #fcd34d !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 4) .submenu-list {
+  border-inline-start-color: rgba(251, 191, 36, 0.22) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .group-header.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .submenu-item.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .nested-header.active {
+  background: rgba(236, 72, 153, 0.18) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .group-header.active::before,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .submenu-item.active .active-dot {
+  background: #f472b6 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .submenu-item.active .submenu-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .group-header.active .group-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .nested-header.active {
+  color: #f9a8d4 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 5) .submenu-list {
+  border-inline-start-color: rgba(244, 114, 182, 0.22) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .group-header.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .submenu-item.active,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .nested-header.active {
+  background: rgba(99, 102, 241, 0.2) !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .group-header.active::before,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .submenu-item.active .active-dot {
+  background: #818cf8 !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .submenu-item.active .submenu-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .group-header.active .group-icon,
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .nested-header.active {
+  color: #c7d2fe !important;
+}
+
+.app-sidebar .nav-menu > .menu-group:nth-of-type(6n + 6) .submenu-list {
+  border-inline-start-color: rgba(129, 140, 248, 0.22) !important;
+}
+
+.app-sidebar .nav-menu > .menu-item.active {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.15) 0%,
+    rgba(14, 165, 233, 0.24) 30%,
+    rgba(124, 58, 237, 0.34) 100%
+  ),
+  var(--app-button-gradient) !important;
+}
+
+.nav-tabs,
+.nav-pills {
+  gap: 0.4rem;
+  border-bottom-color: transparent;
+}
+
+.nav-tabs .nav-link,
+.nav-pills .nav-link {
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--app-text-soft);
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.nav-tabs .nav-link.active,
+.nav-pills .nav-link.active {
+  border-color: transparent;
+  color: #ffffff !important;
+  background: var(--app-button-gradient) !important;
+  box-shadow:
+    0 16px 26px -18px rgba(37, 99, 235, 0.32),
+    0 12px 20px -18px rgba(6, 182, 212, 0.28) !important;
+}
+
+.nav-tabs .nav-link:nth-child(6n + 1),
+.nav-pills .nav-link:nth-child(6n + 1) {
+  background: rgba(37, 99, 235, 0.08);
+  color: #1d4ed8;
+}
+
+.nav-tabs .nav-link:nth-child(6n + 2),
+.nav-pills .nav-link:nth-child(6n + 2) {
+  background: rgba(6, 182, 212, 0.08);
+  color: #0f766e;
+}
+
+.nav-tabs .nav-link:nth-child(6n + 3),
+.nav-pills .nav-link:nth-child(6n + 3) {
+  background: rgba(16, 185, 129, 0.08);
+  color: #047857;
+}
+
+.nav-tabs .nav-link:nth-child(6n + 4),
+.nav-pills .nav-link:nth-child(6n + 4) {
+  background: rgba(249, 115, 22, 0.08);
+  color: #c2410c;
+}
+
+.nav-tabs .nav-link:nth-child(6n + 5),
+.nav-pills .nav-link:nth-child(6n + 5) {
+  background: rgba(236, 72, 153, 0.08);
+  color: #be185d;
+}
+
+.nav-tabs .nav-link:nth-child(6n + 6),
+.nav-pills .nav-link:nth-child(6n + 6) {
+  background: rgba(20, 184, 166, 0.08);
+  color: #0f766e;
+}
+
+.page-link {
+  border-radius: 12px !important;
+  border-color: var(--app-border) !important;
+  background: rgba(255, 255, 255, 0.82) !important;
+}
+
+.app-footer,
+.footer_wrap .app-footer {
+  margin-top: 2rem;
+  padding: 1.1rem 1.35rem;
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-radius-md);
+  background: var(--app-surface-soft) !important;
+  box-shadow: var(--app-shadow-xs);
+}
+
+.footer_wrap .footer-bottom {
+  border-color: var(--app-border) !important;
+}
+
+.footer_wrap p {
+  color: var(--app-text-muted);
+  font-weight: 600;
+}
+
+.auth-layout-wrap {
+  position: relative;
+  overflow: hidden;
+  padding: 2rem 1rem;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.2), transparent 28%),
+    radial-gradient(circle at top center, rgba(37, 99, 235, 0.14), transparent 18%),
+    radial-gradient(circle at 78% 18%, rgba(6, 182, 212, 0.14), transparent 18%),
+    radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.14), transparent 22%),
+    radial-gradient(circle at 18% 86%, rgba(245, 158, 11, 0.12), transparent 18%),
+    radial-gradient(circle at bottom right, rgba(236, 72, 153, 0.14), transparent 22%),
+    linear-gradient(145deg, #eef2ff 0%, #f8fafc 36%, #fdf2f8 100%) !important;
+}
+
+.auth-layout-wrap::before,
+.auth-layout-wrap::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(14px);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.auth-layout-wrap::before {
+  top: 5%;
+  left: -4rem;
+  width: 14rem;
+  height: 14rem;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.18), rgba(6, 182, 212, 0.18));
+}
+
+.auth-layout-wrap::after {
+  right: -5rem;
+  bottom: 4%;
+  width: 16rem;
+  height: 16rem;
+  background: linear-gradient(135deg, rgba(236, 72, 153, 0.16), rgba(245, 158, 11, 0.14));
+}
+
+.auth-layout-wrap .auth-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 460px);
+  min-width: 0;
+}
+
+.auth-layout-wrap .card {
+  border-radius: var(--app-radius-lg) !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+}
+
+.auth-layout-wrap .p-4 {
+  padding: 2rem !important;
+}
+
+.auth-layout-wrap .auth-logo img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  padding: 0.7rem;
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    rgba(37, 99, 235, 0.08) 0%,
+    rgba(6, 182, 212, 0.08) 58%,
+    rgba(245, 158, 11, 0.08) 100%
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.auth-layout-wrap h1 {
+  font-size: 1.65rem;
+  color: var(--app-text);
+  font-weight: 800;
+}
+
+.table,
+.table-responsive,
+.vgt-wrap,
+.vgt-global-search.vgt-clearfix,
+.vgt-wrap__footer.vgt-clearfix {
+  border-radius: var(--ui-table-radius) !important;
+}
+
+.main-content .table-responsive,
+.main-content .vgt-wrap {
+  --card-accent: var(--ui-table-accent) !important;
+  --card-accent-strong: var(--app-cyan) !important;
+  --card-accent-soft: var(--ui-table-accent-soft) !important;
+  --card-accent-soft-2: rgba(6, 182, 212, 0.08) !important;
+}
+
+.table thead th,
+.vgt-table th {
+  background: linear-gradient(180deg, rgba(249, 252, 255, 0.98) 0%, rgba(238, 245, 255, 0.98) 100%) !important;
+  color: var(--ui-table-head-color) !important;
+  border-bottom: 1px solid var(--ui-table-border) !important;
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.22) !important;
+}
+
+.table thead th:nth-child(6n + 1),
+.vgt-table th:nth-child(6n + 1) {
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.22) !important;
+}
+
+.table thead th:nth-child(6n + 2),
+.vgt-table th:nth-child(6n + 2) {
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.22) !important;
+}
+
+.table thead th:nth-child(6n + 3),
+.vgt-table th:nth-child(6n + 3) {
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.22) !important;
+}
+
+.table thead th:nth-child(6n + 4),
+.vgt-table th:nth-child(6n + 4) {
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.22) !important;
+}
+
+.table thead th:nth-child(6n + 5),
+.vgt-table th:nth-child(6n + 5) {
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.22) !important;
+}
+
+.table thead th:nth-child(6n + 6),
+.vgt-table th:nth-child(6n + 6) {
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.22) !important;
+}
+
+.table-responsive,
+.vgt-wrap {
+  padding: 0 !important;
+  border: 1px solid var(--ui-table-border) !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.99) 0%, rgba(251, 253, 255, 0.98) 100%) !important;
+  box-shadow: var(--ui-table-shadow) !important;
+  overflow: hidden !important;
+}
+
+.table-responsive:hover,
+.vgt-wrap:hover {
+  border-color: rgba(96, 165, 250, 0.34) !important;
+  box-shadow:
+    0 22px 44px -34px rgba(37, 99, 235, 0.24),
+    0 18px 30px -30px rgba(15, 23, 42, 0.18) !important;
+}
+
+.table-responsive::before,
+.vgt-wrap::before {
+  display: none !important;
+}
+
+.table-responsive .table,
+.vgt-wrap table {
+  margin-bottom: 0 !important;
+  background: transparent !important;
+}
+
+table.tableOne.vgt-table thead tr th,
+.order-table.vgt-table thead th,
+.table > thead > tr > th,
+.table > thead > tr > td {
+  background: linear-gradient(180deg, rgba(249, 252, 255, 0.98) 0%, rgba(238, 245, 255, 0.98) 100%) !important;
+  color: var(--ui-table-head-color) !important;
+  border-bottom: 1px solid var(--ui-table-border) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+}
+
+body.dark-theme table.tableOne.vgt-table thead tr th,
+body.dark-theme .order-table.vgt-table thead th,
+body.dark-theme .table > thead > tr > th,
+body.dark-theme .table > thead > tr > td {
+  background: var(--ui-table-head-bg) !important;
+  color: var(--ui-table-head-color) !important;
+  border-bottom: 1px solid var(--ui-table-border) !important;
+}
+
+table.tableOne.vgt-table tbody tr td,
+table.tableOne.vgt-table tbody tr th,
+.order-table.vgt-table tbody tr td,
+.order-table.vgt-table tbody tr th,
+.table > tbody > tr > td,
+.table > tbody > tr > th,
+.table > tfoot > tr > td,
+.table > tfoot > tr > th {
+  background: transparent !important;
+  color: var(--ui-table-text) !important;
+  border-color: var(--ui-table-row-border) !important;
+  padding-top: 0.85rem !important;
+  padding-bottom: 0.85rem !important;
+}
+
+table.tableOne.vgt-table tbody tr:nth-child(odd) td,
+table.tableOne.vgt-table tbody tr:nth-child(odd) th,
+.order-table.vgt-table tbody tr:nth-child(odd) td,
+.order-table.vgt-table tbody tr:nth-child(odd) th,
+.table > tbody > tr:nth-child(odd) > td,
+.table > tbody > tr:nth-child(odd) > th {
+  background: var(--ui-table-stripe) !important;
+}
+
+table.tableOne.vgt-table tbody tr:hover td,
+table.tableOne.vgt-table tbody tr:hover th,
+.order-table.vgt-table tbody tr:hover td,
+.order-table.vgt-table tbody tr:hover th,
+.table > tbody > tr:hover > td,
+.table > tbody > tr:hover > th {
+  background: var(--ui-table-hover) !important;
+}
+
+.vgt-wrap .i-Eye:before,
+.vgt-wrap .i-Eye-2:before,
+.table-responsive .i-Eye:before,
+.table-responsive .i-Eye-2:before,
+.table .i-Eye:before,
+.table .i-Eye-2:before {
+  content: "\e871";
+}
+
+.vgt-wrap .i-Edit:before,
+.vgt-wrap .i-Pen-2:before,
+.table-responsive .i-Edit:before,
+.table-responsive .i-Pen-2:before,
+.table .i-Edit:before,
+.table .i-Pen-2:before {
+  content: "\eb4a";
+}
+
+.vgt-wrap .i-Close-Window:before,
+.vgt-wrap .i-Close:before,
+.table-responsive .i-Close-Window:before,
+.table-responsive .i-Close:before,
+.table .i-Close-Window:before,
+.table .i-Close:before {
+  content: "\e8b1";
+}
+
+.vgt-wrap tbody a > .i-Eye,
+.vgt-wrap tbody a > .i-Edit,
+.vgt-wrap tbody a > .i-Pen-2,
+.vgt-wrap tbody a > .i-Close-Window,
+.vgt-wrap tbody a > .i-Close,
+.vgt-wrap tbody a > .fa-eye,
+.vgt-wrap tbody a > .fa-edit,
+.vgt-wrap tbody a > .fa-pen,
+.vgt-wrap tbody a > .fa-pencil,
+.vgt-wrap tbody a > .fa-trash,
+.vgt-wrap tbody a > .fa-trash-alt,
+.vgt-wrap tbody button > .i-Eye,
+.vgt-wrap tbody button > .i-Edit,
+.vgt-wrap tbody button > .i-Pen-2,
+.vgt-wrap tbody button > .i-Close-Window,
+.vgt-wrap tbody button > .i-Close,
+.vgt-wrap tbody button > .fa-eye,
+.vgt-wrap tbody button > .fa-edit,
+.vgt-wrap tbody button > .fa-pen,
+.vgt-wrap tbody button > .fa-pencil,
+.vgt-wrap tbody button > .fa-trash,
+.vgt-wrap tbody button > .fa-trash-alt,
+.vgt-wrap tbody .btn > .i-Eye,
+.vgt-wrap tbody .btn > .i-Edit,
+.vgt-wrap tbody .btn > .i-Pen-2,
+.vgt-wrap tbody .btn > .i-Close-Window,
+.vgt-wrap tbody .btn > .i-Close,
+.vgt-wrap tbody .btn > .fa-eye,
+.vgt-wrap tbody .btn > .fa-edit,
+.vgt-wrap tbody .btn > .fa-pen,
+.vgt-wrap tbody .btn > .fa-pencil,
+.vgt-wrap tbody .btn > .fa-trash,
+.vgt-wrap tbody .btn > .fa-trash-alt,
+.table-responsive tbody a > .i-Eye,
+.table-responsive tbody a > .i-Edit,
+.table-responsive tbody a > .i-Pen-2,
+.table-responsive tbody a > .i-Close-Window,
+.table-responsive tbody a > .i-Close,
+.table-responsive tbody a > .fa-eye,
+.table-responsive tbody a > .fa-edit,
+.table-responsive tbody a > .fa-pen,
+.table-responsive tbody a > .fa-pencil,
+.table-responsive tbody a > .fa-trash,
+.table-responsive tbody a > .fa-trash-alt,
+.table-responsive tbody button > .i-Eye,
+.table-responsive tbody button > .i-Edit,
+.table-responsive tbody button > .i-Pen-2,
+.table-responsive tbody button > .i-Close-Window,
+.table-responsive tbody button > .i-Close,
+.table-responsive tbody button > .fa-eye,
+.table-responsive tbody button > .fa-edit,
+.table-responsive tbody button > .fa-pen,
+.table-responsive tbody button > .fa-pencil,
+.table-responsive tbody button > .fa-trash,
+.table-responsive tbody button > .fa-trash-alt,
+.table-responsive tbody .btn > .i-Eye,
+.table-responsive tbody .btn > .i-Edit,
+.table-responsive tbody .btn > .i-Pen-2,
+.table-responsive tbody .btn > .i-Close-Window,
+.table-responsive tbody .btn > .i-Close,
+.table-responsive tbody .btn > .fa-eye,
+.table-responsive tbody .btn > .fa-edit,
+.table-responsive tbody .btn > .fa-pen,
+.table-responsive tbody .btn > .fa-pencil,
+.table-responsive tbody .btn > .fa-trash,
+.table-responsive tbody .btn > .fa-trash-alt,
+.table tbody a > .i-Eye,
+.table tbody a > .i-Edit,
+.table tbody a > .i-Pen-2,
+.table tbody a > .i-Close-Window,
+.table tbody a > .i-Close,
+.table tbody a > .fa-eye,
+.table tbody a > .fa-edit,
+.table tbody a > .fa-pen,
+.table tbody a > .fa-pencil,
+.table tbody a > .fa-trash,
+.table tbody a > .fa-trash-alt,
+.table tbody button > .i-Eye,
+.table tbody button > .i-Edit,
+.table tbody button > .i-Pen-2,
+.table tbody button > .i-Close-Window,
+.table tbody button > .i-Close,
+.table tbody button > .fa-eye,
+.table tbody button > .fa-edit,
+.table tbody button > .fa-pen,
+.table tbody button > .fa-pencil,
+.table tbody button > .fa-trash,
+.table tbody button > .fa-trash-alt,
+.table tbody .btn > .i-Eye,
+.table tbody .btn > .i-Edit,
+.table tbody .btn > .i-Pen-2,
+.table tbody .btn > .i-Close-Window,
+.table tbody .btn > .i-Close,
+.table tbody .btn > .fa-eye,
+.table tbody .btn > .fa-edit,
+.table tbody .btn > .fa-pen,
+.table tbody .btn > .fa-pencil,
+.table tbody .btn > .fa-trash,
+.table tbody .btn > .fa-trash-alt,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Pen-2,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close-Window,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pen,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pencil,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table-responsive .dropdown-menu .dropdown-item > .i-Eye,
+.table-responsive .dropdown-menu .dropdown-item > .i-Edit,
+.table-responsive .dropdown-menu .dropdown-item > .i-Pen-2,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close-Window,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close,
+.table-responsive .dropdown-menu .dropdown-item > .fa-eye,
+.table-responsive .dropdown-menu .dropdown-item > .fa-edit,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pen,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pencil,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table .dropdown-menu .dropdown-item > .i-Eye,
+.table .dropdown-menu .dropdown-item > .i-Edit,
+.table .dropdown-menu .dropdown-item > .i-Pen-2,
+.table .dropdown-menu .dropdown-item > .i-Close-Window,
+.table .dropdown-menu .dropdown-item > .i-Close,
+.table .dropdown-menu .dropdown-item > .fa-eye,
+.table .dropdown-menu .dropdown-item > .fa-edit,
+.table .dropdown-menu .dropdown-item > .fa-pen,
+.table .dropdown-menu .dropdown-item > .fa-pencil,
+.table .dropdown-menu .dropdown-item > .fa-trash,
+.table .dropdown-menu .dropdown-item > .fa-trash-alt {
+  width: 2.35rem;
+  height: 2.35rem;
+  min-width: 2.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  font-size: 1rem !important;
+  line-height: 1;
+  border: 1px solid transparent;
+  position: relative;
+  overflow: hidden;
+  vertical-align: middle;
+  transition:
+    transform var(--app-transition),
+    filter var(--app-transition),
+    background-color var(--app-transition),
+    box-shadow var(--app-transition),
+    border-color var(--app-transition),
+    color var(--app-transition);
+  box-shadow:
+    0 12px 24px -20px rgba(15, 23, 42, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Pen-2,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close-Window,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pen,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pencil,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table-responsive .dropdown-menu .dropdown-item > .i-Eye,
+.table-responsive .dropdown-menu .dropdown-item > .i-Edit,
+.table-responsive .dropdown-menu .dropdown-item > .i-Pen-2,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close-Window,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close,
+.table-responsive .dropdown-menu .dropdown-item > .fa-eye,
+.table-responsive .dropdown-menu .dropdown-item > .fa-edit,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pen,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pencil,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table .dropdown-menu .dropdown-item > .i-Eye,
+.table .dropdown-menu .dropdown-item > .i-Edit,
+.table .dropdown-menu .dropdown-item > .i-Pen-2,
+.table .dropdown-menu .dropdown-item > .i-Close-Window,
+.table .dropdown-menu .dropdown-item > .i-Close,
+.table .dropdown-menu .dropdown-item > .fa-eye,
+.table .dropdown-menu .dropdown-item > .fa-edit,
+.table .dropdown-menu .dropdown-item > .fa-pen,
+.table .dropdown-menu .dropdown-item > .fa-pencil,
+.table .dropdown-menu .dropdown-item > .fa-trash,
+.table .dropdown-menu .dropdown-item > .fa-trash-alt {
+  margin-right: 0.7rem !important;
+  font-size: 0.95rem !important;
+}
+
+.vgt-wrap tbody a > .i-Eye,
+.vgt-wrap tbody button > .i-Eye,
+.vgt-wrap tbody .btn > .i-Eye,
+.vgt-wrap tbody a > .fa-eye,
+.vgt-wrap tbody button > .fa-eye,
+.vgt-wrap tbody .btn > .fa-eye,
+.table-responsive tbody a > .i-Eye,
+.table-responsive tbody button > .i-Eye,
+.table-responsive tbody .btn > .i-Eye,
+.table-responsive tbody a > .fa-eye,
+.table-responsive tbody button > .fa-eye,
+.table-responsive tbody .btn > .fa-eye,
+.table tbody a > .i-Eye,
+.table tbody button > .i-Eye,
+.table tbody .btn > .i-Eye,
+.table tbody a > .fa-eye,
+.table tbody button > .fa-eye,
+.table tbody .btn > .fa-eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-eye,
+.table-responsive .dropdown-menu .dropdown-item > .i-Eye,
+.table-responsive .dropdown-menu .dropdown-item > .fa-eye,
+.table .dropdown-menu .dropdown-item > .i-Eye,
+.table .dropdown-menu .dropdown-item > .fa-eye {
+  background: linear-gradient(135deg, #38bdf8 0%, #2563eb 52%, #4f46e5 100%);
+  border-color: rgba(59, 130, 246, 0.3);
+  color: #ffffff !important;
+  box-shadow:
+    0 16px 28px -20px rgba(37, 99, 235, 0.9),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
+}
+
+.vgt-wrap tbody a > .i-Edit,
+.vgt-wrap tbody a > .i-Pen-2,
+.vgt-wrap tbody button > .i-Edit,
+.vgt-wrap tbody button > .i-Pen-2,
+.vgt-wrap tbody .btn > .i-Edit,
+.vgt-wrap tbody .btn > .i-Pen-2,
+.vgt-wrap tbody a > .fa-edit,
+.vgt-wrap tbody a > .fa-pen,
+.vgt-wrap tbody a > .fa-pencil,
+.vgt-wrap tbody button > .fa-edit,
+.vgt-wrap tbody button > .fa-pen,
+.vgt-wrap tbody button > .fa-pencil,
+.vgt-wrap tbody .btn > .fa-edit,
+.vgt-wrap tbody .btn > .fa-pen,
+.vgt-wrap tbody .btn > .fa-pencil,
+.table-responsive tbody a > .i-Edit,
+.table-responsive tbody a > .i-Pen-2,
+.table-responsive tbody button > .i-Edit,
+.table-responsive tbody button > .i-Pen-2,
+.table-responsive tbody .btn > .i-Edit,
+.table-responsive tbody .btn > .i-Pen-2,
+.table-responsive tbody a > .fa-edit,
+.table-responsive tbody a > .fa-pen,
+.table-responsive tbody a > .fa-pencil,
+.table-responsive tbody button > .fa-edit,
+.table-responsive tbody button > .fa-pen,
+.table-responsive tbody button > .fa-pencil,
+.table-responsive tbody .btn > .fa-edit,
+.table-responsive tbody .btn > .fa-pen,
+.table-responsive tbody .btn > .fa-pencil,
+.table tbody a > .i-Edit,
+.table tbody a > .i-Pen-2,
+.table tbody button > .i-Edit,
+.table tbody button > .i-Pen-2,
+.table tbody .btn > .i-Edit,
+.table tbody .btn > .i-Pen-2,
+.table tbody a > .fa-edit,
+.table tbody a > .fa-pen,
+.table tbody a > .fa-pencil,
+.table tbody button > .fa-edit,
+.table tbody button > .fa-pen,
+.table tbody button > .fa-pencil,
+.table tbody .btn > .fa-edit,
+.table tbody .btn > .fa-pen,
+.table tbody .btn > .fa-pencil,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Pen-2,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pen,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pencil,
+.table-responsive .dropdown-menu .dropdown-item > .i-Edit,
+.table-responsive .dropdown-menu .dropdown-item > .i-Pen-2,
+.table-responsive .dropdown-menu .dropdown-item > .fa-edit,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pen,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pencil,
+.table .dropdown-menu .dropdown-item > .i-Edit,
+.table .dropdown-menu .dropdown-item > .i-Pen-2,
+.table .dropdown-menu .dropdown-item > .fa-edit,
+.table .dropdown-menu .dropdown-item > .fa-pen,
+.table .dropdown-menu .dropdown-item > .fa-pencil {
+  background: linear-gradient(135deg, #34d399 0%, #14b8a6 52%, #0f766e 100%);
+  border-color: rgba(20, 184, 166, 0.28);
+  color: #ffffff !important;
+  box-shadow:
+    0 16px 28px -20px rgba(13, 148, 136, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
+}
+
+.vgt-wrap tbody a > .i-Close-Window,
+.vgt-wrap tbody a > .i-Close,
+.vgt-wrap tbody button > .i-Close-Window,
+.vgt-wrap tbody button > .i-Close,
+.vgt-wrap tbody .btn > .i-Close-Window,
+.vgt-wrap tbody .btn > .i-Close,
+.vgt-wrap tbody a > .fa-trash,
+.vgt-wrap tbody a > .fa-trash-alt,
+.vgt-wrap tbody button > .fa-trash,
+.vgt-wrap tbody button > .fa-trash-alt,
+.vgt-wrap tbody .btn > .fa-trash,
+.vgt-wrap tbody .btn > .fa-trash-alt,
+.table-responsive tbody a > .i-Close-Window,
+.table-responsive tbody a > .i-Close,
+.table-responsive tbody button > .i-Close-Window,
+.table-responsive tbody button > .i-Close,
+.table-responsive tbody .btn > .i-Close-Window,
+.table-responsive tbody .btn > .i-Close,
+.table-responsive tbody a > .fa-trash,
+.table-responsive tbody a > .fa-trash-alt,
+.table-responsive tbody button > .fa-trash,
+.table-responsive tbody button > .fa-trash-alt,
+.table-responsive tbody .btn > .fa-trash,
+.table-responsive tbody .btn > .fa-trash-alt,
+.table tbody a > .i-Close-Window,
+.table tbody a > .i-Close,
+.table tbody button > .i-Close-Window,
+.table tbody button > .i-Close,
+.table tbody .btn > .i-Close-Window,
+.table tbody .btn > .i-Close,
+.table tbody a > .fa-trash,
+.table tbody a > .fa-trash-alt,
+.table tbody button > .fa-trash,
+.table tbody button > .fa-trash-alt,
+.table tbody .btn > .fa-trash,
+.table tbody .btn > .fa-trash-alt,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close-Window,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close-Window,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table .dropdown-menu .dropdown-item > .i-Close-Window,
+.table .dropdown-menu .dropdown-item > .i-Close,
+.table .dropdown-menu .dropdown-item > .fa-trash,
+.table .dropdown-menu .dropdown-item > .fa-trash-alt {
+  background: linear-gradient(135deg, #fb7185 0%, #ef4444 55%, #f97316 100%);
+  border-color: rgba(248, 113, 113, 0.3);
+  color: #ffffff !important;
+  box-shadow:
+    0 16px 28px -20px rgba(239, 68, 68, 0.9),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
+}
+
+.vgt-wrap tbody a > .i-Close-Window:before,
+.vgt-wrap tbody a > .i-Close:before,
+.vgt-wrap tbody button > .i-Close-Window:before,
+.vgt-wrap tbody button > .i-Close:before,
+.vgt-wrap tbody .btn > .i-Close-Window:before,
+.vgt-wrap tbody .btn > .i-Close:before,
+.table-responsive tbody a > .i-Close-Window:before,
+.table-responsive tbody a > .i-Close:before,
+.table-responsive tbody button > .i-Close-Window:before,
+.table-responsive tbody button > .i-Close:before,
+.table-responsive tbody .btn > .i-Close-Window:before,
+.table-responsive tbody .btn > .i-Close:before,
+.table tbody a > .i-Close-Window:before,
+.table tbody a > .i-Close:before,
+.table tbody button > .i-Close-Window:before,
+.table tbody button > .i-Close:before,
+.table tbody .btn > .i-Close-Window:before,
+.table tbody .btn > .i-Close:before {
+  content: "\ed6f";
+}
+
+.vgt-wrap tbody a:hover > .i-Eye,
+.vgt-wrap tbody a:hover > .i-Edit,
+.vgt-wrap tbody a:hover > .i-Pen-2,
+.vgt-wrap tbody a:hover > .i-Close-Window,
+.vgt-wrap tbody a:hover > .i-Close,
+.vgt-wrap tbody a:hover > .fa-eye,
+.vgt-wrap tbody a:hover > .fa-edit,
+.vgt-wrap tbody a:hover > .fa-pen,
+.vgt-wrap tbody a:hover > .fa-pencil,
+.vgt-wrap tbody a:hover > .fa-trash,
+.vgt-wrap tbody a:hover > .fa-trash-alt,
+.vgt-wrap tbody button:hover > .i-Eye,
+.vgt-wrap tbody button:hover > .i-Edit,
+.vgt-wrap tbody button:hover > .i-Pen-2,
+.vgt-wrap tbody button:hover > .i-Close-Window,
+.vgt-wrap tbody button:hover > .i-Close,
+.vgt-wrap tbody button:hover > .fa-eye,
+.vgt-wrap tbody button:hover > .fa-edit,
+.vgt-wrap tbody button:hover > .fa-pen,
+.vgt-wrap tbody button:hover > .fa-pencil,
+.vgt-wrap tbody button:hover > .fa-trash,
+.vgt-wrap tbody button:hover > .fa-trash-alt,
+.vgt-wrap tbody .btn:hover > .i-Eye,
+.vgt-wrap tbody .btn:hover > .i-Edit,
+.vgt-wrap tbody .btn:hover > .i-Pen-2,
+.vgt-wrap tbody .btn:hover > .i-Close-Window,
+.vgt-wrap tbody .btn:hover > .i-Close,
+.vgt-wrap tbody .btn:hover > .fa-eye,
+.vgt-wrap tbody .btn:hover > .fa-edit,
+.vgt-wrap tbody .btn:hover > .fa-pen,
+.vgt-wrap tbody .btn:hover > .fa-pencil,
+.vgt-wrap tbody .btn:hover > .fa-trash,
+.vgt-wrap tbody .btn:hover > .fa-trash-alt,
+.table-responsive tbody a:hover > .i-Eye,
+.table-responsive tbody a:hover > .i-Edit,
+.table-responsive tbody a:hover > .i-Pen-2,
+.table-responsive tbody a:hover > .i-Close-Window,
+.table-responsive tbody a:hover > .i-Close,
+.table-responsive tbody a:hover > .fa-eye,
+.table-responsive tbody a:hover > .fa-edit,
+.table-responsive tbody a:hover > .fa-pen,
+.table-responsive tbody a:hover > .fa-pencil,
+.table-responsive tbody a:hover > .fa-trash,
+.table-responsive tbody a:hover > .fa-trash-alt,
+.table-responsive tbody button:hover > .i-Eye,
+.table-responsive tbody button:hover > .i-Edit,
+.table-responsive tbody button:hover > .i-Pen-2,
+.table-responsive tbody button:hover > .i-Close-Window,
+.table-responsive tbody button:hover > .i-Close,
+.table-responsive tbody button:hover > .fa-eye,
+.table-responsive tbody button:hover > .fa-edit,
+.table-responsive tbody button:hover > .fa-pen,
+.table-responsive tbody button:hover > .fa-pencil,
+.table-responsive tbody button:hover > .fa-trash,
+.table-responsive tbody button:hover > .fa-trash-alt,
+.table-responsive tbody .btn:hover > .i-Eye,
+.table-responsive tbody .btn:hover > .i-Edit,
+.table-responsive tbody .btn:hover > .i-Pen-2,
+.table-responsive tbody .btn:hover > .i-Close-Window,
+.table-responsive tbody .btn:hover > .i-Close,
+.table-responsive tbody .btn:hover > .fa-eye,
+.table-responsive tbody .btn:hover > .fa-edit,
+.table-responsive tbody .btn:hover > .fa-pen,
+.table-responsive tbody .btn:hover > .fa-pencil,
+.table-responsive tbody .btn:hover > .fa-trash,
+.table-responsive tbody .btn:hover > .fa-trash-alt,
+.table tbody a:hover > .i-Eye,
+.table tbody a:hover > .i-Edit,
+.table tbody a:hover > .i-Pen-2,
+.table tbody a:hover > .i-Close-Window,
+.table tbody a:hover > .i-Close,
+.table tbody a:hover > .fa-eye,
+.table tbody a:hover > .fa-edit,
+.table tbody a:hover > .fa-pen,
+.table tbody a:hover > .fa-pencil,
+.table tbody a:hover > .fa-trash,
+.table tbody a:hover > .fa-trash-alt,
+.table tbody button:hover > .i-Eye,
+.table tbody button:hover > .i-Edit,
+.table tbody button:hover > .i-Pen-2,
+.table tbody button:hover > .i-Close-Window,
+.table tbody button:hover > .i-Close,
+.table tbody button:hover > .fa-eye,
+.table tbody button:hover > .fa-edit,
+.table tbody button:hover > .fa-pen,
+.table tbody button:hover > .fa-pencil,
+.table tbody button:hover > .fa-trash,
+.table tbody button:hover > .fa-trash-alt,
+.table tbody .btn:hover > .i-Eye,
+.table tbody .btn:hover > .i-Edit,
+.table tbody .btn:hover > .i-Pen-2,
+.table tbody .btn:hover > .i-Close-Window,
+.table tbody .btn:hover > .i-Close,
+.table tbody .btn:hover > .fa-eye,
+.table tbody .btn:hover > .fa-edit,
+.table tbody .btn:hover > .fa-pen,
+.table tbody .btn:hover > .fa-pencil,
+.table tbody .btn:hover > .fa-trash,
+.table tbody .btn:hover > .fa-trash-alt,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Eye,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Edit,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Pen-2,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Close-Window,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Close,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-eye,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-edit,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-pen,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-pencil,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-trash,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-trash-alt,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Eye,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Edit,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Pen-2,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Close-Window,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Close,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-eye,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-edit,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-pen,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-pencil,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-trash,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-trash-alt,
+.table .dropdown-menu .dropdown-item:hover > .i-Eye,
+.table .dropdown-menu .dropdown-item:hover > .i-Edit,
+.table .dropdown-menu .dropdown-item:hover > .i-Pen-2,
+.table .dropdown-menu .dropdown-item:hover > .i-Close-Window,
+.table .dropdown-menu .dropdown-item:hover > .i-Close,
+.table .dropdown-menu .dropdown-item:hover > .fa-eye,
+.table .dropdown-menu .dropdown-item:hover > .fa-edit,
+.table .dropdown-menu .dropdown-item:hover > .fa-pen,
+.table .dropdown-menu .dropdown-item:hover > .fa-pencil,
+.table .dropdown-menu .dropdown-item:hover > .fa-trash,
+.table .dropdown-menu .dropdown-item:hover > .fa-trash-alt {
+  transform: translateY(-2px) scale(1.04);
+  filter: saturate(1.08) brightness(1.04);
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Eye:before,
+.table-responsive .dropdown-menu .dropdown-item > .i-Eye:before,
+.table .dropdown-menu .dropdown-item > .i-Eye:before {
+  content: "\e872";
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Eye-2:before,
+.table-responsive .dropdown-menu .dropdown-item > .i-Eye-2:before,
+.table .dropdown-menu .dropdown-item > .i-Eye-2:before {
+  content: "\e86d";
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Edit:before,
+.table-responsive .dropdown-menu .dropdown-item > .i-Edit:before,
+.table .dropdown-menu .dropdown-item > .i-Edit:before {
+  content: "\e849";
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Pen-2:before,
+.table-responsive .dropdown-menu .dropdown-item > .i-Pen-2:before,
+.table .dropdown-menu .dropdown-item > .i-Pen-2:before {
+  content: "\eb48";
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close-Window:before,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close-Window:before,
+.table .dropdown-menu .dropdown-item > .i-Close-Window:before {
+  content: "\e772";
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close:before,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close:before,
+.table .dropdown-menu .dropdown-item > .i-Close:before {
+  content: "\e773";
+}
+
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Eye-2,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Pen-2,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close-Window,
+.vgt-wrap .dropdown-menu .dropdown-item > .i-Close,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-eye,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-edit,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pen,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-pencil,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash,
+.vgt-wrap .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table-responsive .dropdown-menu .dropdown-item > .i-Eye,
+.table-responsive .dropdown-menu .dropdown-item > .i-Eye-2,
+.table-responsive .dropdown-menu .dropdown-item > .i-Edit,
+.table-responsive .dropdown-menu .dropdown-item > .i-Pen-2,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close-Window,
+.table-responsive .dropdown-menu .dropdown-item > .i-Close,
+.table-responsive .dropdown-menu .dropdown-item > .fa-eye,
+.table-responsive .dropdown-menu .dropdown-item > .fa-edit,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pen,
+.table-responsive .dropdown-menu .dropdown-item > .fa-pencil,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash,
+.table-responsive .dropdown-menu .dropdown-item > .fa-trash-alt,
+.table .dropdown-menu .dropdown-item > .i-Eye,
+.table .dropdown-menu .dropdown-item > .i-Eye-2,
+.table .dropdown-menu .dropdown-item > .i-Edit,
+.table .dropdown-menu .dropdown-item > .i-Pen-2,
+.table .dropdown-menu .dropdown-item > .i-Close-Window,
+.table .dropdown-menu .dropdown-item > .i-Close,
+.table .dropdown-menu .dropdown-item > .fa-eye,
+.table .dropdown-menu .dropdown-item > .fa-edit,
+.table .dropdown-menu .dropdown-item > .fa-pen,
+.table .dropdown-menu .dropdown-item > .fa-pencil,
+.table .dropdown-menu .dropdown-item > .fa-trash,
+.table .dropdown-menu .dropdown-item > .fa-trash-alt,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Eye,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Eye-2,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Edit,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Pen-2,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Close-Window,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .i-Close,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-eye,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-edit,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-pen,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-pencil,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-trash,
+.vgt-wrap .dropdown-menu .dropdown-item:hover > .fa-trash-alt,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Eye,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Eye-2,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Edit,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Pen-2,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Close-Window,
+.table-responsive .dropdown-menu .dropdown-item:hover > .i-Close,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-eye,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-edit,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-pen,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-pencil,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-trash,
+.table-responsive .dropdown-menu .dropdown-item:hover > .fa-trash-alt,
+.table .dropdown-menu .dropdown-item:hover > .i-Eye,
+.table .dropdown-menu .dropdown-item:hover > .i-Eye-2,
+.table .dropdown-menu .dropdown-item:hover > .i-Edit,
+.table .dropdown-menu .dropdown-item:hover > .i-Pen-2,
+.table .dropdown-menu .dropdown-item:hover > .i-Close-Window,
+.table .dropdown-menu .dropdown-item:hover > .i-Close,
+.table .dropdown-menu .dropdown-item:hover > .fa-eye,
+.table .dropdown-menu .dropdown-item:hover > .fa-edit,
+.table .dropdown-menu .dropdown-item:hover > .fa-pen,
+.table .dropdown-menu .dropdown-item:hover > .fa-pencil,
+.table .dropdown-menu .dropdown-item:hover > .fa-trash,
+.table .dropdown-menu .dropdown-item:hover > .fa-trash-alt {
+  width: auto;
+  height: auto;
+  min-width: 0;
+  display: inline-block;
+  border-radius: 0;
+  border: 0;
+  background: transparent !important;
+  color: currentColor !important;
+  box-shadow: none !important;
+  transform: none !important;
+  filter: none !important;
+  overflow: visible;
+  vertical-align: middle;
+  margin-right: 0.5rem !important;
+}
+
+.vgt-global-search.vgt-clearfix,
+.vgt-wrap__footer.vgt-clearfix {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.vgt-global-search.vgt-clearfix {
+  border-bottom: 1px solid var(--ui-table-row-border) !important;
+}
+
+.vgt-wrap__footer.vgt-clearfix {
+  border-top: 1px solid var(--ui-table-row-border) !important;
+}
+
+.card.wrapper:has(> .card-body > .vgt-wrap:last-child),
+.card.wrapper:has(> .card-body > .table-responsive:last-child) {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.card.wrapper:has(> .card-body > .vgt-wrap:last-child)::before,
+.card.wrapper:has(> .card-body > .table-responsive:last-child)::before {
+  display: none !important;
+}
+
+.card.wrapper:has(> .card-body > .vgt-wrap:last-child) > .card-body,
+.card.wrapper:has(> .card-body > .table-responsive:last-child) > .card-body {
+  background: transparent !important;
+  padding-bottom: 0 !important;
+}
+
+.card.wrapper:has(> .card-body > .vgt-wrap:only-child) > .card-body,
+.card.wrapper:has(> .card-body > .table-responsive:only-child) > .card-body {
+  padding: 0 !important;
+}
+
+.alert {
+  border-radius: var(--app-radius-md) !important;
+  border: 1px solid var(--app-border) !important;
+  box-shadow: var(--app-shadow-xs);
+}
+
+.alert-primary {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(6, 182, 212, 0.1)) !important;
+  border-color: rgba(37, 99, 235, 0.18) !important;
+  color: #1d4ed8 !important;
+}
+
+.alert-success {
+  background: rgba(16, 185, 129, 0.12) !important;
+  border-color: rgba(16, 185, 129, 0.2) !important;
+  color: #047857 !important;
+}
+
+.alert-info {
+  background: rgba(6, 182, 212, 0.12) !important;
+  border-color: rgba(6, 182, 212, 0.2) !important;
+  color: #0f766e !important;
+}
+
+.alert-warning {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(234, 179, 8, 0.12)) !important;
+  border-color: rgba(245, 158, 11, 0.24) !important;
+  color: #b45309 !important;
+}
+
+.alert-danger {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.12), rgba(236, 72, 153, 0.1)) !important;
+  border-color: rgba(239, 68, 68, 0.2) !important;
+  color: #b91c1c !important;
+}
+
+.alert-dark {
+  background: rgba(2, 6, 23, 0.94) !important;
+  border-color: rgba(51, 65, 85, 0.42) !important;
+  color: #f8fafc !important;
+}
+
+.alert-light {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(148, 163, 184, 0.24) !important;
+  color: var(--app-slate) !important;
+}
+
+.progress {
+  height: 0.72rem;
+  border-radius: 999px !important;
+  background: rgba(148, 163, 184, 0.14) !important;
+}
+
+.progress-bar {
+  background: var(--app-gradient-rainbow) !important;
+}
+
+tr[style*="background: #eee"],
+tr[style*="background:#eee"] {
+  background: linear-gradient(
+    90deg,
+    rgba(37, 99, 235, 0.08) 0%,
+    rgba(6, 182, 212, 0.08) 48%,
+    rgba(16, 185, 129, 0.08) 100%
+  ) !important;
+}
+
+hr[style*="background: #353535"],
+hr[style*="background:#353535"] {
+  background: linear-gradient(
+    90deg,
+    rgba(37, 99, 235, 0.9),
+    rgba(6, 182, 212, 0.88),
+    rgba(249, 115, 22, 0.84)
+  ) !important;
+  border: 0 !important;
+}
+
+[style*="background-color:#00ff80"],
+[style*="background-color: #00ff80"],
+[style*="background-color:#00FF80"],
+[style*="background-color: #00FF80"] {
+  background: var(--app-button-gradient) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow:
+    0 14px 24px -18px rgba(37, 99, 235, 0.36),
+    0 10px 18px -18px rgba(6, 182, 212, 0.28) !important;
+}
+
+.genral-bill-table tr th {
+  background: var(--app-gradient-rainbow) !important;
+  color: #ffffff !important;
+}
+
+.spinner-primary {
+  background: linear-gradient(to right, #2563eb 10%, rgba(37, 99, 235, 0) 42%) !important;
+}
+
+.spinner-primary::before {
+  background: #06b6d4 !important;
+}
+
+body.dark-theme .card,
+body.dark-theme .modal-content,
+body.dark-theme .dropdown-menu,
+body.dark-theme .table-responsive,
+body.dark-theme .toast,
+body.dark-theme .swal2-popup,
+body.dark-theme .popover,
+body.dark-theme .auth-layout-wrap .card {
+  background: rgba(16, 26, 46, 0.92) !important;
+}
+
+body.dark-theme .form-control,
+body.dark-theme .custom-select,
+body.dark-theme .input-group-text,
+body.dark-theme .v-select .vs__dropdown-toggle,
+body.dark-theme .multiselect__tags,
+body.dark-theme .v-select .vs__dropdown-menu,
+body.dark-theme .multiselect__content-wrapper,
+body.dark-theme .vgt-input {
+  background: rgba(19, 31, 56, 0.94) !important;
+  color: var(--app-text) !important;
+}
+
+body.dark-theme .v-select {
+  background: transparent !important;
+}
+
+body.dark-theme .btn-light,
+body.dark-theme .btn-outline-light {
+  background: var(--app-button-gradient) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+body.dark-theme .btn-light:hover,
+body.dark-theme .btn-light:focus,
+body.dark-theme .btn-light:not(:disabled):not(.disabled):active,
+body.dark-theme .btn-outline-light:hover,
+body.dark-theme .btn-outline-light:focus,
+body.dark-theme .btn-outline-light:not(:disabled):not(.disabled):active {
+  background: var(--app-button-gradient-hover) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+body.dark-theme .auth-layout-wrap {
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.2), transparent 28%),
+    radial-gradient(circle at top center, rgba(14, 165, 233, 0.14), transparent 20%),
+    radial-gradient(circle at bottom right, rgba(20, 184, 166, 0.18), transparent 22%),
+    radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.12), transparent 16%),
+    radial-gradient(circle at 82% 78%, rgba(249, 115, 22, 0.1), transparent 16%),
+    linear-gradient(145deg, #0f172a 0%, #111827 52%, #082f49 100%) !important;
+}
+
+@media (max-width: 991.98px) {
+  .auth-layout-wrap .p-4 {
+    padding: 1.5rem !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  body {
+    --app-radius-md: 16px;
+    --app-radius-lg: 20px;
+    --ui-table-radius: 16px;
+  }
+
+  .card,
+  .modal-content,
+  .dropdown-menu,
+  .table-responsive,
+  .toast,
+  .swal2-popup {
+    border-radius: var(--app-radius-md) !important;
+  }
+
+  .auth-layout-wrap {
+    padding: 1.25rem 0.85rem;
+  }
+}

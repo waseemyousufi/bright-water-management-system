@@ -1,0 +1,16 @@
+/* custom bill start here */
+
+@media print {
+  /* For A5 Page (148mm x 210mm) at 96 PPI */
+
+  * {
+   font-family:'Calibri' ;
+  }
+  body {
+    font-family:'Calibri' ;
+  
+  }
+  
+}
+
+/* custom bill end here */

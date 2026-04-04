@@ -1,0 +1,4349 @@
+{
+  "_ECharts-DqZu-NbU.css": {
+    "file": "assets/ECharts-DqZu-NbU.css",
+    "src": "_ECharts-DqZu-NbU.css"
+  },
+  "_ECharts-zGYuC69A.js": {
+    "file": "assets/ECharts-zGYuC69A.js",
+    "name": "ECharts",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/ECharts-DqZu-NbU.css"
+    ]
+  },
+  "____vite-browser-external_commonjs-proxy-DFJ9zBoP.js": {
+    "file": "assets/___vite-browser-external_commonjs-proxy-DFJ9zBoP.js",
+    "name": "___vite-browser-external_commonjs-proxy",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "__commonjs-dynamic-modules-TDtrdbi3.js": {
+    "file": "assets/_commonjs-dynamic-modules-TDtrdbi3.js",
+    "name": "_commonjs-dynamic-modules"
+  },
+  "_index-BL3A9gPy.css": {
+    "file": "assets/index-BL3A9gPy.css",
+    "src": "_index-BL3A9gPy.css"
+  },
+  "_index-CeIv1y0a.js": {
+    "file": "assets/index-CeIv1y0a.js",
+    "name": "index",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "_index-DZzNDW20.js": {
+    "file": "assets/index-DZzNDW20.js",
+    "name": "index",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/index-BL3A9gPy.css"
+    ],
+    "assets": [
+      "assets/ad-DeCHBxE7.svg",
+      "assets/ad-A4srb0Bf.svg",
+      "assets/ae-BLsf0Wqg.svg",
+      "assets/ae-C0pXcKZM.svg",
+      "assets/af-SGiIp8Ko.svg",
+      "assets/af-Dyv252xp.svg",
+      "assets/ag-BjUo0MTV.svg",
+      "assets/ag-DFrbV7oU.svg",
+      "assets/ai-CAsuc_ce.svg",
+      "assets/ai-DOpPE_U_.svg",
+      "assets/al-BVb-vtGv.svg",
+      "assets/al-CtZdoNb7.svg",
+      "assets/am-BktmU1_7.svg",
+      "assets/am-DxKU1Dp7.svg",
+      "assets/ao-DkcG6oHl.svg",
+      "assets/ao-DLpp3u31.svg",
+      "assets/aq-BVN6V7Nq.svg",
+      "assets/aq-CnlpDC4R.svg",
+      "assets/ar-cvqJdc2S.svg",
+      "assets/ar-YXPQqzzU.svg",
+      "assets/as-CsFs_Pd0.svg",
+      "assets/as-BD-Q7Pmi.svg",
+      "assets/at-6FiOTW2U.svg",
+      "assets/at-DQzXfHsb.svg",
+      "assets/au-Bh5-2jdS.svg",
+      "assets/au-Ci6wD2E7.svg",
+      "assets/aw-CpN5kBxc.svg",
+      "assets/aw-DSMj32NX.svg",
+      "assets/ax-DhZv1ym0.svg",
+      "assets/ax-DqNPsNt0.svg",
+      "assets/az-B0K6zhIE.svg",
+      "assets/az-BC30Pm3T.svg",
+      "assets/ba-CqxksWaw.svg",
+      "assets/ba-YBYF_t2n.svg",
+      "assets/bb-Cfm7pQ6V.svg",
+      "assets/bb-wWZh3hGM.svg",
+      "assets/bd-CAjA_Pgb.svg",
+      "assets/bd-DWoX6ZVp.svg",
+      "assets/be-CxQbu1AW.svg",
+      "assets/be-DbdOWkya.svg",
+      "assets/bf-BsGNFKQO.svg",
+      "assets/bf-D6U5canV.svg",
+      "assets/bg-CjntfsDC.svg",
+      "assets/bg-BEu22_6h.svg",
+      "assets/bh-CZK8WdnX.svg",
+      "assets/bh-Dg9OBt-T.svg",
+      "assets/bi-2VLmD-kq.svg",
+      "assets/bi-2z_5Tek-.svg",
+      "assets/bj-D64ZzBJh.svg",
+      "assets/bj-CXpOhKBc.svg",
+      "assets/bl-Dp1B4PD2.svg",
+      "assets/bl-BfvMPgL7.svg",
+      "assets/bm-BAuR1ioW.svg",
+      "assets/bm-Bhdl9yJK.svg",
+      "assets/bn-DtzqQx_b.svg",
+      "assets/bn-BMZwMiEF.svg",
+      "assets/bo-l8OlSY22.svg",
+      "assets/bo-CJ6U4F5W.svg",
+      "assets/bq-C8ZkwMnm.svg",
+      "assets/bq-Cb5cG_Ds.svg",
+      "assets/br-Dy0S5nKA.svg",
+      "assets/br-Dwu9C4kj.svg",
+      "assets/bs-CVDlwQ77.svg",
+      "assets/bs-CCkn_i0o.svg",
+      "assets/bt-ivsbla1R.svg",
+      "assets/bt-BHvT9o3w.svg",
+      "assets/bv-CflUx5-k.svg",
+      "assets/bv-D4aJoMDI.svg",
+      "assets/bw-BgJWv2sq.svg",
+      "assets/bw-ClWXCdlj.svg",
+      "assets/by-BwGsTtiQ.svg",
+      "assets/by-2rcToh-P.svg",
+      "assets/bz-ByUvFyxk.svg",
+      "assets/bz-vwYKfjBJ.svg",
+      "assets/ca-BDx5io60.svg",
+      "assets/ca-B0x1si0c.svg",
+      "assets/cc-DuLcj8AS.svg",
+      "assets/cc-2kp8m-FF.svg",
+      "assets/cd-BiH4pBnU.svg",
+      "assets/cd-CnjiwTg7.svg",
+      "assets/cf-CLXr4Wsb.svg",
+      "assets/cf-Bwuggu4F.svg",
+      "assets/cg-DB5E4W2P.svg",
+      "assets/cg-Ii3bVIQ6.svg",
+      "assets/ch-Catn6ib9.svg",
+      "assets/ch-BZ9wgki5.svg",
+      "assets/ci-CD-ljlI7.svg",
+      "assets/ci-C0xJHYMV.svg",
+      "assets/ck-BQ7NPkJJ.svg",
+      "assets/ck-DYM0vew7.svg",
+      "assets/cl-DCYVFKSg.svg",
+      "assets/cl-1GfIWNoy.svg",
+      "assets/cm-BXU7RL5M.svg",
+      "assets/cm-Cpmw1Pkl.svg",
+      "assets/cn-CZIbDChu.svg",
+      "assets/cn-EqmzD74d.svg",
+      "assets/co-DRsITz0S.svg",
+      "assets/co-Cpq4HYAa.svg",
+      "assets/cr-DjGRM-N1.svg",
+      "assets/cr-D1DpiBk-.svg",
+      "assets/cu-cUuz9waE.svg",
+      "assets/cu-C-5amkSt.svg",
+      "assets/cv-DSfmrFyg.svg",
+      "assets/cv-CUbxnnpS.svg",
+      "assets/cw-BuruDwaB.svg",
+      "assets/cw-Ddgodtdi.svg",
+      "assets/cx-DenvjA0H.svg",
+      "assets/cx-D7Fk0_HV.svg",
+      "assets/cy-B4FW7HY9.svg",
+      "assets/cy-D1mX0KF3.svg",
+      "assets/cz-DdUlJvqe.svg",
+      "assets/cz-B6CAYAlr.svg",
+      "assets/de-D2kQJO1m.svg",
+      "assets/de-BMRyAgTU.svg",
+      "assets/dj-B3mUzy8t.svg",
+      "assets/dj-D4zWR_LG.svg",
+      "assets/dk-H7KfwD9j.svg",
+      "assets/dk-DcneoKIj.svg",
+      "assets/dm-DyCfDJyg.svg",
+      "assets/dm-B0rX1UyC.svg",
+      "assets/do-Bj77EM07.svg",
+      "assets/do-C2kKiyGB.svg",
+      "assets/dz-Ct-Er5_P.svg",
+      "assets/dz-ZESAwy76.svg",
+      "assets/ec-CnD98MfE.svg",
+      "assets/ec-yObZ-f1x.svg",
+      "assets/ee-D43iCqvo.svg",
+      "assets/ee-vFm57nSY.svg",
+      "assets/eg-D2KZrfXN.svg",
+      "assets/eg-Dr9NLKoa.svg",
+      "assets/eh-BG4c0qBl.svg",
+      "assets/eh-D0X_8Ksv.svg",
+      "assets/er-C0gznMIj.svg",
+      "assets/er-CdB3jFyC.svg",
+      "assets/es-CLko2IVY.svg",
+      "assets/es-Dv_wYJ0E.svg",
+      "assets/et-D6-lFxiu.svg",
+      "assets/et-CnEmhBrN.svg",
+      "assets/fi-B5QAmmVQ.svg",
+      "assets/fi-CMt06lyy.svg",
+      "assets/fj-4lB7hFlG.svg",
+      "assets/fj-BbUZOc_A.svg",
+      "assets/fk-DuuXLumj.svg",
+      "assets/fk-BCZFJNwi.svg",
+      "assets/fm-BAWAasWA.svg",
+      "assets/fm-CONLcxHG.svg",
+      "assets/fo-Cjt-2p-D.svg",
+      "assets/fo-MCfIpH_g.svg",
+      "assets/fr-Bep3ok9Y.svg",
+      "assets/fr-CVPH0Veu.svg",
+      "assets/ga-74Cng9d0.svg",
+      "assets/ga-DtuKRt6z.svg",
+      "assets/gb-CDs42rQ8.svg",
+      "assets/gb-D_IPCn1t.svg",
+      "assets/gd-0KIVwZZT.svg",
+      "assets/gd-BnQcxR33.svg",
+      "assets/ge-l9kFpEzG.svg",
+      "assets/ge-sFMef2TG.svg",
+      "assets/gf-CXRsZCUm.svg",
+      "assets/gf-g9bP1XwE.svg",
+      "assets/gg-BcLVe2gG.svg",
+      "assets/gg-BHgqhYNn.svg",
+      "assets/gh-CR9jfTcI.svg",
+      "assets/gh-CV1rsJY6.svg",
+      "assets/gi-BJs9fDeq.svg",
+      "assets/gi-Ctnv2ytB.svg",
+      "assets/gl-OEGwCfK7.svg",
+      "assets/gl-Cbl68bqv.svg",
+      "assets/gm-COj5WuVB.svg",
+      "assets/gm-9Mw2IEUJ.svg",
+      "assets/gn-Dk48x8Ec.svg",
+      "assets/gn-BIGX8355.svg",
+      "assets/gp-0OqoD-Xw.svg",
+      "assets/gp-BtlkgVtw.svg",
+      "assets/gq-BVDUloI8.svg",
+      "assets/gq-9q6ryP9R.svg",
+      "assets/gr-BNdLRt0W.svg",
+      "assets/gr-BHAT6jwV.svg",
+      "assets/gs-YmnNSVQs.svg",
+      "assets/gs-7Hx4qfnH.svg",
+      "assets/gt-_zMLFbhW.svg",
+      "assets/gt-Dxx5SJi_.svg",
+      "assets/gu-CA9GHRkA.svg",
+      "assets/gu-C7_49jWA.svg",
+      "assets/gw-VfqwChtn.svg",
+      "assets/gw-ObN5owja.svg",
+      "assets/gy-CJcWlOWC.svg",
+      "assets/gy-CVcqmgKU.svg",
+      "assets/hk-ButDitay.svg",
+      "assets/hk-DfgGwRey.svg",
+      "assets/hm-xk_EQwBL.svg",
+      "assets/hm-Cw-4seoO.svg",
+      "assets/hn-UKepScue.svg",
+      "assets/hn-DAz4QA_q.svg",
+      "assets/hr-E9-NnCtL.svg",
+      "assets/hr-uSGYJsvD.svg",
+      "assets/ht-CAMwG1qF.svg",
+      "assets/ht-k56du4PA.svg",
+      "assets/hu-DKHxd34n.svg",
+      "assets/hu-BCe-rBjo.svg",
+      "assets/id-D0pPLqbz.svg",
+      "assets/id-B0-sETyy.svg",
+      "assets/ie-BRsfD5io.svg",
+      "assets/ie-XjCVPGXi.svg",
+      "assets/il-TiII_Hwa.svg",
+      "assets/il-DxesMAAI.svg",
+      "assets/im-CwfFirCw.svg",
+      "assets/im-DZcK_Zfc.svg",
+      "assets/in-axSh6FrN.svg",
+      "assets/in-hFezEVM6.svg",
+      "assets/io-Bg7G1q1g.svg",
+      "assets/io-Bg-j0ObQ.svg",
+      "assets/iq-B8T7FCo0.svg",
+      "assets/iq-CuWJgfJL.svg",
+      "assets/ir-C0-mO1A9.svg",
+      "assets/ir-BM8VUOWB.svg",
+      "assets/is-Bv_sGVC7.svg",
+      "assets/is-BT_LmXtF.svg",
+      "assets/it-B2XyXSWS.svg",
+      "assets/it-BvS_sgae.svg",
+      "assets/je-3XM3tDNu.svg",
+      "assets/je-pQg4GV_W.svg",
+      "assets/jm-v-b-o21w.svg",
+      "assets/jm-KcZFl8R0.svg",
+      "assets/jo-M23h6VW5.svg",
+      "assets/jo-DmmDx1_o.svg",
+      "assets/jp-C0O5UHMS.svg",
+      "assets/jp-CO4QXFP8.svg",
+      "assets/ke-QSR_cUUO.svg",
+      "assets/ke-DHMyU7rN.svg",
+      "assets/kg-CUBl0bxM.svg",
+      "assets/kg-hK-ORcWu.svg",
+      "assets/kh-C5GLACWe.svg",
+      "assets/kh-Bbl05uvn.svg",
+      "assets/ki-CJHtCVQG.svg",
+      "assets/ki-C0_2RmCj.svg",
+      "assets/km-B2Xl_1vG.svg",
+      "assets/km-Cnx0YqUz.svg",
+      "assets/kn-CWwQqEtn.svg",
+      "assets/kn-9FEF2jzV.svg",
+      "assets/kp-BS6gQxrP.svg",
+      "assets/kp-HaKZX8_3.svg",
+      "assets/kr-CIa8y3On.svg",
+      "assets/kr-Dhh1W0Lj.svg",
+      "assets/kw-CrhpzOl6.svg",
+      "assets/kw-DulFvB7r.svg",
+      "assets/ky-BJW-GCQh.svg",
+      "assets/ky-B24NT3Ah.svg",
+      "assets/kz-DmYOxSmz.svg",
+      "assets/kz-CfReuUMm.svg",
+      "assets/la-VzFPWLc3.svg",
+      "assets/la-CzdSqFnc.svg",
+      "assets/lb-BW4BeBOo.svg",
+      "assets/lb-BXgnpCI6.svg",
+      "assets/lc-ZlOL8Iu5.svg",
+      "assets/lc-CIJ4Yjht.svg",
+      "assets/li-BR-I5qL7.svg",
+      "assets/li-DJWpQBT1.svg",
+      "assets/lk-BSRpDCrH.svg",
+      "assets/lk-Cc2b-ABC.svg",
+      "assets/lr-CNS8UJ8a.svg",
+      "assets/lr-Bj0DFvrn.svg",
+      "assets/ls-yt5U5N9c.svg",
+      "assets/ls-CTcqvjOA.svg",
+      "assets/lt-CYBFGRu_.svg",
+      "assets/lt-RTp6IBd5.svg",
+      "assets/lu-VNGd6w_u.svg",
+      "assets/lu-C-gVCalc.svg",
+      "assets/lv-B8FBYGF5.svg",
+      "assets/lv-CUoYmBwq.svg",
+      "assets/ly-B6mEhq5S.svg",
+      "assets/ly-D6dDHlMR.svg",
+      "assets/ma-Cic0jOsX.svg",
+      "assets/ma-Br-T-m3i.svg",
+      "assets/mc-BqIOfD7Q.svg",
+      "assets/mc-CRwsfQjQ.svg",
+      "assets/md-CZ98LOlz.svg",
+      "assets/md-CEQAXDBe.svg",
+      "assets/me-BaBKW6RM.svg",
+      "assets/me-qWK22dOg.svg",
+      "assets/mf-DJDoJFxo.svg",
+      "assets/mf-C0018i0s.svg",
+      "assets/mg-CzV_OKS-.svg",
+      "assets/mg-BXB5BsKX.svg",
+      "assets/mh-D0rlnWLF.svg",
+      "assets/mh-B0bOcr9o.svg",
+      "assets/mk-CcncB9qi.svg",
+      "assets/mk-BHhk2pSP.svg",
+      "assets/ml-CTFkRroY.svg",
+      "assets/ml-D4z9Dixp.svg",
+      "assets/mm-uHal6C9_.svg",
+      "assets/mm-DmQ2NShr.svg",
+      "assets/mn-DbZnkQm5.svg",
+      "assets/mn-CG0bDZdt.svg",
+      "assets/mo-adR0A9Xt.svg",
+      "assets/mo-DcSs_dYq.svg",
+      "assets/mp-Cg7OzTNM.svg",
+      "assets/mp-D5huERLp.svg",
+      "assets/mq-CfXesFC8.svg",
+      "assets/mq-C4-pVtAN.svg",
+      "assets/mr-7uGnQ5sG.svg",
+      "assets/mr-BVdX9cnS.svg",
+      "assets/ms-DSX3R9KZ.svg",
+      "assets/ms-CiwQNY9-.svg",
+      "assets/mt-IMKmV3tt.svg",
+      "assets/mt-gphV9Qcx.svg",
+      "assets/mu-xsNxYiEp.svg",
+      "assets/mu-CSKFH4ST.svg",
+      "assets/mv-BdSW4mVd.svg",
+      "assets/mv-BG4gdZ_c.svg",
+      "assets/mw-CujCqPHD.svg",
+      "assets/mw-Dx2BZvb0.svg",
+      "assets/mx-Df8Pz5An.svg",
+      "assets/mx-B11ZlX8Y.svg",
+      "assets/my-BE5FWl_P.svg",
+      "assets/my-CjlEDkAU.svg",
+      "assets/mz-B2gQDXdm.svg",
+      "assets/mz-imo_WZQG.svg",
+      "assets/na-SPrrR7LQ.svg",
+      "assets/na-RHrb5EJ5.svg",
+      "assets/nc--dTCN3jk.svg",
+      "assets/nc-HDNFQjXr.svg",
+      "assets/ne-CS7IB-3B.svg",
+      "assets/ne-BO4Fwlph.svg",
+      "assets/nf-Akk6PlR_.svg",
+      "assets/nf-BrL2ba6C.svg",
+      "assets/ng-BKAYWgMb.svg",
+      "assets/ng-DvWk-gPe.svg",
+      "assets/ni-CuenHGP9.svg",
+      "assets/ni-dpReW0Wl.svg",
+      "assets/nl-FRxpVlJO.svg",
+      "assets/nl-Cvr2kbnk.svg",
+      "assets/no-D61fNQPH.svg",
+      "assets/no-Ctw-rJtS.svg",
+      "assets/np-DG6MxYzk.svg",
+      "assets/np-BI3bSSbt.svg",
+      "assets/nr-DYSFok7T.svg",
+      "assets/nr-BNh4t0Hc.svg",
+      "assets/nu-BLvOwMAI.svg",
+      "assets/nu-B13ZyHu2.svg",
+      "assets/nz-B3GIaNUr.svg",
+      "assets/nz-kUZK7fk4.svg",
+      "assets/om-Byl6BimZ.svg",
+      "assets/om-Hou-Ry_U.svg",
+      "assets/pa-WB5WtueJ.svg",
+      "assets/pa-Do1jqYES.svg",
+      "assets/pe-DD2GYaLC.svg",
+      "assets/pe-DxQq5alO.svg",
+      "assets/pf-j0j5bSiS.svg",
+      "assets/pf-CjtCCIhH.svg",
+      "assets/pg-JEL70bAp.svg",
+      "assets/pg-uTzQMhvc.svg",
+      "assets/ph-BReFF4L_.svg",
+      "assets/ph-BVHG6J-b.svg",
+      "assets/pk-Ol6P0qu7.svg",
+      "assets/pk-BkjUWq4i.svg",
+      "assets/pl-BWjPneis.svg",
+      "assets/pl-CWLGZT_E.svg",
+      "assets/pm-BAEfsiYq.svg",
+      "assets/pm-Br3ztwLG.svg",
+      "assets/pn-BNCuCfqr.svg",
+      "assets/pn-Cmzq25D_.svg",
+      "assets/pr-Bipaw31A.svg",
+      "assets/pr-DRYhF7F_.svg",
+      "assets/ps-CG0mZNlS.svg",
+      "assets/ps-BjfKskq4.svg",
+      "assets/pt-BvHYzJS0.svg",
+      "assets/pt-CQ3uXcp_.svg",
+      "assets/pw-ByXkmJSS.svg",
+      "assets/pw-C0Cr9XoJ.svg",
+      "assets/py-BJTliGqZ.svg",
+      "assets/py-Da8Mnmy0.svg",
+      "assets/qa-CzR4yrZX.svg",
+      "assets/qa-BHCuh-JW.svg",
+      "assets/re-CfV9XLq4.svg",
+      "assets/re-C_G6yquj.svg",
+      "assets/ro-BCUcZowj.svg",
+      "assets/ro-8_hk9AuX.svg",
+      "assets/rs-CA_w91CD.svg",
+      "assets/rs-CgEwUJNh.svg",
+      "assets/ru-BiwXONt2.svg",
+      "assets/ru-HAFTwLyX.svg",
+      "assets/rw-BNwwXMA0.svg",
+      "assets/rw-CwW5S5vb.svg",
+      "assets/sa-Dmbsivaq.svg",
+      "assets/sa-D2aytskV.svg",
+      "assets/sb-DQaQCxCj.svg",
+      "assets/sb-BFcNVVeY.svg",
+      "assets/sc-BPm0pf-_.svg",
+      "assets/sc-Da0GeCeY.svg",
+      "assets/sd-C4b6HnQW.svg",
+      "assets/sd-BaK9AhRp.svg",
+      "assets/se-hPmCBt8D.svg",
+      "assets/se-Cw1Eg_j-.svg",
+      "assets/sg-DimaLlh5.svg",
+      "assets/sg-CafsO9d9.svg",
+      "assets/sh-BWHJ2GUQ.svg",
+      "assets/sh-SOOp1YUn.svg",
+      "assets/si-BUL2Enxs.svg",
+      "assets/si-CCYf-5S6.svg",
+      "assets/sj-Cig98STi.svg",
+      "assets/sj-CCpmtr5g.svg",
+      "assets/sk-C0OU5uLZ.svg",
+      "assets/sk-Ct1gjbmB.svg",
+      "assets/sl-gvJMYJg_.svg",
+      "assets/sl-DDMTfi8v.svg",
+      "assets/sm-AT3uEb9Z.svg",
+      "assets/sm-zWPFNuoF.svg",
+      "assets/sn-DZKDhKY1.svg",
+      "assets/sn-C3sea5RW.svg",
+      "assets/so-CZJs4_kh.svg",
+      "assets/so-CyDQWR5K.svg",
+      "assets/sr-D3L6dGco.svg",
+      "assets/sr-mY8oap-s.svg",
+      "assets/ss-E-DoHBdo.svg",
+      "assets/ss-B674fdfl.svg",
+      "assets/st-DX4uWd_8.svg",
+      "assets/st-CY3JkDpR.svg",
+      "assets/sv-DGeMTvVB.svg",
+      "assets/sv-DN7aXCU6.svg",
+      "assets/sx-BcIgpK5N.svg",
+      "assets/sx-CJOuIWCH.svg",
+      "assets/sy-3IR-NSKZ.svg",
+      "assets/sy-BW9OBa3O.svg",
+      "assets/sz-Mtrfb14T.svg",
+      "assets/sz-DgqJxkZt.svg",
+      "assets/tc-Btc0uxgW.svg",
+      "assets/tc-D394dNYz.svg",
+      "assets/td-C0G8M2jj.svg",
+      "assets/td-C5XERyUu.svg",
+      "assets/tf-COc9dLXg.svg",
+      "assets/tf-B8ryNbua.svg",
+      "assets/tg-jLh_rePy.svg",
+      "assets/tg-BqfO8D52.svg",
+      "assets/th-CasB2A2n.svg",
+      "assets/th-BRg0pezH.svg",
+      "assets/tj-B7H86BqU.svg",
+      "assets/tj-Bjs2EWVA.svg",
+      "assets/tk-CEp3P-h6.svg",
+      "assets/tk-BHSX7zBT.svg",
+      "assets/tl-Cgngku6l.svg",
+      "assets/tl-BGrgh9Tb.svg",
+      "assets/tm-BKKhr-Lw.svg",
+      "assets/tm-D-Z0TGWl.svg",
+      "assets/tn-HS07KxsS.svg",
+      "assets/tn-CowZvvMV.svg",
+      "assets/to-CL7qi4DB.svg",
+      "assets/to-PD_mB4JV.svg",
+      "assets/tr-BdQNgfhr.svg",
+      "assets/tr-BecKMVeD.svg",
+      "assets/tt-DAwDxzUK.svg",
+      "assets/tt-CAwTr6DY.svg",
+      "assets/tv-CtTxBEGp.svg",
+      "assets/tv-B3j-VwoF.svg",
+      "assets/tw-dUayyaj7.svg",
+      "assets/tw-DqCEBY54.svg",
+      "assets/tz-BDd-Tah-.svg",
+      "assets/tz-96v_ZSRi.svg",
+      "assets/ua-YSL-cs78.svg",
+      "assets/ua-BKr2kcYF.svg",
+      "assets/ug-BuFoAFem.svg",
+      "assets/ug-e3KBVAvz.svg",
+      "assets/um-DtcIwwOQ.svg",
+      "assets/um-CC59tlqK.svg",
+      "assets/us-BUbsnsJ1.svg",
+      "assets/us-1zmG-M_I.svg",
+      "assets/uy-BqrRslNv.svg",
+      "assets/uy-CFOIZAG-.svg",
+      "assets/uz-DX4qQJBD.svg",
+      "assets/uz-BH4r4973.svg",
+      "assets/va-BpWt-xm6.svg",
+      "assets/va-BzD492kR.svg",
+      "assets/vc-Z5JYTGbh.svg",
+      "assets/vc-ByeK12jr.svg",
+      "assets/ve-CPUMbaVY.svg",
+      "assets/ve-DEYPYnLE.svg",
+      "assets/vg-DE4nJMmF.svg",
+      "assets/vg-C3M626oN.svg",
+      "assets/vi-DMqAyqdU.svg",
+      "assets/vi-BOKaghIR.svg",
+      "assets/vn-2ncEyZfX.svg",
+      "assets/vn-BiVNelu7.svg",
+      "assets/vu-DpC-maxI.svg",
+      "assets/vu-B1g0WpXG.svg",
+      "assets/wf-_Ej5qw6k.svg",
+      "assets/wf-DRJRsYub.svg",
+      "assets/ws-b31TkQvG.svg",
+      "assets/ws-B-7ptaEq.svg",
+      "assets/ye-GJLvJnHv.svg",
+      "assets/ye-Dc-5adAv.svg",
+      "assets/yt-Brnk-kzB.svg",
+      "assets/yt-G_nB1_2X.svg",
+      "assets/za-CMn94wJF.svg",
+      "assets/za-BpGmn9vT.svg",
+      "assets/zm-CPI6nKXG.svg",
+      "assets/zm-DbgXUMuK.svg",
+      "assets/zw-BhhJ1REz.svg",
+      "assets/zw-BJwVFVDJ.svg",
+      "assets/es-ct-CFctvk6Z.svg",
+      "assets/es-ct-8VZ8ycM5.svg",
+      "assets/eu-YRWRuiId.svg",
+      "assets/eu-B9JHEbUT.svg",
+      "assets/gb-eng-BC6QQ2VG.svg",
+      "assets/gb-eng-D2CLZb8E.svg",
+      "assets/gb-nir-DzErw8pb.svg",
+      "assets/gb-nir-5HI7y3-k.svg",
+      "assets/gb-sct-CjwLHTyu.svg",
+      "assets/gb-sct-C25-ZgeM.svg",
+      "assets/gb-wls-H_RScfMS.svg",
+      "assets/gb-wls-eZomzqb8.svg",
+      "assets/un-D5u1XYVS.svg",
+      "assets/un-BW-G5jPq.svg"
+    ]
+  },
+  "_index-DnLFvXb5.js": {
+    "file": "assets/index-DnLFvXb5.js",
+    "name": "index",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_moment-QfiTXYh-.js",
+      "__commonjs-dynamic-modules-TDtrdbi3.js"
+    ]
+  },
+  "_index-j5zm_G7b.js": {
+    "file": "assets/index-j5zm_G7b.js",
+    "name": "index",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "_jspdf.plugin.autotable-D395jAMJ.js": {
+    "file": "assets/jspdf.plugin.autotable-D395jAMJ.js",
+    "name": "jspdf.plugin.autotable",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "dynamicImports": [
+      "node_modules/html2canvas/dist/html2canvas.esm.js",
+      "node_modules/dompurify/dist/purify.es.js",
+      "node_modules/canvg/lib/index.es.js"
+    ]
+  },
+  "_legend-DoknmpzL.js": {
+    "file": "assets/legend-DoknmpzL.js",
+    "name": "legend",
+    "imports": [
+      "_ECharts-zGYuC69A.js"
+    ]
+  },
+  "_moment-QfiTXYh-.js": {
+    "file": "assets/moment-QfiTXYh-.js",
+    "name": "moment"
+  },
+  "_stripe.esm-Vr-Q6Y1S.js": {
+    "file": "assets/stripe.esm-Vr-Q6Y1S.js",
+    "name": "stripe.esm"
+  },
+  "_vue-easy-print-GiI1ouhW.js": {
+    "file": "assets/vue-easy-print-GiI1ouhW.js",
+    "name": "vue-easy-print",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "_vue-meta-ZNKnBKTN.css": {
+    "file": "assets/vue-meta-ZNKnBKTN.css",
+    "src": "_vue-meta-ZNKnBKTN.css"
+  },
+  "_vue-meta.esm-Ba1wxmhb.js": {
+    "file": "assets/vue-meta.esm-Ba1wxmhb.js",
+    "name": "vue-meta.esm",
+    "dynamicImports": [
+      "resources/src/views/app/index.vue",
+      "resources/src/views/app/dashboard/dashboard.vue",
+      "resources/src/views/app/pages/products/index.vue",
+      "resources/src/views/app/pages/products/index_products.vue",
+      "resources/src/views/app/pages/products/Add_product.vue",
+      "resources/src/views/app/pages/products/Edit_product.vue",
+      "resources/src/views/app/pages/products/Detail_Product.vue",
+      "resources/src/views/app/pages/products/barcode.vue",
+      "resources/src/views/app/pages/products/categorie.vue",
+      "resources/src/views/app/pages/products/brands.vue",
+      "resources/src/views/app/pages/products/units.vue",
+      "resources/src/views/app/pages/adjustment/index.vue",
+      "resources/src/views/app/pages/adjustment/index_Adjustment.vue",
+      "resources/src/views/app/pages/adjustment/Create_Adjustment.vue",
+      "resources/src/views/app/pages/adjustment/Edit_Adjustment.vue",
+      "resources/src/views/app/pages/transfers/index.vue",
+      "resources/src/views/app/pages/transfers/index_transfer.vue",
+      "resources/src/views/app/pages/transfers/create_transfer.vue",
+      "resources/src/views/app/pages/transfers/edit_transfer.vue",
+      "resources/src/views/app/pages/expense/index.vue",
+      "resources/src/views/app/pages/expense/index_expense.vue",
+      "resources/src/views/app/pages/expense/create_expense.vue",
+      "resources/src/views/app/pages/expense/edit_expense.vue",
+      "resources/src/views/app/pages/expense/category_expense.vue",
+      "resources/src/views/app/pages/expense/ownerPickup.vue",
+      "resources/src/views/app/pages/expense/loan.vue",
+      "resources/src/views/app/pages/quotations/index.vue",
+      "resources/src/views/app/pages/quotations/index_quotation.vue",
+      "resources/src/views/app/pages/quotations/create_quotation.vue",
+      "resources/src/views/app/pages/quotations/edit_quotation.vue",
+      "resources/src/views/app/pages/quotations/detail_quotation.vue",
+      "resources/src/views/app/pages/sales/change_to_sale.vue",
+      "resources/src/views/app/pages/purchases/index.vue",
+      "resources/src/views/app/pages/purchases/index_purchase.vue",
+      "resources/src/views/app/pages/purchases/create_purchase.vue",
+      "resources/src/views/app/pages/purchases/edit_purchase.vue",
+      "resources/src/views/app/pages/purchase_return/create_purchase_return.vue",
+      "resources/src/views/app/pages/purchases/detail_purchase.vue",
+      "resources/src/views/app/pages/sales/index.vue",
+      "resources/src/views/app/pages/sales/index_sale.vue",
+      "resources/src/views/app/pages/sales/create_sale.vue",
+      "resources/src/views/app/pages/sales/edit_sale.vue",
+      "resources/src/views/app/pages/sale_return/create_sale_return.vue",
+      "resources/src/views/app/pages/sales/detail_sale.vue",
+      "resources/src/views/app/pages/sales/shipments.vue",
+      "resources/src/views/app/pages/sale_return/index.vue",
+      "resources/src/views/app/pages/sale_return/index_sale_return.vue",
+      "resources/src/views/app/pages/sale_return/edit_sale_return.vue",
+      "resources/src/views/app/pages/sale_return/detail_sale_return.vue",
+      "resources/src/views/app/pages/purchase_return/index.vue",
+      "resources/src/views/app/pages/purchase_return/index_purchase_return.vue",
+      "resources/src/views/app/pages/purchase_return/edit_purchase_return.vue",
+      "resources/src/views/app/pages/purchase_return/detail_purchase_return.vue",
+      "resources/src/views/app/pages/hrm/index.vue",
+      "resources/src/views/app/pages/hrm/employees/index.vue",
+      "resources/src/views/app/pages/hrm/employees/index_employee.vue",
+      "resources/src/views/app/pages/hrm/employees/employee_create.vue",
+      "resources/src/views/app/pages/hrm/employees/employee_edit.vue",
+      "resources/src/views/app/pages/hrm/employees/employee_details.vue",
+      "resources/src/views/app/pages/hrm/company.vue",
+      "resources/src/views/app/pages/hrm/department.vue",
+      "resources/src/views/app/pages/hrm/designation.vue",
+      "resources/src/views/app/pages/hrm/office_shift.vue",
+      "resources/src/views/app/pages/hrm/attendance.vue",
+      "resources/src/views/app/pages/hrm/holidays.vue",
+      "resources/src/views/app/pages/hrm/leaves/index.vue",
+      "resources/src/views/app/pages/hrm/leaves/leave_list.vue",
+      "resources/src/views/app/pages/hrm/leaves/leave_type.vue",
+      "resources/src/views/app/pages/people/index.vue",
+      "resources/src/views/app/pages/people/customers.vue",
+      "resources/src/views/app/pages/people/showAllPayDue.vue",
+      "resources/src/views/app/pages/people/showPaymentSentReceived.vue",
+      "resources/src/views/app/pages/people/showAllPayProviderDue.vue",
+      "resources/src/views/app/pages/people/showPaymentProviderSentReceived.vue",
+      "resources/src/views/app/pages/people/providers.vue",
+      "resources/src/views/app/pages/people/users.vue",
+      "resources/src/views/app/pages/people/owner.vue",
+      "resources/src/views/app/pages/people/loanPeople.vue",
+      "resources/src/views/app/pages/settings/index.vue",
+      "resources/src/views/app/pages/settings/permissions/index.vue",
+      "resources/src/views/app/pages/settings/permissions/Permissions.vue",
+      "resources/src/views/app/pages/settings/permissions/Create_permission.vue",
+      "resources/src/views/app/pages/settings/permissions/Edit_permission.vue",
+      "resources/src/views/app/pages/settings/sms_settings.vue",
+      "resources/src/views/app/pages/settings/pos_settings.vue",
+      "resources/src/views/app/pages/settings/payment_gateway.vue",
+      "resources/src/views/app/pages/settings/mail_settings.vue",
+      "resources/src/views/app/pages/settings/update_settings.vue",
+      "resources/src/views/app/pages/settings/currencies.vue",
+      "resources/src/views/app/pages/settings/moneyAccount.vue",
+      "resources/src/views/app/pages/settings/moneyAccountDetail.vue",
+      "resources/src/views/app/pages/settings/backup.vue",
+      "resources/src/views/app/pages/settings/systemBill.vue",
+      "resources/src/views/app/pages/settings/warehouses.vue",
+      "resources/src/views/app/pages/settings/system_settings.vue",
+      "resources/src/views/app/pages/reports/index.vue",
+      "resources/src/views/app/pages/reports/payments/payments_purchases.vue",
+      "resources/src/views/app/pages/reports/payments/payments_sales.vue",
+      "resources/src/views/app/pages/reports/payments/payments_purchases_returns.vue",
+      "resources/src/views/app/pages/reports/payments/payments_sales_returns.vue",
+      "resources/src/views/app/pages/reports/profit_and_loss.vue",
+      "resources/src/views/app/pages/reports/expense_report.vue",
+      "resources/src/views/app/pages/reports/moneyTransferReport.vue",
+      "resources/src/views/app/pages/reports/quantity_alerts.vue",
+      "resources/src/views/app/pages/reports/warehouse_report.vue",
+      "resources/src/views/app/pages/reports/sales_report.vue",
+      "resources/src/views/app/pages/reports/product_sales_report.vue",
+      "resources/src/views/app/pages/reports/purchase_report.vue",
+      "resources/src/views/app/pages/reports/product_purchases_report.vue",
+      "resources/src/views/app/pages/reports/customers_report.vue",
+      "resources/src/views/app/pages/reports/detail_Customer_Report.vue",
+      "resources/src/views/app/pages/reports/providers_report.vue",
+      "resources/src/views/app/pages/reports/detail_Supplier_Report.vue",
+      "resources/src/views/app/pages/reports/top_selling_products.vue",
+      "resources/src/views/app/pages/reports/product_report.vue",
+      "resources/src/views/app/pages/reports/detail_product_report.vue",
+      "resources/src/views/app/pages/reports/top_customers.vue",
+      "resources/src/views/app/pages/reports/stock_report.vue",
+      "resources/src/views/app/pages/reports/detail_stock_report.vue",
+      "resources/src/views/app/pages/reports/users_report.vue",
+      "resources/src/views/app/pages/reports/detail_user_report.vue",
+      "resources/src/views/app/pages/reports/receivableAmount_report.vue",
+      "resources/src/views/app/pages/reports/payableAmount_report.vue",
+      "resources/src/views/app/pages/reports/goods_expiry_date.vue",
+      "resources/src/views/app/pages/reports/purchase_expiry_goods.vue",
+      "resources/src/views/app/pages/profile.vue",
+      "resources/src/views/app/pages/pos.vue",
+      "resources/src/views/app/pages/notFound.vue",
+      "resources/src/views/app/pages/NotAuthorize.vue"
+    ],
+    "css": [
+      "assets/vue-meta-ZNKnBKTN.css"
+    ],
+    "assets": [
+      "assets/icomoon-BY3CIeQ6.eot",
+      "assets/icomoon-BW6T_7jL.woff",
+      "assets/icomoon-k0lBio3Q.ttf",
+      "assets/photo-wide-5-D2gH75Eq.jpeg",
+      "assets/bahij-nazanin-C5OeRJgr.ttf",
+      "assets/bahij-nazanin-bold-6YREdPJj.ttf"
+    ]
+  },
+  "_vue-tags-input--I6BVjUp.css": {
+    "file": "assets/vue-tags-input--I6BVjUp.css",
+    "src": "_vue-tags-input--I6BVjUp.css"
+  },
+  "_vue-tags-input-DqEYImNQ.js": {
+    "file": "assets/vue-tags-input-DqEYImNQ.js",
+    "name": "vue-tags-input",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/vue-tags-input--I6BVjUp.css"
+    ],
+    "assets": [
+      "assets/loading-Cufmxboz.gif"
+    ]
+  },
+  "_vue2-daterange-picker-BuwAOYMP.css": {
+    "file": "assets/vue2-daterange-picker-BuwAOYMP.css",
+    "src": "_vue2-daterange-picker-BuwAOYMP.css"
+  },
+  "_vue2-daterange-picker-CK4AFzNm.js": {
+    "file": "assets/vue2-daterange-picker-CK4AFzNm.js",
+    "name": "vue2-daterange-picker",
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/vue2-daterange-picker-BuwAOYMP.css"
+    ]
+  },
+  "_vuejs-datepicker.esm-6mmFQ22b.js": {
+    "file": "assets/vuejs-datepicker.esm-6mmFQ22b.js",
+    "name": "vuejs-datepicker.esm"
+  },
+  "_xlsx-Ca6SUg94.js": {
+    "file": "assets/xlsx-Ca6SUg94.js",
+    "name": "xlsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "__commonjs-dynamic-modules-TDtrdbi3.js",
+      "____vite-browser-external_commonjs-proxy-DFJ9zBoP.js"
+    ]
+  },
+  "_xlsx.full.min-C_DCzTOc.js": {
+    "file": "assets/xlsx.full.min-C_DCzTOc.js",
+    "name": "xlsx.full.min",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "__commonjs-dynamic-modules-TDtrdbi3.js",
+      "____vite-browser-external_commonjs-proxy-DFJ9zBoP.js"
+    ]
+  },
+  "_xlsx.min-Z3uUupo5.js": {
+    "file": "assets/xlsx.min-Z3uUupo5.js",
+    "name": "xlsx.min",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "__commonjs-dynamic-modules-TDtrdbi3.js",
+      "____vite-browser-external_commonjs-proxy-DFJ9zBoP.js"
+    ]
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.ttf": {
+    "file": "assets/fa-brands-400-D1LuMI3I.ttf",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.ttf"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2": {
+    "file": "assets/fa-brands-400-D_cYUPeE.woff2",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-regular-400.ttf": {
+    "file": "assets/fa-regular-400-DZaxPHgR.ttf",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-regular-400.ttf"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-regular-400.woff2": {
+    "file": "assets/fa-regular-400-BjRzuEpd.woff2",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-regular-400.woff2"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.ttf": {
+    "file": "assets/fa-solid-900-D0aA9rwL.ttf",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.ttf"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2": {
+    "file": "assets/fa-solid-900-CTAAxXor.woff2",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-solid-900.woff2"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-v4compatibility.ttf": {
+    "file": "assets/fa-v4compatibility-CCth-dXg.ttf",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-v4compatibility.ttf"
+  },
+  "node_modules/@fortawesome/fontawesome-free/webfonts/fa-v4compatibility.woff2": {
+    "file": "assets/fa-v4compatibility-C9RhG_FT.woff2",
+    "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-v4compatibility.woff2"
+  },
+  "node_modules/canvg/lib/index.es.js": {
+    "file": "assets/index.es-DWUwQbLD.js",
+    "name": "index.es",
+    "src": "node_modules/canvg/lib/index.es.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "node_modules/dompurify/dist/purify.es.js": {
+    "file": "assets/purify.es-BpVZ_uCt.js",
+    "name": "purify.es",
+    "src": "node_modules/dompurify/dist/purify.es.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/flag-icon-css/flags/1x1/ad.svg": {
+    "file": "assets/ad-A4srb0Bf.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ad.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ae.svg": {
+    "file": "assets/ae-C0pXcKZM.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ae.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/af.svg": {
+    "file": "assets/af-Dyv252xp.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/af.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ag.svg": {
+    "file": "assets/ag-DFrbV7oU.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ag.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ai.svg": {
+    "file": "assets/ai-DOpPE_U_.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ai.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/al.svg": {
+    "file": "assets/al-CtZdoNb7.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/al.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/am.svg": {
+    "file": "assets/am-DxKU1Dp7.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/am.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ao.svg": {
+    "file": "assets/ao-DLpp3u31.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ao.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/aq.svg": {
+    "file": "assets/aq-CnlpDC4R.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/aq.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ar.svg": {
+    "file": "assets/ar-YXPQqzzU.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ar.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/as.svg": {
+    "file": "assets/as-BD-Q7Pmi.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/as.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/at.svg": {
+    "file": "assets/at-DQzXfHsb.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/at.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/au.svg": {
+    "file": "assets/au-Ci6wD2E7.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/au.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/aw.svg": {
+    "file": "assets/aw-DSMj32NX.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/aw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ax.svg": {
+    "file": "assets/ax-DqNPsNt0.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ax.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/az.svg": {
+    "file": "assets/az-BC30Pm3T.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/az.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ba.svg": {
+    "file": "assets/ba-YBYF_t2n.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ba.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bb.svg": {
+    "file": "assets/bb-wWZh3hGM.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bb.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bd.svg": {
+    "file": "assets/bd-DWoX6ZVp.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bd.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/be.svg": {
+    "file": "assets/be-DbdOWkya.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/be.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bf.svg": {
+    "file": "assets/bf-D6U5canV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bg.svg": {
+    "file": "assets/bg-BEu22_6h.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bh.svg": {
+    "file": "assets/bh-Dg9OBt-T.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bh.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bi.svg": {
+    "file": "assets/bi-2z_5Tek-.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bi.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bj.svg": {
+    "file": "assets/bj-CXpOhKBc.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bj.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bl.svg": {
+    "file": "assets/bl-BfvMPgL7.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bl.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bm.svg": {
+    "file": "assets/bm-Bhdl9yJK.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bn.svg": {
+    "file": "assets/bn-BMZwMiEF.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bo.svg": {
+    "file": "assets/bo-CJ6U4F5W.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bo.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bq.svg": {
+    "file": "assets/bq-Cb5cG_Ds.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bq.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/br.svg": {
+    "file": "assets/br-Dwu9C4kj.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/br.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bs.svg": {
+    "file": "assets/bs-CCkn_i0o.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bs.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bt.svg": {
+    "file": "assets/bt-BHvT9o3w.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bt.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bv.svg": {
+    "file": "assets/bv-D4aJoMDI.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bv.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bw.svg": {
+    "file": "assets/bw-ClWXCdlj.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/by.svg": {
+    "file": "assets/by-2rcToh-P.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/by.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/bz.svg": {
+    "file": "assets/bz-vwYKfjBJ.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/bz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ca.svg": {
+    "file": "assets/ca-B0x1si0c.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ca.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cc.svg": {
+    "file": "assets/cc-2kp8m-FF.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cc.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cd.svg": {
+    "file": "assets/cd-CnjiwTg7.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cd.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cf.svg": {
+    "file": "assets/cf-Bwuggu4F.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cg.svg": {
+    "file": "assets/cg-Ii3bVIQ6.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ch.svg": {
+    "file": "assets/ch-BZ9wgki5.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ch.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ci.svg": {
+    "file": "assets/ci-C0xJHYMV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ci.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ck.svg": {
+    "file": "assets/ck-DYM0vew7.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ck.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cl.svg": {
+    "file": "assets/cl-1GfIWNoy.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cl.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cm.svg": {
+    "file": "assets/cm-Cpmw1Pkl.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cn.svg": {
+    "file": "assets/cn-EqmzD74d.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/co.svg": {
+    "file": "assets/co-Cpq4HYAa.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/co.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cr.svg": {
+    "file": "assets/cr-D1DpiBk-.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cu.svg": {
+    "file": "assets/cu-C-5amkSt.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cv.svg": {
+    "file": "assets/cv-CUbxnnpS.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cv.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cw.svg": {
+    "file": "assets/cw-Ddgodtdi.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cx.svg": {
+    "file": "assets/cx-D7Fk0_HV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cx.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cy.svg": {
+    "file": "assets/cy-D1mX0KF3.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cy.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/cz.svg": {
+    "file": "assets/cz-B6CAYAlr.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/cz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/de.svg": {
+    "file": "assets/de-BMRyAgTU.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/de.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/dj.svg": {
+    "file": "assets/dj-D4zWR_LG.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/dj.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/dk.svg": {
+    "file": "assets/dk-DcneoKIj.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/dk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/dm.svg": {
+    "file": "assets/dm-B0rX1UyC.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/dm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/do.svg": {
+    "file": "assets/do-C2kKiyGB.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/do.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/dz.svg": {
+    "file": "assets/dz-ZESAwy76.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/dz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ec.svg": {
+    "file": "assets/ec-yObZ-f1x.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ec.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ee.svg": {
+    "file": "assets/ee-vFm57nSY.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ee.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/eg.svg": {
+    "file": "assets/eg-Dr9NLKoa.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/eg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/eh.svg": {
+    "file": "assets/eh-D0X_8Ksv.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/eh.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/er.svg": {
+    "file": "assets/er-CdB3jFyC.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/er.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/es-ct.svg": {
+    "file": "assets/es-ct-8VZ8ycM5.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/es-ct.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/es.svg": {
+    "file": "assets/es-Dv_wYJ0E.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/es.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/et.svg": {
+    "file": "assets/et-CnEmhBrN.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/et.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/eu.svg": {
+    "file": "assets/eu-B9JHEbUT.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/eu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/fi.svg": {
+    "file": "assets/fi-CMt06lyy.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/fi.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/fj.svg": {
+    "file": "assets/fj-BbUZOc_A.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/fj.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/fk.svg": {
+    "file": "assets/fk-BCZFJNwi.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/fk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/fm.svg": {
+    "file": "assets/fm-CONLcxHG.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/fm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/fo.svg": {
+    "file": "assets/fo-MCfIpH_g.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/fo.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/fr.svg": {
+    "file": "assets/fr-CVPH0Veu.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/fr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ga.svg": {
+    "file": "assets/ga-DtuKRt6z.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ga.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gb-eng.svg": {
+    "file": "assets/gb-eng-D2CLZb8E.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gb-eng.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gb-nir.svg": {
+    "file": "assets/gb-nir-5HI7y3-k.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gb-nir.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gb-sct.svg": {
+    "file": "assets/gb-sct-C25-ZgeM.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gb-sct.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gb-wls.svg": {
+    "file": "assets/gb-wls-eZomzqb8.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gb-wls.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gb.svg": {
+    "file": "assets/gb-D_IPCn1t.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gb.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gd.svg": {
+    "file": "assets/gd-BnQcxR33.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gd.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ge.svg": {
+    "file": "assets/ge-sFMef2TG.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ge.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gf.svg": {
+    "file": "assets/gf-g9bP1XwE.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gg.svg": {
+    "file": "assets/gg-BHgqhYNn.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gh.svg": {
+    "file": "assets/gh-CV1rsJY6.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gh.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gi.svg": {
+    "file": "assets/gi-Ctnv2ytB.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gi.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gl.svg": {
+    "file": "assets/gl-Cbl68bqv.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gl.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gm.svg": {
+    "file": "assets/gm-9Mw2IEUJ.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gn.svg": {
+    "file": "assets/gn-BIGX8355.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gp.svg": {
+    "file": "assets/gp-BtlkgVtw.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gp.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gq.svg": {
+    "file": "assets/gq-9q6ryP9R.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gq.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gr.svg": {
+    "file": "assets/gr-BHAT6jwV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gs.svg": {
+    "file": "assets/gs-7Hx4qfnH.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gs.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gt.svg": {
+    "file": "assets/gt-Dxx5SJi_.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gt.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gu.svg": {
+    "file": "assets/gu-C7_49jWA.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gw.svg": {
+    "file": "assets/gw-ObN5owja.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/gy.svg": {
+    "file": "assets/gy-CVcqmgKU.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/gy.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/hk.svg": {
+    "file": "assets/hk-DfgGwRey.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/hk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/hm.svg": {
+    "file": "assets/hm-Cw-4seoO.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/hm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/hn.svg": {
+    "file": "assets/hn-DAz4QA_q.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/hn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/hr.svg": {
+    "file": "assets/hr-uSGYJsvD.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/hr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ht.svg": {
+    "file": "assets/ht-k56du4PA.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ht.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/hu.svg": {
+    "file": "assets/hu-BCe-rBjo.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/hu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/id.svg": {
+    "file": "assets/id-B0-sETyy.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/id.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ie.svg": {
+    "file": "assets/ie-XjCVPGXi.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ie.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/il.svg": {
+    "file": "assets/il-DxesMAAI.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/il.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/im.svg": {
+    "file": "assets/im-DZcK_Zfc.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/im.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/in.svg": {
+    "file": "assets/in-hFezEVM6.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/in.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/io.svg": {
+    "file": "assets/io-Bg-j0ObQ.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/io.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/iq.svg": {
+    "file": "assets/iq-CuWJgfJL.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/iq.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ir.svg": {
+    "file": "assets/ir-BM8VUOWB.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ir.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/is.svg": {
+    "file": "assets/is-BT_LmXtF.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/is.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/it.svg": {
+    "file": "assets/it-BvS_sgae.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/it.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/je.svg": {
+    "file": "assets/je-pQg4GV_W.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/je.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/jm.svg": {
+    "file": "assets/jm-KcZFl8R0.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/jm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/jo.svg": {
+    "file": "assets/jo-DmmDx1_o.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/jo.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/jp.svg": {
+    "file": "assets/jp-CO4QXFP8.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/jp.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ke.svg": {
+    "file": "assets/ke-DHMyU7rN.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ke.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/kg.svg": {
+    "file": "assets/kg-hK-ORcWu.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/kg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/kh.svg": {
+    "file": "assets/kh-Bbl05uvn.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/kh.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ki.svg": {
+    "file": "assets/ki-C0_2RmCj.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ki.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/km.svg": {
+    "file": "assets/km-Cnx0YqUz.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/km.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/kn.svg": {
+    "file": "assets/kn-9FEF2jzV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/kn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/kp.svg": {
+    "file": "assets/kp-HaKZX8_3.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/kp.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/kr.svg": {
+    "file": "assets/kr-Dhh1W0Lj.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/kr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/kw.svg": {
+    "file": "assets/kw-DulFvB7r.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/kw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ky.svg": {
+    "file": "assets/ky-B24NT3Ah.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ky.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/kz.svg": {
+    "file": "assets/kz-CfReuUMm.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/kz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/la.svg": {
+    "file": "assets/la-CzdSqFnc.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/la.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/lb.svg": {
+    "file": "assets/lb-BXgnpCI6.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/lb.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/lc.svg": {
+    "file": "assets/lc-CIJ4Yjht.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/lc.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/li.svg": {
+    "file": "assets/li-DJWpQBT1.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/li.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/lk.svg": {
+    "file": "assets/lk-Cc2b-ABC.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/lk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/lr.svg": {
+    "file": "assets/lr-Bj0DFvrn.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/lr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ls.svg": {
+    "file": "assets/ls-CTcqvjOA.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ls.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/lt.svg": {
+    "file": "assets/lt-RTp6IBd5.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/lt.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/lu.svg": {
+    "file": "assets/lu-C-gVCalc.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/lu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/lv.svg": {
+    "file": "assets/lv-CUoYmBwq.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/lv.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ly.svg": {
+    "file": "assets/ly-D6dDHlMR.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ly.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ma.svg": {
+    "file": "assets/ma-Br-T-m3i.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ma.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mc.svg": {
+    "file": "assets/mc-CRwsfQjQ.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mc.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/md.svg": {
+    "file": "assets/md-CEQAXDBe.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/md.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/me.svg": {
+    "file": "assets/me-qWK22dOg.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/me.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mf.svg": {
+    "file": "assets/mf-C0018i0s.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mg.svg": {
+    "file": "assets/mg-BXB5BsKX.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mh.svg": {
+    "file": "assets/mh-B0bOcr9o.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mh.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mk.svg": {
+    "file": "assets/mk-BHhk2pSP.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ml.svg": {
+    "file": "assets/ml-D4z9Dixp.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ml.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mm.svg": {
+    "file": "assets/mm-DmQ2NShr.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mn.svg": {
+    "file": "assets/mn-CG0bDZdt.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mo.svg": {
+    "file": "assets/mo-DcSs_dYq.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mo.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mp.svg": {
+    "file": "assets/mp-D5huERLp.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mp.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mq.svg": {
+    "file": "assets/mq-C4-pVtAN.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mq.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mr.svg": {
+    "file": "assets/mr-BVdX9cnS.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ms.svg": {
+    "file": "assets/ms-CiwQNY9-.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ms.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mt.svg": {
+    "file": "assets/mt-gphV9Qcx.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mt.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mu.svg": {
+    "file": "assets/mu-CSKFH4ST.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mv.svg": {
+    "file": "assets/mv-BG4gdZ_c.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mv.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mw.svg": {
+    "file": "assets/mw-Dx2BZvb0.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mx.svg": {
+    "file": "assets/mx-B11ZlX8Y.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mx.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/my.svg": {
+    "file": "assets/my-CjlEDkAU.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/my.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/mz.svg": {
+    "file": "assets/mz-imo_WZQG.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/mz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/na.svg": {
+    "file": "assets/na-RHrb5EJ5.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/na.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/nc.svg": {
+    "file": "assets/nc-HDNFQjXr.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/nc.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ne.svg": {
+    "file": "assets/ne-BO4Fwlph.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ne.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/nf.svg": {
+    "file": "assets/nf-BrL2ba6C.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/nf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ng.svg": {
+    "file": "assets/ng-DvWk-gPe.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ng.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ni.svg": {
+    "file": "assets/ni-dpReW0Wl.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ni.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/nl.svg": {
+    "file": "assets/nl-Cvr2kbnk.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/nl.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/no.svg": {
+    "file": "assets/no-Ctw-rJtS.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/no.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/np.svg": {
+    "file": "assets/np-BI3bSSbt.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/np.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/nr.svg": {
+    "file": "assets/nr-BNh4t0Hc.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/nr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/nu.svg": {
+    "file": "assets/nu-B13ZyHu2.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/nu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/nz.svg": {
+    "file": "assets/nz-kUZK7fk4.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/nz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/om.svg": {
+    "file": "assets/om-Hou-Ry_U.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/om.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pa.svg": {
+    "file": "assets/pa-Do1jqYES.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pa.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pe.svg": {
+    "file": "assets/pe-DxQq5alO.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pe.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pf.svg": {
+    "file": "assets/pf-CjtCCIhH.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pg.svg": {
+    "file": "assets/pg-uTzQMhvc.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ph.svg": {
+    "file": "assets/ph-BVHG6J-b.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ph.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pk.svg": {
+    "file": "assets/pk-BkjUWq4i.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pl.svg": {
+    "file": "assets/pl-CWLGZT_E.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pl.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pm.svg": {
+    "file": "assets/pm-Br3ztwLG.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pn.svg": {
+    "file": "assets/pn-Cmzq25D_.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pr.svg": {
+    "file": "assets/pr-DRYhF7F_.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ps.svg": {
+    "file": "assets/ps-BjfKskq4.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ps.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pt.svg": {
+    "file": "assets/pt-CQ3uXcp_.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pt.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/pw.svg": {
+    "file": "assets/pw-C0Cr9XoJ.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/pw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/py.svg": {
+    "file": "assets/py-Da8Mnmy0.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/py.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/qa.svg": {
+    "file": "assets/qa-BHCuh-JW.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/qa.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/re.svg": {
+    "file": "assets/re-C_G6yquj.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/re.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ro.svg": {
+    "file": "assets/ro-8_hk9AuX.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ro.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/rs.svg": {
+    "file": "assets/rs-CgEwUJNh.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/rs.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ru.svg": {
+    "file": "assets/ru-HAFTwLyX.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ru.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/rw.svg": {
+    "file": "assets/rw-CwW5S5vb.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/rw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sa.svg": {
+    "file": "assets/sa-D2aytskV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sa.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sb.svg": {
+    "file": "assets/sb-BFcNVVeY.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sb.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sc.svg": {
+    "file": "assets/sc-Da0GeCeY.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sc.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sd.svg": {
+    "file": "assets/sd-BaK9AhRp.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sd.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/se.svg": {
+    "file": "assets/se-Cw1Eg_j-.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/se.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sg.svg": {
+    "file": "assets/sg-CafsO9d9.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sh.svg": {
+    "file": "assets/sh-SOOp1YUn.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sh.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/si.svg": {
+    "file": "assets/si-CCYf-5S6.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/si.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sj.svg": {
+    "file": "assets/sj-CCpmtr5g.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sj.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sk.svg": {
+    "file": "assets/sk-Ct1gjbmB.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sl.svg": {
+    "file": "assets/sl-DDMTfi8v.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sl.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sm.svg": {
+    "file": "assets/sm-zWPFNuoF.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sn.svg": {
+    "file": "assets/sn-C3sea5RW.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/so.svg": {
+    "file": "assets/so-CyDQWR5K.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/so.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sr.svg": {
+    "file": "assets/sr-mY8oap-s.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ss.svg": {
+    "file": "assets/ss-B674fdfl.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ss.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/st.svg": {
+    "file": "assets/st-CY3JkDpR.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/st.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sv.svg": {
+    "file": "assets/sv-DN7aXCU6.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sv.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sx.svg": {
+    "file": "assets/sx-CJOuIWCH.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sx.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sy.svg": {
+    "file": "assets/sy-BW9OBa3O.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sy.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/sz.svg": {
+    "file": "assets/sz-DgqJxkZt.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/sz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tc.svg": {
+    "file": "assets/tc-D394dNYz.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tc.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/td.svg": {
+    "file": "assets/td-C5XERyUu.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/td.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tf.svg": {
+    "file": "assets/tf-B8ryNbua.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tg.svg": {
+    "file": "assets/tg-BqfO8D52.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/th.svg": {
+    "file": "assets/th-BRg0pezH.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/th.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tj.svg": {
+    "file": "assets/tj-Bjs2EWVA.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tj.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tk.svg": {
+    "file": "assets/tk-BHSX7zBT.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tk.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tl.svg": {
+    "file": "assets/tl-BGrgh9Tb.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tl.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tm.svg": {
+    "file": "assets/tm-D-Z0TGWl.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tn.svg": {
+    "file": "assets/tn-CowZvvMV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/to.svg": {
+    "file": "assets/to-PD_mB4JV.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/to.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tr.svg": {
+    "file": "assets/tr-BecKMVeD.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tr.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tt.svg": {
+    "file": "assets/tt-CAwTr6DY.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tt.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tv.svg": {
+    "file": "assets/tv-B3j-VwoF.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tv.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tw.svg": {
+    "file": "assets/tw-DqCEBY54.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tw.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/tz.svg": {
+    "file": "assets/tz-96v_ZSRi.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/tz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ua.svg": {
+    "file": "assets/ua-BKr2kcYF.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ua.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ug.svg": {
+    "file": "assets/ug-e3KBVAvz.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ug.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/um.svg": {
+    "file": "assets/um-CC59tlqK.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/um.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/un.svg": {
+    "file": "assets/un-BW-G5jPq.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/un.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/us.svg": {
+    "file": "assets/us-1zmG-M_I.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/us.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/uy.svg": {
+    "file": "assets/uy-CFOIZAG-.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/uy.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/uz.svg": {
+    "file": "assets/uz-BH4r4973.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/uz.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/va.svg": {
+    "file": "assets/va-BzD492kR.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/va.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/vc.svg": {
+    "file": "assets/vc-ByeK12jr.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/vc.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ve.svg": {
+    "file": "assets/ve-DEYPYnLE.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ve.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/vg.svg": {
+    "file": "assets/vg-C3M626oN.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/vg.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/vi.svg": {
+    "file": "assets/vi-BOKaghIR.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/vi.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/vn.svg": {
+    "file": "assets/vn-BiVNelu7.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/vn.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/vu.svg": {
+    "file": "assets/vu-B1g0WpXG.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/vu.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/wf.svg": {
+    "file": "assets/wf-DRJRsYub.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/wf.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ws.svg": {
+    "file": "assets/ws-B-7ptaEq.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ws.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/ye.svg": {
+    "file": "assets/ye-Dc-5adAv.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/ye.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/yt.svg": {
+    "file": "assets/yt-G_nB1_2X.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/yt.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/za.svg": {
+    "file": "assets/za-BpGmn9vT.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/za.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/zm.svg": {
+    "file": "assets/zm-DbgXUMuK.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/zm.svg"
+  },
+  "node_modules/flag-icon-css/flags/1x1/zw.svg": {
+    "file": "assets/zw-BJwVFVDJ.svg",
+    "src": "node_modules/flag-icon-css/flags/1x1/zw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ad.svg": {
+    "file": "assets/ad-DeCHBxE7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ad.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ae.svg": {
+    "file": "assets/ae-BLsf0Wqg.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ae.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/af.svg": {
+    "file": "assets/af-SGiIp8Ko.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/af.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ag.svg": {
+    "file": "assets/ag-BjUo0MTV.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ag.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ai.svg": {
+    "file": "assets/ai-CAsuc_ce.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ai.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/al.svg": {
+    "file": "assets/al-BVb-vtGv.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/al.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/am.svg": {
+    "file": "assets/am-BktmU1_7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/am.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ao.svg": {
+    "file": "assets/ao-DkcG6oHl.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ao.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/aq.svg": {
+    "file": "assets/aq-BVN6V7Nq.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/aq.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ar.svg": {
+    "file": "assets/ar-cvqJdc2S.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ar.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/as.svg": {
+    "file": "assets/as-CsFs_Pd0.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/as.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/at.svg": {
+    "file": "assets/at-6FiOTW2U.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/at.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/au.svg": {
+    "file": "assets/au-Bh5-2jdS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/au.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/aw.svg": {
+    "file": "assets/aw-CpN5kBxc.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/aw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ax.svg": {
+    "file": "assets/ax-DhZv1ym0.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ax.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/az.svg": {
+    "file": "assets/az-B0K6zhIE.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/az.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ba.svg": {
+    "file": "assets/ba-CqxksWaw.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ba.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bb.svg": {
+    "file": "assets/bb-Cfm7pQ6V.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bb.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bd.svg": {
+    "file": "assets/bd-CAjA_Pgb.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bd.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/be.svg": {
+    "file": "assets/be-CxQbu1AW.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/be.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bf.svg": {
+    "file": "assets/bf-BsGNFKQO.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bg.svg": {
+    "file": "assets/bg-CjntfsDC.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bh.svg": {
+    "file": "assets/bh-CZK8WdnX.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bh.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bi.svg": {
+    "file": "assets/bi-2VLmD-kq.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bi.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bj.svg": {
+    "file": "assets/bj-D64ZzBJh.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bj.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bl.svg": {
+    "file": "assets/bl-Dp1B4PD2.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bl.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bm.svg": {
+    "file": "assets/bm-BAuR1ioW.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bn.svg": {
+    "file": "assets/bn-DtzqQx_b.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bo.svg": {
+    "file": "assets/bo-l8OlSY22.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bo.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bq.svg": {
+    "file": "assets/bq-C8ZkwMnm.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bq.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/br.svg": {
+    "file": "assets/br-Dy0S5nKA.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/br.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bs.svg": {
+    "file": "assets/bs-CVDlwQ77.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bs.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bt.svg": {
+    "file": "assets/bt-ivsbla1R.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bt.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bv.svg": {
+    "file": "assets/bv-CflUx5-k.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bv.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bw.svg": {
+    "file": "assets/bw-BgJWv2sq.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/by.svg": {
+    "file": "assets/by-BwGsTtiQ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/by.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/bz.svg": {
+    "file": "assets/bz-ByUvFyxk.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/bz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ca.svg": {
+    "file": "assets/ca-BDx5io60.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ca.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cc.svg": {
+    "file": "assets/cc-DuLcj8AS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cc.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cd.svg": {
+    "file": "assets/cd-BiH4pBnU.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cd.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cf.svg": {
+    "file": "assets/cf-CLXr4Wsb.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cg.svg": {
+    "file": "assets/cg-DB5E4W2P.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ch.svg": {
+    "file": "assets/ch-Catn6ib9.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ch.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ci.svg": {
+    "file": "assets/ci-CD-ljlI7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ci.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ck.svg": {
+    "file": "assets/ck-BQ7NPkJJ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ck.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cl.svg": {
+    "file": "assets/cl-DCYVFKSg.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cl.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cm.svg": {
+    "file": "assets/cm-BXU7RL5M.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cn.svg": {
+    "file": "assets/cn-CZIbDChu.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/co.svg": {
+    "file": "assets/co-DRsITz0S.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/co.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cr.svg": {
+    "file": "assets/cr-DjGRM-N1.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cu.svg": {
+    "file": "assets/cu-cUuz9waE.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cv.svg": {
+    "file": "assets/cv-DSfmrFyg.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cv.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cw.svg": {
+    "file": "assets/cw-BuruDwaB.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cx.svg": {
+    "file": "assets/cx-DenvjA0H.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cx.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cy.svg": {
+    "file": "assets/cy-B4FW7HY9.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cy.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/cz.svg": {
+    "file": "assets/cz-DdUlJvqe.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/cz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/de.svg": {
+    "file": "assets/de-D2kQJO1m.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/de.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/dj.svg": {
+    "file": "assets/dj-B3mUzy8t.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/dj.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/dk.svg": {
+    "file": "assets/dk-H7KfwD9j.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/dk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/dm.svg": {
+    "file": "assets/dm-DyCfDJyg.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/dm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/do.svg": {
+    "file": "assets/do-Bj77EM07.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/do.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/dz.svg": {
+    "file": "assets/dz-Ct-Er5_P.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/dz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ec.svg": {
+    "file": "assets/ec-CnD98MfE.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ec.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ee.svg": {
+    "file": "assets/ee-D43iCqvo.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ee.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/eg.svg": {
+    "file": "assets/eg-D2KZrfXN.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/eg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/eh.svg": {
+    "file": "assets/eh-BG4c0qBl.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/eh.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/er.svg": {
+    "file": "assets/er-C0gznMIj.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/er.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/es-ct.svg": {
+    "file": "assets/es-ct-CFctvk6Z.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/es-ct.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/es.svg": {
+    "file": "assets/es-CLko2IVY.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/es.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/et.svg": {
+    "file": "assets/et-D6-lFxiu.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/et.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/eu.svg": {
+    "file": "assets/eu-YRWRuiId.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/eu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/fi.svg": {
+    "file": "assets/fi-B5QAmmVQ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/fi.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/fj.svg": {
+    "file": "assets/fj-4lB7hFlG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/fj.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/fk.svg": {
+    "file": "assets/fk-DuuXLumj.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/fk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/fm.svg": {
+    "file": "assets/fm-BAWAasWA.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/fm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/fo.svg": {
+    "file": "assets/fo-Cjt-2p-D.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/fo.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/fr.svg": {
+    "file": "assets/fr-Bep3ok9Y.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/fr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ga.svg": {
+    "file": "assets/ga-74Cng9d0.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ga.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gb-eng.svg": {
+    "file": "assets/gb-eng-BC6QQ2VG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gb-eng.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gb-nir.svg": {
+    "file": "assets/gb-nir-DzErw8pb.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gb-nir.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gb-sct.svg": {
+    "file": "assets/gb-sct-CjwLHTyu.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gb-sct.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gb-wls.svg": {
+    "file": "assets/gb-wls-H_RScfMS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gb-wls.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gb.svg": {
+    "file": "assets/gb-CDs42rQ8.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gb.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gd.svg": {
+    "file": "assets/gd-0KIVwZZT.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gd.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ge.svg": {
+    "file": "assets/ge-l9kFpEzG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ge.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gf.svg": {
+    "file": "assets/gf-CXRsZCUm.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gg.svg": {
+    "file": "assets/gg-BcLVe2gG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gh.svg": {
+    "file": "assets/gh-CR9jfTcI.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gh.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gi.svg": {
+    "file": "assets/gi-BJs9fDeq.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gi.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gl.svg": {
+    "file": "assets/gl-OEGwCfK7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gl.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gm.svg": {
+    "file": "assets/gm-COj5WuVB.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gn.svg": {
+    "file": "assets/gn-Dk48x8Ec.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gp.svg": {
+    "file": "assets/gp-0OqoD-Xw.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gp.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gq.svg": {
+    "file": "assets/gq-BVDUloI8.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gq.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gr.svg": {
+    "file": "assets/gr-BNdLRt0W.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gs.svg": {
+    "file": "assets/gs-YmnNSVQs.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gs.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gt.svg": {
+    "file": "assets/gt-_zMLFbhW.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gt.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gu.svg": {
+    "file": "assets/gu-CA9GHRkA.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gw.svg": {
+    "file": "assets/gw-VfqwChtn.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/gy.svg": {
+    "file": "assets/gy-CJcWlOWC.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/gy.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/hk.svg": {
+    "file": "assets/hk-ButDitay.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/hk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/hm.svg": {
+    "file": "assets/hm-xk_EQwBL.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/hm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/hn.svg": {
+    "file": "assets/hn-UKepScue.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/hn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/hr.svg": {
+    "file": "assets/hr-E9-NnCtL.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/hr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ht.svg": {
+    "file": "assets/ht-CAMwG1qF.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ht.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/hu.svg": {
+    "file": "assets/hu-DKHxd34n.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/hu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/id.svg": {
+    "file": "assets/id-D0pPLqbz.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/id.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ie.svg": {
+    "file": "assets/ie-BRsfD5io.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ie.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/il.svg": {
+    "file": "assets/il-TiII_Hwa.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/il.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/im.svg": {
+    "file": "assets/im-CwfFirCw.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/im.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/in.svg": {
+    "file": "assets/in-axSh6FrN.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/in.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/io.svg": {
+    "file": "assets/io-Bg7G1q1g.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/io.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/iq.svg": {
+    "file": "assets/iq-B8T7FCo0.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/iq.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ir.svg": {
+    "file": "assets/ir-C0-mO1A9.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ir.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/is.svg": {
+    "file": "assets/is-Bv_sGVC7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/is.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/it.svg": {
+    "file": "assets/it-B2XyXSWS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/it.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/je.svg": {
+    "file": "assets/je-3XM3tDNu.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/je.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/jm.svg": {
+    "file": "assets/jm-v-b-o21w.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/jm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/jo.svg": {
+    "file": "assets/jo-M23h6VW5.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/jo.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/jp.svg": {
+    "file": "assets/jp-C0O5UHMS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/jp.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ke.svg": {
+    "file": "assets/ke-QSR_cUUO.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ke.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/kg.svg": {
+    "file": "assets/kg-CUBl0bxM.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/kg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/kh.svg": {
+    "file": "assets/kh-C5GLACWe.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/kh.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ki.svg": {
+    "file": "assets/ki-CJHtCVQG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ki.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/km.svg": {
+    "file": "assets/km-B2Xl_1vG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/km.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/kn.svg": {
+    "file": "assets/kn-CWwQqEtn.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/kn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/kp.svg": {
+    "file": "assets/kp-BS6gQxrP.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/kp.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/kr.svg": {
+    "file": "assets/kr-CIa8y3On.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/kr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/kw.svg": {
+    "file": "assets/kw-CrhpzOl6.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/kw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ky.svg": {
+    "file": "assets/ky-BJW-GCQh.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ky.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/kz.svg": {
+    "file": "assets/kz-DmYOxSmz.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/kz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/la.svg": {
+    "file": "assets/la-VzFPWLc3.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/la.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/lb.svg": {
+    "file": "assets/lb-BW4BeBOo.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/lb.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/lc.svg": {
+    "file": "assets/lc-ZlOL8Iu5.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/lc.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/li.svg": {
+    "file": "assets/li-BR-I5qL7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/li.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/lk.svg": {
+    "file": "assets/lk-BSRpDCrH.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/lk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/lr.svg": {
+    "file": "assets/lr-CNS8UJ8a.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/lr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ls.svg": {
+    "file": "assets/ls-yt5U5N9c.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ls.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/lt.svg": {
+    "file": "assets/lt-CYBFGRu_.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/lt.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/lu.svg": {
+    "file": "assets/lu-VNGd6w_u.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/lu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/lv.svg": {
+    "file": "assets/lv-B8FBYGF5.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/lv.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ly.svg": {
+    "file": "assets/ly-B6mEhq5S.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ly.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ma.svg": {
+    "file": "assets/ma-Cic0jOsX.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ma.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mc.svg": {
+    "file": "assets/mc-BqIOfD7Q.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mc.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/md.svg": {
+    "file": "assets/md-CZ98LOlz.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/md.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/me.svg": {
+    "file": "assets/me-BaBKW6RM.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/me.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mf.svg": {
+    "file": "assets/mf-DJDoJFxo.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mg.svg": {
+    "file": "assets/mg-CzV_OKS-.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mh.svg": {
+    "file": "assets/mh-D0rlnWLF.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mh.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mk.svg": {
+    "file": "assets/mk-CcncB9qi.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ml.svg": {
+    "file": "assets/ml-CTFkRroY.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ml.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mm.svg": {
+    "file": "assets/mm-uHal6C9_.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mn.svg": {
+    "file": "assets/mn-DbZnkQm5.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mo.svg": {
+    "file": "assets/mo-adR0A9Xt.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mo.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mp.svg": {
+    "file": "assets/mp-Cg7OzTNM.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mp.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mq.svg": {
+    "file": "assets/mq-CfXesFC8.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mq.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mr.svg": {
+    "file": "assets/mr-7uGnQ5sG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ms.svg": {
+    "file": "assets/ms-DSX3R9KZ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ms.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mt.svg": {
+    "file": "assets/mt-IMKmV3tt.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mt.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mu.svg": {
+    "file": "assets/mu-xsNxYiEp.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mv.svg": {
+    "file": "assets/mv-BdSW4mVd.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mv.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mw.svg": {
+    "file": "assets/mw-CujCqPHD.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mx.svg": {
+    "file": "assets/mx-Df8Pz5An.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mx.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/my.svg": {
+    "file": "assets/my-BE5FWl_P.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/my.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/mz.svg": {
+    "file": "assets/mz-B2gQDXdm.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/mz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/na.svg": {
+    "file": "assets/na-SPrrR7LQ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/na.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/nc.svg": {
+    "file": "assets/nc--dTCN3jk.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/nc.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ne.svg": {
+    "file": "assets/ne-CS7IB-3B.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ne.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/nf.svg": {
+    "file": "assets/nf-Akk6PlR_.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/nf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ng.svg": {
+    "file": "assets/ng-BKAYWgMb.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ng.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ni.svg": {
+    "file": "assets/ni-CuenHGP9.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ni.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/nl.svg": {
+    "file": "assets/nl-FRxpVlJO.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/nl.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/no.svg": {
+    "file": "assets/no-D61fNQPH.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/no.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/np.svg": {
+    "file": "assets/np-DG6MxYzk.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/np.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/nr.svg": {
+    "file": "assets/nr-DYSFok7T.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/nr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/nu.svg": {
+    "file": "assets/nu-BLvOwMAI.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/nu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/nz.svg": {
+    "file": "assets/nz-B3GIaNUr.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/nz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/om.svg": {
+    "file": "assets/om-Byl6BimZ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/om.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pa.svg": {
+    "file": "assets/pa-WB5WtueJ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pa.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pe.svg": {
+    "file": "assets/pe-DD2GYaLC.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pe.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pf.svg": {
+    "file": "assets/pf-j0j5bSiS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pg.svg": {
+    "file": "assets/pg-JEL70bAp.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ph.svg": {
+    "file": "assets/ph-BReFF4L_.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ph.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pk.svg": {
+    "file": "assets/pk-Ol6P0qu7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pl.svg": {
+    "file": "assets/pl-BWjPneis.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pl.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pm.svg": {
+    "file": "assets/pm-BAEfsiYq.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pn.svg": {
+    "file": "assets/pn-BNCuCfqr.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pr.svg": {
+    "file": "assets/pr-Bipaw31A.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ps.svg": {
+    "file": "assets/ps-CG0mZNlS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ps.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pt.svg": {
+    "file": "assets/pt-BvHYzJS0.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pt.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/pw.svg": {
+    "file": "assets/pw-ByXkmJSS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/pw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/py.svg": {
+    "file": "assets/py-BJTliGqZ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/py.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/qa.svg": {
+    "file": "assets/qa-CzR4yrZX.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/qa.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/re.svg": {
+    "file": "assets/re-CfV9XLq4.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/re.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ro.svg": {
+    "file": "assets/ro-BCUcZowj.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ro.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/rs.svg": {
+    "file": "assets/rs-CA_w91CD.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/rs.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ru.svg": {
+    "file": "assets/ru-BiwXONt2.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ru.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/rw.svg": {
+    "file": "assets/rw-BNwwXMA0.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/rw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sa.svg": {
+    "file": "assets/sa-Dmbsivaq.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sa.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sb.svg": {
+    "file": "assets/sb-DQaQCxCj.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sb.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sc.svg": {
+    "file": "assets/sc-BPm0pf-_.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sc.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sd.svg": {
+    "file": "assets/sd-C4b6HnQW.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sd.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/se.svg": {
+    "file": "assets/se-hPmCBt8D.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/se.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sg.svg": {
+    "file": "assets/sg-DimaLlh5.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sh.svg": {
+    "file": "assets/sh-BWHJ2GUQ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sh.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/si.svg": {
+    "file": "assets/si-BUL2Enxs.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/si.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sj.svg": {
+    "file": "assets/sj-Cig98STi.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sj.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sk.svg": {
+    "file": "assets/sk-C0OU5uLZ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sl.svg": {
+    "file": "assets/sl-gvJMYJg_.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sl.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sm.svg": {
+    "file": "assets/sm-AT3uEb9Z.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sn.svg": {
+    "file": "assets/sn-DZKDhKY1.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/so.svg": {
+    "file": "assets/so-CZJs4_kh.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/so.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sr.svg": {
+    "file": "assets/sr-D3L6dGco.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ss.svg": {
+    "file": "assets/ss-E-DoHBdo.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ss.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/st.svg": {
+    "file": "assets/st-DX4uWd_8.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/st.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sv.svg": {
+    "file": "assets/sv-DGeMTvVB.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sv.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sx.svg": {
+    "file": "assets/sx-BcIgpK5N.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sx.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sy.svg": {
+    "file": "assets/sy-3IR-NSKZ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sy.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/sz.svg": {
+    "file": "assets/sz-Mtrfb14T.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/sz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tc.svg": {
+    "file": "assets/tc-Btc0uxgW.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tc.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/td.svg": {
+    "file": "assets/td-C0G8M2jj.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/td.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tf.svg": {
+    "file": "assets/tf-COc9dLXg.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tg.svg": {
+    "file": "assets/tg-jLh_rePy.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/th.svg": {
+    "file": "assets/th-CasB2A2n.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/th.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tj.svg": {
+    "file": "assets/tj-B7H86BqU.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tj.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tk.svg": {
+    "file": "assets/tk-CEp3P-h6.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tk.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tl.svg": {
+    "file": "assets/tl-Cgngku6l.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tl.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tm.svg": {
+    "file": "assets/tm-BKKhr-Lw.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tn.svg": {
+    "file": "assets/tn-HS07KxsS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/to.svg": {
+    "file": "assets/to-CL7qi4DB.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/to.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tr.svg": {
+    "file": "assets/tr-BdQNgfhr.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tr.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tt.svg": {
+    "file": "assets/tt-DAwDxzUK.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tt.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tv.svg": {
+    "file": "assets/tv-CtTxBEGp.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tv.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tw.svg": {
+    "file": "assets/tw-dUayyaj7.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tw.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/tz.svg": {
+    "file": "assets/tz-BDd-Tah-.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/tz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ua.svg": {
+    "file": "assets/ua-YSL-cs78.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ua.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ug.svg": {
+    "file": "assets/ug-BuFoAFem.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ug.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/um.svg": {
+    "file": "assets/um-DtcIwwOQ.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/um.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/un.svg": {
+    "file": "assets/un-D5u1XYVS.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/un.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/us.svg": {
+    "file": "assets/us-BUbsnsJ1.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/us.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/uy.svg": {
+    "file": "assets/uy-BqrRslNv.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/uy.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/uz.svg": {
+    "file": "assets/uz-DX4qQJBD.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/uz.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/va.svg": {
+    "file": "assets/va-BpWt-xm6.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/va.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/vc.svg": {
+    "file": "assets/vc-Z5JYTGbh.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/vc.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ve.svg": {
+    "file": "assets/ve-CPUMbaVY.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ve.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/vg.svg": {
+    "file": "assets/vg-DE4nJMmF.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/vg.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/vi.svg": {
+    "file": "assets/vi-DMqAyqdU.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/vi.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/vn.svg": {
+    "file": "assets/vn-2ncEyZfX.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/vn.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/vu.svg": {
+    "file": "assets/vu-DpC-maxI.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/vu.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/wf.svg": {
+    "file": "assets/wf-_Ej5qw6k.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/wf.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ws.svg": {
+    "file": "assets/ws-b31TkQvG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ws.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/ye.svg": {
+    "file": "assets/ye-GJLvJnHv.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/ye.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/yt.svg": {
+    "file": "assets/yt-Brnk-kzB.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/yt.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/za.svg": {
+    "file": "assets/za-CMn94wJF.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/za.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/zm.svg": {
+    "file": "assets/zm-CPI6nKXG.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/zm.svg"
+  },
+  "node_modules/flag-icon-css/flags/4x3/zw.svg": {
+    "file": "assets/zw-BhhJ1REz.svg",
+    "src": "node_modules/flag-icon-css/flags/4x3/zw.svg"
+  },
+  "node_modules/html2canvas/dist/html2canvas.esm.js": {
+    "file": "assets/html2canvas.esm-DXEQVQnt.js",
+    "name": "html2canvas.esm",
+    "src": "node_modules/html2canvas/dist/html2canvas.esm.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/vue-image-lightbox-carousel/src/assets/loading.gif": {
+    "file": "assets/loading-Cufmxboz.gif",
+    "src": "node_modules/vue-image-lightbox-carousel/src/assets/loading.gif"
+  },
+  "resources/src/assets/fonts/font/bahij-nazanin-bold.ttf": {
+    "file": "assets/bahij-nazanin-bold-6YREdPJj.ttf",
+    "src": "resources/src/assets/fonts/font/bahij-nazanin-bold.ttf"
+  },
+  "resources/src/assets/fonts/font/bahij-nazanin.ttf": {
+    "file": "assets/bahij-nazanin-C5OeRJgr.ttf",
+    "src": "resources/src/assets/fonts/font/bahij-nazanin.ttf"
+  },
+  "resources/src/assets/fonts/iconsmind/icomoon.eot": {
+    "file": "assets/icomoon-BY3CIeQ6.eot",
+    "src": "resources/src/assets/fonts/iconsmind/icomoon.eot"
+  },
+  "resources/src/assets/fonts/iconsmind/icomoon.ttf": {
+    "file": "assets/icomoon-k0lBio3Q.ttf",
+    "src": "resources/src/assets/fonts/iconsmind/icomoon.ttf"
+  },
+  "resources/src/assets/fonts/iconsmind/icomoon.woff": {
+    "file": "assets/icomoon-BW6T_7jL.woff",
+    "src": "resources/src/assets/fonts/iconsmind/icomoon.woff"
+  },
+  "resources/src/assets/images/photo-wide-5.jpeg": {
+    "file": "assets/photo-wide-5-D2gH75Eq.jpeg",
+    "src": "resources/src/assets/images/photo-wide-5.jpeg"
+  },
+  "resources/src/components/common/customizer.vue": {
+    "file": "assets/customizer-4KrxPBK5.js",
+    "name": "customizer",
+    "src": "resources/src/components/common/customizer.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/containers/layouts/largeSidebar/index.vue": {
+    "file": "assets/index-DxPfTAX5.js",
+    "name": "index",
+    "src": "resources/src/containers/layouts/largeSidebar/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_index-DZzNDW20.js"
+    ],
+    "css": [
+      "assets/index-BJR_CNOM.css"
+    ]
+  },
+  "resources/src/login.js": {
+    "file": "assets/login-n8o_M249.js",
+    "name": "login",
+    "src": "resources/src/login.js",
+    "isEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "dynamicImports": [
+      "resources/src/containers/layouts/largeSidebar/index.vue",
+      "resources/src/components/common/customizer.vue",
+      "_index-j5zm_G7b.js"
+    ]
+  },
+  "resources/src/main.js": {
+    "file": "assets/main-Rb0q_JJb.js",
+    "name": "main",
+    "src": "resources/src/main.js",
+    "isEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "dynamicImports": [
+      "resources/src/containers/layouts/largeSidebar/index.vue",
+      "resources/src/components/common/customizer.vue",
+      "_index-j5zm_G7b.js",
+      "_xlsx-Ca6SUg94.js",
+      "_xlsx.full.min-C_DCzTOc.js",
+      "_xlsx.min-Z3uUupo5.js"
+    ],
+    "css": [
+      "assets/main-B5fgD9Ox.css"
+    ]
+  },
+  "resources/src/views/app/dashboard/dashboard.vue": {
+    "file": "assets/dashboard-BAhThvjq.js",
+    "name": "dashboard",
+    "src": "resources/src/views/app/dashboard/dashboard.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ECharts-zGYuC69A.js",
+      "_legend-DoknmpzL.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/dashboard-RKdAOZAI.css"
+    ]
+  },
+  "resources/src/views/app/index.vue": {
+    "file": "assets/index-CULuiZLJ.js",
+    "name": "index",
+    "src": "resources/src/views/app/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/NotAuthorize.vue": {
+    "file": "assets/NotAuthorize-BwOvRP6b.js",
+    "name": "NotAuthorize",
+    "src": "resources/src/views/app/pages/NotAuthorize.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/adjustment/Create_Adjustment.vue": {
+    "file": "assets/Create_Adjustment-6kazuSBf.js",
+    "name": "Create_Adjustment",
+    "src": "resources/src/views/app/pages/adjustment/Create_Adjustment.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/Create_Adjustment-B63Z0Qli.css"
+    ]
+  },
+  "resources/src/views/app/pages/adjustment/Edit_Adjustment.vue": {
+    "file": "assets/Edit_Adjustment-B1Atsok2.js",
+    "name": "Edit_Adjustment",
+    "src": "resources/src/views/app/pages/adjustment/Edit_Adjustment.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/Edit_Adjustment-CMkOhlfJ.css"
+    ]
+  },
+  "resources/src/views/app/pages/adjustment/index.vue": {
+    "file": "assets/index-DqJRoHOV.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/adjustment/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/adjustment/index_Adjustment.vue": {
+    "file": "assets/index_Adjustment-CE6oZbLy.js",
+    "name": "index_Adjustment",
+    "src": "resources/src/views/app/pages/adjustment/index_Adjustment.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/expense/category_expense.vue": {
+    "file": "assets/category_expense-zw1-RMAW.js",
+    "name": "category_expense",
+    "src": "resources/src/views/app/pages/expense/category_expense.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/expense/create_expense.vue": {
+    "file": "assets/create_expense-Bz-zVvhf.js",
+    "name": "create_expense",
+    "src": "resources/src/views/app/pages/expense/create_expense.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/expense/edit_expense.vue": {
+    "file": "assets/edit_expense-C4t588DV.js",
+    "name": "edit_expense",
+    "src": "resources/src/views/app/pages/expense/edit_expense.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/expense/index.vue": {
+    "file": "assets/index-Diji17hC.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/expense/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/expense/index_expense.vue": {
+    "file": "assets/index_expense-Bv2nNXS0.js",
+    "name": "index_expense",
+    "src": "resources/src/views/app/pages/expense/index_expense.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/expense/loan.vue": {
+    "file": "assets/loan-D2DTXRpx.js",
+    "name": "loan",
+    "src": "resources/src/views/app/pages/expense/loan.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ECharts-zGYuC69A.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/loan-D7jZ1a9j.css"
+    ]
+  },
+  "resources/src/views/app/pages/expense/ownerPickup.vue": {
+    "file": "assets/ownerPickup-CS12hHCP.js",
+    "name": "ownerPickup",
+    "src": "resources/src/views/app/pages/expense/ownerPickup.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/attendance.vue": {
+    "file": "assets/attendance-LUF6ADLj.js",
+    "name": "attendance",
+    "src": "resources/src/views/app/pages/hrm/attendance.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vuejs-datepicker.esm-6mmFQ22b.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/company.vue": {
+    "file": "assets/company-BOVcYIdF.js",
+    "name": "company",
+    "src": "resources/src/views/app/pages/hrm/company.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/department.vue": {
+    "file": "assets/department-4cPxl14L.js",
+    "name": "department",
+    "src": "resources/src/views/app/pages/hrm/department.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/designation.vue": {
+    "file": "assets/designation-DRfFcAFu.js",
+    "name": "designation",
+    "src": "resources/src/views/app/pages/hrm/designation.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/employees/employee_create.vue": {
+    "file": "assets/employee_create-BGWzF_AC.js",
+    "name": "employee_create",
+    "src": "resources/src/views/app/pages/hrm/employees/employee_create.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vuejs-datepicker.esm-6mmFQ22b.js"
+    ],
+    "css": [
+      "assets/employee_create-Pw-nxZvm.css"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/employees/employee_details.vue": {
+    "file": "assets/employee_details-CrqUYK6i.js",
+    "name": "employee_details",
+    "src": "resources/src/views/app/pages/hrm/employees/employee_details.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vuejs-datepicker.esm-6mmFQ22b.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/employees/employee_edit.vue": {
+    "file": "assets/employee_edit-ECgRZfPK.js",
+    "name": "employee_edit",
+    "src": "resources/src/views/app/pages/hrm/employees/employee_edit.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vuejs-datepicker.esm-6mmFQ22b.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/employees/index.vue": {
+    "file": "assets/index-CqDLnIr8.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/hrm/employees/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/employees/index_employee.vue": {
+    "file": "assets/index_employee-BZjepO9w.js",
+    "name": "index_employee",
+    "src": "resources/src/views/app/pages/hrm/employees/index_employee.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/holidays.vue": {
+    "file": "assets/holidays-CKwqmM2O.js",
+    "name": "holidays",
+    "src": "resources/src/views/app/pages/hrm/holidays.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vuejs-datepicker.esm-6mmFQ22b.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/index.vue": {
+    "file": "assets/index-Dh_qMRkp.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/hrm/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/leaves/index.vue": {
+    "file": "assets/index-DitpU7dU.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/hrm/leaves/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/leaves/leave_list.vue": {
+    "file": "assets/leave_list-BIwhSWZv.js",
+    "name": "leave_list",
+    "src": "resources/src/views/app/pages/hrm/leaves/leave_list.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vuejs-datepicker.esm-6mmFQ22b.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/leaves/leave_type.vue": {
+    "file": "assets/leave_type-DnVGwVUY.js",
+    "name": "leave_type",
+    "src": "resources/src/views/app/pages/hrm/leaves/leave_type.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/hrm/office_shift.vue": {
+    "file": "assets/office_shift-D3eJN2Jl.js",
+    "name": "office_shift",
+    "src": "resources/src/views/app/pages/hrm/office_shift.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/notFound.vue": {
+    "file": "assets/notFound-DIJHblYh.js",
+    "name": "notFound",
+    "src": "resources/src/views/app/pages/notFound.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/customers.vue": {
+    "file": "assets/customers-CCKEM1uM.js",
+    "name": "customers",
+    "src": "resources/src/views/app/pages/people/customers.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/index.vue": {
+    "file": "assets/index-Ctu6cUNm.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/people/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/loanPeople.vue": {
+    "file": "assets/loanPeople-N11oBZIq.js",
+    "name": "loanPeople",
+    "src": "resources/src/views/app/pages/people/loanPeople.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/owner.vue": {
+    "file": "assets/owner-Civrrn2r.js",
+    "name": "owner",
+    "src": "resources/src/views/app/pages/people/owner.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/providers.vue": {
+    "file": "assets/providers-BPqeRpES.js",
+    "name": "providers",
+    "src": "resources/src/views/app/pages/people/providers.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/showAllPayDue.vue": {
+    "file": "assets/showAllPayDue-79Mf-qRR.js",
+    "name": "showAllPayDue",
+    "src": "resources/src/views/app/pages/people/showAllPayDue.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ECharts-zGYuC69A.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/showAllPayProviderDue.vue": {
+    "file": "assets/showAllPayProviderDue-B2pieLNZ.js",
+    "name": "showAllPayProviderDue",
+    "src": "resources/src/views/app/pages/people/showAllPayProviderDue.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ECharts-zGYuC69A.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/showPaymentProviderSentReceived.vue": {
+    "file": "assets/showPaymentProviderSentReceived-DgPLllsh.js",
+    "name": "showPaymentProviderSentReceived",
+    "src": "resources/src/views/app/pages/people/showPaymentProviderSentReceived.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ECharts-zGYuC69A.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/showPaymentSentReceived.vue": {
+    "file": "assets/showPaymentSentReceived-D0NhaLV-.js",
+    "name": "showPaymentSentReceived",
+    "src": "resources/src/views/app/pages/people/showPaymentSentReceived.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_ECharts-zGYuC69A.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/people/users.vue": {
+    "file": "assets/users-CEVigN59.js",
+    "name": "users",
+    "src": "resources/src/views/app/pages/people/users.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/pos.vue": {
+    "file": "assets/pos-CvbwNwEg.js",
+    "name": "pos",
+    "src": "resources/src/views/app/pages/pos.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vue-easy-print-GiI1ouhW.js",
+      "_index-CeIv1y0a.js",
+      "_index-DZzNDW20.js",
+      "_stripe.esm-Vr-Q6Y1S.js"
+    ],
+    "css": [
+      "assets/pos-DtNviLo1.css"
+    ]
+  },
+  "resources/src/views/app/pages/products/Add_product.vue": {
+    "file": "assets/Add_product-DGGNCC8T.js",
+    "name": "Add_product",
+    "src": "resources/src/views/app/pages/products/Add_product.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-tags-input-DqEYImNQ.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/Detail_Product.vue": {
+    "file": "assets/Detail_Product-DQdhRcsC.js",
+    "name": "Detail_Product",
+    "src": "resources/src/views/app/pages/products/Detail_Product.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-CeIv1y0a.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/Edit_product.vue": {
+    "file": "assets/Edit_product-CUa-CInW.js",
+    "name": "Edit_product",
+    "src": "resources/src/views/app/pages/products/Edit_product.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-tags-input-DqEYImNQ.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/barcode.vue": {
+    "file": "assets/barcode--xFtoiGh.js",
+    "name": "barcode",
+    "src": "resources/src/views/app/pages/products/barcode.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-CeIv1y0a.js",
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/brands.vue": {
+    "file": "assets/brands-CP49g62p.js",
+    "name": "brands",
+    "src": "resources/src/views/app/pages/products/brands.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/categorie.vue": {
+    "file": "assets/categorie-C6xnV_R3.js",
+    "name": "categorie",
+    "src": "resources/src/views/app/pages/products/categorie.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/index.vue": {
+    "file": "assets/index-CHqgx866.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/products/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/index_products.vue": {
+    "file": "assets/index_products-Clxqfv82.js",
+    "name": "index_products",
+    "src": "resources/src/views/app/pages/products/index_products.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/products/units.vue": {
+    "file": "assets/units-BkjQcSDV.js",
+    "name": "units",
+    "src": "resources/src/views/app/pages/products/units.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/profile.vue": {
+    "file": "assets/profile-DNmXPpUU.js",
+    "name": "profile",
+    "src": "resources/src/views/app/pages/profile.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchase_return/create_purchase_return.vue": {
+    "file": "assets/create_purchase_return-CdaM0FrJ.js",
+    "name": "create_purchase_return",
+    "src": "resources/src/views/app/pages/purchase_return/create_purchase_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchase_return/detail_purchase_return.vue": {
+    "file": "assets/detail_purchase_return-DmCUWjKB.js",
+    "name": "detail_purchase_return",
+    "src": "resources/src/views/app/pages/purchase_return/detail_purchase_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchase_return/edit_purchase_return.vue": {
+    "file": "assets/edit_purchase_return-PPN54UD_.js",
+    "name": "edit_purchase_return",
+    "src": "resources/src/views/app/pages/purchase_return/edit_purchase_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchase_return/index.vue": {
+    "file": "assets/index-B6tF2n9v.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/purchase_return/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchase_return/index_purchase_return.vue": {
+    "file": "assets/index_purchase_return-CMrek3gE.js",
+    "name": "index_purchase_return",
+    "src": "resources/src/views/app/pages/purchase_return/index_purchase_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchases/create_purchase.vue": {
+    "file": "assets/create_purchase-BaUqxNZe.js",
+    "name": "create_purchase",
+    "src": "resources/src/views/app/pages/purchases/create_purchase.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-DnLFvXb5.js",
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_moment-QfiTXYh-.js",
+      "__commonjs-dynamic-modules-TDtrdbi3.js"
+    ],
+    "css": [
+      "assets/create_purchase-DR67A_z6.css"
+    ]
+  },
+  "resources/src/views/app/pages/purchases/detail_purchase.vue": {
+    "file": "assets/detail_purchase-CfQKx51F.js",
+    "name": "detail_purchase",
+    "src": "resources/src/views/app/pages/purchases/detail_purchase.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchases/edit_purchase.vue": {
+    "file": "assets/edit_purchase-DuvnabU_.js",
+    "name": "edit_purchase",
+    "src": "resources/src/views/app/pages/purchases/edit_purchase.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_index-DnLFvXb5.js",
+      "_moment-QfiTXYh-.js",
+      "__commonjs-dynamic-modules-TDtrdbi3.js"
+    ],
+    "css": [
+      "assets/edit_purchase-XIHo3t6h.css"
+    ]
+  },
+  "resources/src/views/app/pages/purchases/index.vue": {
+    "file": "assets/index-CYNbHkTw.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/purchases/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/purchases/index_purchase.vue": {
+    "file": "assets/index_purchase-DCRQCAs_.js",
+    "name": "index_purchase",
+    "src": "resources/src/views/app/pages/purchases/index_purchase.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/quotations/create_quotation.vue": {
+    "file": "assets/create_quotation-Bzsltlys.js",
+    "name": "create_quotation",
+    "src": "resources/src/views/app/pages/quotations/create_quotation.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/quotations/detail_quotation.vue": {
+    "file": "assets/detail_quotation-D14O9jch.js",
+    "name": "detail_quotation",
+    "src": "resources/src/views/app/pages/quotations/detail_quotation.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/quotations/edit_quotation.vue": {
+    "file": "assets/edit_quotation-jugOTpVq.js",
+    "name": "edit_quotation",
+    "src": "resources/src/views/app/pages/quotations/edit_quotation.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/quotations/index.vue": {
+    "file": "assets/index-DiTOL9CJ.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/quotations/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/quotations/index_quotation.vue": {
+    "file": "assets/index_quotation-DKBf94rN.js",
+    "name": "index_quotation",
+    "src": "resources/src/views/app/pages/quotations/index_quotation.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/customers_report.vue": {
+    "file": "assets/customers_report-Cv_kORjR.js",
+    "name": "customers_report",
+    "src": "resources/src/views/app/pages/reports/customers_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/detail_Customer_Report.vue": {
+    "file": "assets/detail_Customer_Report-AqIod5zV.js",
+    "name": "detail_Customer_Report",
+    "src": "resources/src/views/app/pages/reports/detail_Customer_Report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/detail_Supplier_Report.vue": {
+    "file": "assets/detail_Supplier_Report-B96V_ScZ.js",
+    "name": "detail_Supplier_Report",
+    "src": "resources/src/views/app/pages/reports/detail_Supplier_Report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/detail_product_report.vue": {
+    "file": "assets/detail_product_report-B08hormq.js",
+    "name": "detail_product_report",
+    "src": "resources/src/views/app/pages/reports/detail_product_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/detail_stock_report.vue": {
+    "file": "assets/detail_stock_report-kjAOYkpu.js",
+    "name": "detail_stock_report",
+    "src": "resources/src/views/app/pages/reports/detail_stock_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/detail_user_report.vue": {
+    "file": "assets/detail_user_report-D41uT-r2.js",
+    "name": "detail_user_report",
+    "src": "resources/src/views/app/pages/reports/detail_user_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/expense_report.vue": {
+    "file": "assets/expense_report-DTCgAzgE.js",
+    "name": "expense_report",
+    "src": "resources/src/views/app/pages/reports/expense_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/goods_expiry_date.vue": {
+    "file": "assets/goods_expiry_date-Bi7zIxei.js",
+    "name": "goods_expiry_date",
+    "src": "resources/src/views/app/pages/reports/goods_expiry_date.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/index.vue": {
+    "file": "assets/index-C_IEj-Tm.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/reports/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/moneyTransferReport.vue": {
+    "file": "assets/moneyTransferReport-onMdrxv6.js",
+    "name": "moneyTransferReport",
+    "src": "resources/src/views/app/pages/reports/moneyTransferReport.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/payableAmount_report.vue": {
+    "file": "assets/payableAmount_report-BfORQRvZ.js",
+    "name": "payableAmount_report",
+    "src": "resources/src/views/app/pages/reports/payableAmount_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/payments/payments_purchases.vue": {
+    "file": "assets/payments_purchases-7WQlD0wd.js",
+    "name": "payments_purchases",
+    "src": "resources/src/views/app/pages/reports/payments/payments_purchases.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/payments/payments_purchases_returns.vue": {
+    "file": "assets/payments_purchases_returns-DZ6m-Pj2.js",
+    "name": "payments_purchases_returns",
+    "src": "resources/src/views/app/pages/reports/payments/payments_purchases_returns.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/payments/payments_sales.vue": {
+    "file": "assets/payments_sales-fYFAPiyG.js",
+    "name": "payments_sales",
+    "src": "resources/src/views/app/pages/reports/payments/payments_sales.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/payments/payments_sales_returns.vue": {
+    "file": "assets/payments_sales_returns-X6t8RB-B.js",
+    "name": "payments_sales_returns",
+    "src": "resources/src/views/app/pages/reports/payments/payments_sales_returns.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/product_purchases_report.vue": {
+    "file": "assets/product_purchases_report-bCGjV3yZ.js",
+    "name": "product_purchases_report",
+    "src": "resources/src/views/app/pages/reports/product_purchases_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/product_report.vue": {
+    "file": "assets/product_report-J6Iv7aQm.js",
+    "name": "product_report",
+    "src": "resources/src/views/app/pages/reports/product_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/product_sales_report.vue": {
+    "file": "assets/product_sales_report-Bxl3SeWR.js",
+    "name": "product_sales_report",
+    "src": "resources/src/views/app/pages/reports/product_sales_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/profit_and_loss.vue": {
+    "file": "assets/profit_and_loss-DHLxcJoX.js",
+    "name": "profit_and_loss",
+    "src": "resources/src/views/app/pages/reports/profit_and_loss.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/providers_report.vue": {
+    "file": "assets/providers_report-BNfXfAO6.js",
+    "name": "providers_report",
+    "src": "resources/src/views/app/pages/reports/providers_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/purchase_expiry_goods.vue": {
+    "file": "assets/purchase_expiry_goods-L0snqhfW.js",
+    "name": "purchase_expiry_goods",
+    "src": "resources/src/views/app/pages/reports/purchase_expiry_goods.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/purchase_report.vue": {
+    "file": "assets/purchase_report-CAmnJpN0.js",
+    "name": "purchase_report",
+    "src": "resources/src/views/app/pages/reports/purchase_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/quantity_alerts.vue": {
+    "file": "assets/quantity_alerts-BjSVF37u.js",
+    "name": "quantity_alerts",
+    "src": "resources/src/views/app/pages/reports/quantity_alerts.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/receivableAmount_report.vue": {
+    "file": "assets/receivableAmount_report-CnR29Rfa.js",
+    "name": "receivableAmount_report",
+    "src": "resources/src/views/app/pages/reports/receivableAmount_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/sales_report.vue": {
+    "file": "assets/sales_report-Da4BuSf8.js",
+    "name": "sales_report",
+    "src": "resources/src/views/app/pages/reports/sales_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js"
+    ],
+    "css": [
+      "assets/sales_report-BxpFvngZ.css"
+    ]
+  },
+  "resources/src/views/app/pages/reports/stock_report.vue": {
+    "file": "assets/stock_report-Bh-SSIX4.js",
+    "name": "stock_report",
+    "src": "resources/src/views/app/pages/reports/stock_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/top_customers.vue": {
+    "file": "assets/top_customers-BnfipIkC.js",
+    "name": "top_customers",
+    "src": "resources/src/views/app/pages/reports/top_customers.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/top_selling_products.vue": {
+    "file": "assets/top_selling_products-D8FwUw5i.js",
+    "name": "top_selling_products",
+    "src": "resources/src/views/app/pages/reports/top_selling_products.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_vue2-daterange-picker-CK4AFzNm.js",
+      "_moment-QfiTXYh-.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/users_report.vue": {
+    "file": "assets/users_report-2HjaAF_H.js",
+    "name": "users_report",
+    "src": "resources/src/views/app/pages/reports/users_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/reports/warehouse_report.vue": {
+    "file": "assets/warehouse_report-y1HZmVgs.js",
+    "name": "warehouse_report",
+    "src": "resources/src/views/app/pages/reports/warehouse_report.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_ECharts-zGYuC69A.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_legend-DoknmpzL.js"
+    ],
+    "css": [
+      "assets/warehouse_report-DHaahe_R.css"
+    ]
+  },
+  "resources/src/views/app/pages/sale_return/create_sale_return.vue": {
+    "file": "assets/create_sale_return-BjiPIHW6.js",
+    "name": "create_sale_return",
+    "src": "resources/src/views/app/pages/sale_return/create_sale_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/sale_return/detail_sale_return.vue": {
+    "file": "assets/detail_sale_return-B_SVqh1C.js",
+    "name": "detail_sale_return",
+    "src": "resources/src/views/app/pages/sale_return/detail_sale_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/sale_return/edit_sale_return.vue": {
+    "file": "assets/edit_sale_return--0y77PDZ.js",
+    "name": "edit_sale_return",
+    "src": "resources/src/views/app/pages/sale_return/edit_sale_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/sale_return/index.vue": {
+    "file": "assets/index-CHHxDobk.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/sale_return/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/sale_return/index_sale_return.vue": {
+    "file": "assets/index_sale_return-B0g52Nyz.js",
+    "name": "index_sale_return",
+    "src": "resources/src/views/app/pages/sale_return/index_sale_return.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/sales/change_to_sale.vue": {
+    "file": "assets/change_to_sale-BsngIUco.js",
+    "name": "change_to_sale",
+    "src": "resources/src/views/app/pages/sales/change_to_sale.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/sales/create_sale.vue": {
+    "file": "assets/create_sale-DbwNCvzr.js",
+    "name": "create_sale",
+    "src": "resources/src/views/app/pages/sales/create_sale.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_stripe.esm-Vr-Q6Y1S.js"
+    ],
+    "css": [
+      "assets/create_sale-9MmIIazN.css"
+    ]
+  },
+  "resources/src/views/app/pages/sales/detail_sale.vue": {
+    "file": "assets/detail_sale-ResMUmZL.js",
+    "name": "detail_sale",
+    "src": "resources/src/views/app/pages/sales/detail_sale.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/sales/edit_sale.vue": {
+    "file": "assets/edit_sale-p71Zcho8.js",
+    "name": "edit_sale",
+    "src": "resources/src/views/app/pages/sales/edit_sale.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/edit_sale-Na_9VgWm.css"
+    ]
+  },
+  "resources/src/views/app/pages/sales/index.vue": {
+    "file": "assets/index-CgdS0Ka8.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/sales/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/sales/index_sale.vue": {
+    "file": "assets/index_sale-Bus7mBNo.js",
+    "name": "index_sale",
+    "src": "resources/src/views/app/pages/sales/index_sale.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js",
+      "_vue-easy-print-GiI1ouhW.js",
+      "_index-CeIv1y0a.js",
+      "_stripe.esm-Vr-Q6Y1S.js"
+    ],
+    "css": [
+      "assets/index_sale-BNscP4c6.css"
+    ]
+  },
+  "resources/src/views/app/pages/sales/shipments.vue": {
+    "file": "assets/shipments-Df62sjsF.js",
+    "name": "shipments",
+    "src": "resources/src/views/app/pages/sales/shipments.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/backup.vue": {
+    "file": "assets/backup-D31B_xP4.js",
+    "name": "backup",
+    "src": "resources/src/views/app/pages/settings/backup.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/currencies.vue": {
+    "file": "assets/currencies-Da_QEiar.js",
+    "name": "currencies",
+    "src": "resources/src/views/app/pages/settings/currencies.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/index.vue": {
+    "file": "assets/index-DRz78aGC.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/settings/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/mail_settings.vue": {
+    "file": "assets/mail_settings-DZLqfx8W.js",
+    "name": "mail_settings",
+    "src": "resources/src/views/app/pages/settings/mail_settings.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/moneyAccount.vue": {
+    "file": "assets/moneyAccount-M41wuPgY.js",
+    "name": "moneyAccount",
+    "src": "resources/src/views/app/pages/settings/moneyAccount.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/moneyAccountDetail.vue": {
+    "file": "assets/moneyAccountDetail-CAQWIw7U.js",
+    "name": "moneyAccountDetail",
+    "src": "resources/src/views/app/pages/settings/moneyAccountDetail.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/payment_gateway.vue": {
+    "file": "assets/payment_gateway-BFQ6mR3p.js",
+    "name": "payment_gateway",
+    "src": "resources/src/views/app/pages/settings/payment_gateway.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/permissions/Create_permission.vue": {
+    "file": "assets/Create_permission-Byjb70dC.js",
+    "name": "Create_permission",
+    "src": "resources/src/views/app/pages/settings/permissions/Create_permission.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/Create_permission-CtuMdx45.css"
+    ]
+  },
+  "resources/src/views/app/pages/settings/permissions/Edit_permission.vue": {
+    "file": "assets/Edit_permission-DMGtdxNo.js",
+    "name": "Edit_permission",
+    "src": "resources/src/views/app/pages/settings/permissions/Edit_permission.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/Edit_permission-BoOfpmZ9.css"
+    ]
+  },
+  "resources/src/views/app/pages/settings/permissions/Permissions.vue": {
+    "file": "assets/Permissions-DXGWQEzk.js",
+    "name": "Permissions",
+    "src": "resources/src/views/app/pages/settings/permissions/Permissions.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/permissions/index.vue": {
+    "file": "assets/index-Wgzhg4_w.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/settings/permissions/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/pos_settings.vue": {
+    "file": "assets/pos_settings-CVpIE6F7.js",
+    "name": "pos_settings",
+    "src": "resources/src/views/app/pages/settings/pos_settings.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/pos_settings-CMBew-Pd.css"
+    ]
+  },
+  "resources/src/views/app/pages/settings/sms_settings.vue": {
+    "file": "assets/sms_settings-ClByZVtq.js",
+    "name": "sms_settings",
+    "src": "resources/src/views/app/pages/settings/sms_settings.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/systemBill.vue": {
+    "file": "assets/systemBill-BYyPJ--Z.js",
+    "name": "systemBill",
+    "src": "resources/src/views/app/pages/settings/systemBill.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/systemBill-DHBEJcpu.css"
+    ],
+    "assets": [
+      "assets/fa-brands-400-D_cYUPeE.woff2",
+      "assets/fa-brands-400-D1LuMI3I.ttf",
+      "assets/fa-regular-400-BjRzuEpd.woff2",
+      "assets/fa-regular-400-DZaxPHgR.ttf",
+      "assets/fa-solid-900-CTAAxXor.woff2",
+      "assets/fa-solid-900-D0aA9rwL.ttf",
+      "assets/fa-v4compatibility-C9RhG_FT.woff2",
+      "assets/fa-v4compatibility-CCth-dXg.ttf"
+    ]
+  },
+  "resources/src/views/app/pages/settings/system_settings.vue": {
+    "file": "assets/system_settings-By3Te7jX.js",
+    "name": "system_settings",
+    "src": "resources/src/views/app/pages/settings/system_settings.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/update_settings.vue": {
+    "file": "assets/update_settings-C03F9Tyo.js",
+    "name": "update_settings",
+    "src": "resources/src/views/app/pages/settings/update_settings.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/settings/warehouses.vue": {
+    "file": "assets/warehouses-DUu30s05.js",
+    "name": "warehouses",
+    "src": "resources/src/views/app/pages/settings/warehouses.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/transfers/create_transfer.vue": {
+    "file": "assets/create_transfer-DTK4RFxI.js",
+    "name": "create_transfer",
+    "src": "resources/src/views/app/pages/transfers/create_transfer.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/create_transfer-B4U13YaN.css"
+    ]
+  },
+  "resources/src/views/app/pages/transfers/edit_transfer.vue": {
+    "file": "assets/edit_transfer-Cs1ePoKh.js",
+    "name": "edit_transfer",
+    "src": "resources/src/views/app/pages/transfers/edit_transfer.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ],
+    "css": [
+      "assets/edit_transfer-CqGpre4o.css"
+    ]
+  },
+  "resources/src/views/app/pages/transfers/index.vue": {
+    "file": "assets/index-DLbkG6yi.js",
+    "name": "index",
+    "src": "resources/src/views/app/pages/transfers/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js"
+    ]
+  },
+  "resources/src/views/app/pages/transfers/index_transfer.vue": {
+    "file": "assets/index_transfer-CrUbcjTk.js",
+    "name": "index_transfer",
+    "src": "resources/src/views/app/pages/transfers/index_transfer.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vue-meta.esm-Ba1wxmhb.js",
+      "_jspdf.plugin.autotable-D395jAMJ.js"
+    ]
+  }
+}

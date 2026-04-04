@@ -1,0 +1,92 @@
+html[dir="rtl"],
+body[dir="rtl"] {
+  direction: rtl;
+}
+
+body.app-dir-rtl {
+  text-align: right;
+}
+
+body.app-dir-ltr {
+  text-align: left;
+}
+
+[dir="rtl"] .app-admin-wrap,
+[dir="rtl"] .main-content,
+[dir="rtl"] .main-content-inner,
+[dir="rtl"] .content-header,
+[dir="rtl"] .card-body,
+[dir="rtl"] .modal-content,
+[dir="rtl"] .dropdown-menu,
+[dir="rtl"] .form-control,
+[dir="rtl"] .custom-select {
+  text-align: right;
+}
+
+[dir="rtl"] .app-sidebar .sidebar-container {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .app-sidebar .mobile-toggle {
+  left: auto !important;
+  right: 1rem !important;
+}
+
+@media (max-width: 991.98px) {
+  [dir="rtl"] .app-sidebar .sidebar-container:not(.is-mobile-open) {
+    transform: translateX(100%) !important;
+  }
+
+  [dir="rtl"] .app-sidebar .sidebar-container.is-mobile-open {
+    transform: translateX(0) !important;
+  }
+
+  [dir="rtl"] .app-admin-wrap .main-content,
+  [dir="rtl"] .app-admin-wrap .main-header {
+    inset-inline-start: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* Keep filter sidebars above layout/sidebar layers */
+.b-sidebar-outer {
+  z-index: 10000 !important;
+}
+
+.b-sidebar-outer .b-sidebar {
+  z-index: 1 !important;
+}
+
+.b-sidebar-outer .b-sidebar-backdrop {
+  z-index: 0 !important;
+}
+
+/*
+ * Filter sidebars are declared with the `right` prop in many pages.
+ * In RTL we mirror that to the opposite side for correct UX.
+ */
+[dir="rtl"] .b-sidebar.b-sidebar-right {
+  left: 0 !important;
+  right: auto !important;
+}
+
+[dir="rtl"] .b-sidebar.b-sidebar-right.slide:not(.show) {
+  transform: translateX(-100%) !important;
+}
+
+[dir="rtl"] .vgt-global-search__input {
+  padding-left: 0 !important;
+  padding-right: 40px !important;
+}
+
+[dir="rtl"] .vgt-global-search__input .input__icon {
+  left: auto !important;
+  right: 0 !important;
+}
+
+[dir="rtl"] .vgt-global-search__input .input__icon .magnifying-glass {
+  margin-left: 0 !important;
+  margin-right: 8px !important;
+}

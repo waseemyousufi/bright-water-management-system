@@ -1,0 +1,1 @@
+import{_ as t,o as e,c as a,b as n,F as s,a as c}from"./vue-meta.esm-Ba1wxmhb.js";const r={components:{},data(){return{}},computed:{...c(["getThemeMode"])},methods:{}};function m(o,p,d,l,u,_){return e(),a("div",null,[(e(),n(s(o.getThemeMode.layout)))])}const f=t(r,[["render",m]]);export{f as default};
